@@ -1,0 +1,5 @@
+# Перенести нужные правила в существующий .gitignore.
+.env
+/storage/app/private/ksan/
+/storage/app/private/ksan-demo/
+/bootstrap/providers.php.ksan-*.bak

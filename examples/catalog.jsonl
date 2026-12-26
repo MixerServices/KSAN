@@ -1,0 +1,29 @@
+{"table": "platforms", "data": {"id": 101, "code": "market_alpha", "name": "Площадка Альфа — пример", "description": "Описание площадки из вашей базы", "status": "published"}}
+{"table": "platform_aliases", "data": {"platform_id": 101, "alias": "альфе"}}
+{"table": "platforms", "data": {"id": 102, "code": "market_beta", "name": "Площадка Бета — пример", "description": "Вторая площадка", "status": "published"}}
+{"table": "platform_endpoints", "data": {"id": 101, "platform_id": 101, "label": "Альфа · основной адрес", "url": "https://alpha.example", "build_seller": 1, "build_offer": 1, "show_platform": 1, "priority": 100, "status": "published"}}
+{"table": "platform_endpoints", "data": {"id": 102, "platform_id": 101, "label": "Канал площадки", "url": "https://messages.example/alpha", "channel": "messenger", "build_seller": 0, "build_offer": 0, "show_platform": 1, "status": "published"}}
+{"table": "platform_endpoints", "data": {"id": 103, "platform_id": 102, "label": "Бета · основной адрес", "url": "https://beta.example", "build_seller": 1, "build_offer": 1, "show_platform": 1, "status": "published"}}
+{"table": "sellers", "data": {"id": 101, "canonical_name": "Продавец Пример", "status": "published", "merge_origin": "manual", "merge_locked": 1}}
+{"table": "seller_cards", "data": {"id": 101, "seller_id": 101, "platform_id": 101, "external_id": "shop~123", "name": "Продавец Пример на Альфе", "description": "Описание продавца первой площадки", "seller_path": "/seller/123", "categories_text": "канцелярия", "status": "published"}}
+{"table": "seller_cards", "data": {"id": 102, "seller_id": 101, "platform_id": 102, "external_id": "seller-999", "name": "Продавец Пример на Бете", "description": "Собственное описание второй витрины", "seller_path": "/stores/999", "categories_text": "канцелярия", "status": "published"}}
+{"table": "seller_contacts", "data": {"id": 101, "seller_id": 101, "card_id": 101, "platform_id": 101, "label": "Почта витрины", "kind": "email", "value": "seller@example.test", "status": "published"}}
+{"table": "seller_contacts", "data": {"id": 102, "seller_id": 101, "card_id": 102, "platform_id": 102, "label": "Мессенджер продавца", "kind": "messenger", "value": "https://messages.example/seller", "status": "published"}}
+{"table": "products", "data": {"id": 101, "external_key": "model-pencil-set", "name": "Карандаши набор 12 шт", "category": "канцелярия карандаши", "description": "Общая модель товара", "weight_grams": 100, "pack_quantity": 12, "unit": "упак", "status": "published"}}
+{"table": "offers", "data": {"id": 101, "card_id": 101, "product_id": 101, "external_id": "listing-555", "title": "Карандаши набор 12 шт", "description": "Предложение только на Альфе", "offer_path": "/ace/nvideaa/2345/9876564", "weight_grams": 105, "stock_quantity": 20, "pack_quantity": 12, "min_quantity": 1, "unit": "упак", "price_minor": 25000, "currency": "RUB", "availability": "in_stock", "checked_at": null, "status": "published"}}
+{"table": "offer_links", "data": {"id": 101, "offer_id": 101, "label": "Уточнить комплектацию", "value": "https://messages.example/item/555", "kind": "messenger", "status": "published"}}
+{"table": "photos", "data": {"id": 101, "card_id": 101, "position": 0, "alt": "Учебная иллюстрация продавца", "thumb_uid": "demo-seller-1.png", "photo_uid": "demo-seller-1.png"}}
+{"table": "photos", "data": {"id": 102, "card_id": 102, "position": 0, "alt": "Учебная иллюстрация другой витрины", "thumb_uid": "demo-seller-2.png", "photo_uid": "demo-seller-2.png"}}
+{"table": "photos", "data": {"id": 103, "offer_id": 101, "position": 0, "alt": "Учебная иллюстрация, не фотография товара", "photo_uid": "demo-product-3.png"}}
+{"table": "countries", "data": {"code": "RU", "name": "Россия"}}
+{"table": "cities", "data": {"id": 101, "country_code": "RU", "name": "Тобольск"}}
+{"table": "city_aliases", "data": {"city_id": 101, "alias": "тобольске"}}
+{"table": "districts", "data": {"id": 101, "city_id": 101, "name": "Центр"}}
+{"table": "district_aliases", "data": {"district_id": 101, "alias": "центре"}}
+{"table": "platform_cities", "data": {"id": 101, "platform_id": 101, "external_id": "city-0007", "name": "Тобольск", "city_id": 101, "confirmed": 1}}
+{"table": "platform_cities", "data": {"id": 102, "platform_id": 102, "external_id": "TBL-87", "name": "Тобольск", "city_id": 101, "confirmed": 1}}
+{"table": "platform_districts", "data": {"id": 101, "platform_city_id": 101, "external_id": "district-04", "name": "Центр", "district_id": 101, "confirmed": 1}}
+{"table": "offer_coverage", "data": {"id": 101, "offer_id": 101, "scope": "district", "platform_city_id": 101, "platform_district_id": 101, "allowed": 1, "fulfillment": "pickup", "availability": "in_stock", "stock_quantity": 20, "checked_at": null}}
+{"table": "seller_reviews", "data": {"id": 101, "card_id": 101, "external_id": "r-101", "author": "Учебный автор", "rating": 4, "summary": "Пример отзыва продавцу", "body": "Вымышленные сведения для проверки импорта.", "positive": "Упаковка", "negative": "Доставка задержалась", "status": "published", "created_at": null}}
+{"table": "product_reviews", "data": {"id": 101, "product_id": 101, "offer_id": 101, "platform_id": 101, "external_id": "pr-101", "author": "Учебный автор", "rating": 5, "summary": "Пример отзыва товару", "body": "Вымышленный отзыв на модель.", "status": "published", "created_at": null}}
+{"table": "search_aliases", "data": {"phrase": "карандаши", "terms": "карандаш"}}

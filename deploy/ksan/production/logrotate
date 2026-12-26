@@ -1,0 +1,10 @@
+/srv/ksan/storage/logs/scheduler.log {
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    su ksan ksan
+    create 0600 ksan ksan
+}

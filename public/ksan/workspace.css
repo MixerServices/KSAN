@@ -1,0 +1,642 @@
+/* KSAN.AI workspace v37. Admin-only layout; public colours and homepage are untouched. */
+.ksan-admin{font-size:14px}.ksan-admin .top{min-height:64px;padding:12px 24px}.ksan-admin .brand{font-size:23px;letter-spacing:-.9px}.ksan-admin .brand span{font-size:11px;letter-spacing:.03em}.ksan-admin .layout{max-width:1840px}.ksan-admin aside.admin-sidebar{width:254px;padding:18px 14px;align-self:flex-start;position:sticky;top:0;max-height:100vh;overflow:auto;background:var(--surface)}.ksan-admin .content{padding:26px 32px 40px;max-width:1480px}.ksan-admin h1{font-size:26px;line-height:1.25;margin:8px 0 12px}.ksan-admin h2{font-size:16px;line-height:1.4;margin:0 0 10px}.ksan-admin h3{font-size:14px}.ksan-admin .muted{line-height:1.65}.ksan-admin .panel{padding:20px;margin:18px 0;border-radius:14px;box-shadow:none}.ksan-admin .heading{gap:16px;align-items:flex-start}.ksan-admin .heading p{margin:8px 0 0}.ksan-admin .heading .primary{flex:none;margin-top:6px}.ksan-admin .nav-search{margin:0 0 12px}.ksan-admin .nav-search input{font-size:12px;min-height:37px;margin:0;background:var(--page)}.ksan-admin .nav-section{border:0!important;background:transparent!important;margin:3px 0!important;padding:0!important}.ksan-admin .nav-section>summary{padding:11px 10px!important;font-size:12px!important;min-height:40px}.ksan-admin .nav-section[open]>summary{color:var(--accent)}.ksan-admin .nav-section-body{border-left:1px solid var(--line);margin:0 0 8px 17px;padding:2px 0 4px 8px}.ksan-admin .nav-section .nav-link{padding:7px 9px;margin:1px 0;font-size:12px;line-height:1.5}.ksan-admin .workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ksan-admin .workspace-hub{border:1px solid var(--line);border-radius:14px;padding:19px;background:var(--surface);box-shadow:none}.ksan-admin .workspace-hub p{font-size:12px;min-height:0;margin:6px 0 12px}.ksan-admin .hub-links a{padding:9px 0;min-height:36px;border-bottom:1px solid var(--line);font-size:12px;display:flex;align-items:center;justify-content:space-between;gap:14px}.ksan-admin .hub-links a:last-child{border:0}.ksan-admin .hub-links small{font-size:10px;margin-top:2px}.ksan-admin .hub-count{font-variant-numeric:tabular-nums;flex:none}.ksan-admin .workspace-actions{display:flex;gap:8px;flex-wrap:wrap}.ksan-admin .workspace-actions form{margin:0}.ksan-admin .workspace-job{border-top:1px solid var(--line);padding:15px 0;display:grid;gap:8px}.ksan-admin .workspace-job>div{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.ksan-admin .workspace-job p{margin:0}.ksan-admin .workspace-job .tag{font-size:11px;border:1px solid var(--line);padding:2px 8px;border-radius:6px;background:var(--soft)}.ksan-admin .workspace-job details{font-size:11px}.ksan-admin .workspace-job>form{justify-self:start}.ksan-admin .record-context{padding:16px;background:var(--soft);border:1px solid var(--line);border-radius:12px;margin:18px 0}.ksan-admin .record-context h2{font-size:12px}.ksan-admin .record-context-links{display:flex;gap:10px;flex-wrap:wrap}.ksan-admin .record-context-links a{display:block;min-width:130px;max-width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:9px;background:white}.ksan-admin .record-context-links small{font-size:10px;margin:0}.ksan-admin .record-context-links strong{font-size:12px;font-weight:600;overflow-wrap:anywhere}.ksan-admin .record-inspector{margin:0}.ksan-admin .record-inspector>div{display:grid;grid-template-columns:minmax(140px,28%) minmax(0,1fr);gap:16px;padding:10px 0;border-top:1px solid var(--line);font-size:12px}.ksan-admin .record-inspector dt{color:var(--muted);overflow-wrap:anywhere}.ksan-admin .record-inspector dd{margin:0;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}.ksan-admin .record-inspector pre{max-height:420px;overflow:auto;margin:8px 0;white-space:pre-wrap;font-size:11px}.ksan-admin .record-inspector summary{white-space:normal;cursor:pointer}.ksan-admin .record-sections{margin:16px 0;gap:12px}.ksan-admin .record-section h2{font-size:11px;text-transform:none;letter-spacing:0;color:var(--muted);margin:0 0 6px}.ksan-admin .child-tabs{margin:0;gap:6px}.ksan-admin .child-tabs a{padding:7px 10px;font-size:11px}.ksan-admin .editor{max-width:none}.ksan-admin .form-grid{gap:16px 20px;margin:18px 0}.ksan-admin .form-grid>label{margin:0}.ksan-admin .field-section-heading{padding:14px 0 7px;font-size:13px}.ksan-admin .field-help{font-size:11px;line-height:1.55;margin-top:5px}.ksan-admin input,.ksan-admin select,.ksan-admin textarea{font-size:13px;min-height:38px;padding:8px 10px;border-radius:8px}.ksan-admin button,.ksan-admin .primary{min-height:38px;padding:8px 12px;font-size:12px;border-radius:9px;line-height:1.5}.ksan-admin .sticky-actions{padding:12px 0;background:var(--page);border-top:1px solid var(--line)}.ksan-admin th,.ksan-admin td{padding:11px 13px;font-size:12px}.ksan-admin .table-wrap{border-radius:12px;max-width:100%}.ksan-admin td small{font-size:11px}.ksan-admin .filter{max-width:none;align-items:center;margin:16px 0;flex-wrap:wrap}.ksan-admin .filter>input{flex:1;min-width:160px}.ksan-admin .filter select{min-height:38px}.ksan-admin .data-search{max-width:520px}.ksan-admin .backup-actions{gap:16px}.ksan-admin .backup-actions .panel{margin-top:0}.ksan-admin .technical-name{font-size:10px}.ksan-admin .rights{gap:14px;flex-wrap:wrap}.ksan-admin .settings-grid{gap:20px}.ksan-admin .setting-field{padding-bottom:14px}.ksan-admin .danger-zone{padding:15px;margin-top:24px}.ksan-admin .danger-zone summary{font-size:12px}.ksan-admin summary{cursor:pointer}.ksan-admin input[type=checkbox],.ksan-admin input[type=radio]{min-height:0}.ksan-admin .navigation-shell>summary{border:0}.ksan-admin .top-right{gap:12px;font-size:11px}
+@media(min-width:1450px){.ksan-admin .workspace-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:1000px){.ksan-admin .content{padding:22px}.ksan-admin aside.admin-sidebar{width:235px}.ksan-admin .workspace-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.ksan-admin aside.admin-sidebar{width:100%;position:static;max-height:none;padding:10px 16px}.ksan-admin .content{padding:20px 16px 32px}.ksan-admin .top{padding:13px 16px}.ksan-admin .workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ksan-admin .nav-search{margin-top:10px}.ksan-admin .form-grid{grid-template-columns:minmax(0,1fr)}.ksan-admin .backup-actions{grid-template-columns:minmax(0,1fr)}.ksan-admin .heading{display:block}.ksan-admin h1{font-size:23px}.ksan-admin .settings-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:550px){.ksan-admin .workspace-grid{grid-template-columns:minmax(0,1fr)}.ksan-admin .record-inspector>div{grid-template-columns:minmax(0,1fr);gap:4px}.ksan-admin .record-context-links a{flex:1 1 140px}.ksan-admin .panel{padding:16px}.ksan-admin .top-right>span{width:100%}.ksan-admin .filter>input{flex:1 1 100%}.ksan-admin .workspace-actions>*{flex:1 1 140px}.ksan-admin .workspace-actions button{width:100%}}
+@media(prefers-reduced-motion:reduce){.ksan-admin *{scroll-behavior:auto!important;transition:none!important}}
+/* The navigation now has a light surface: do not inherit the old dark-sidebar text colours. */
+.ksan-admin aside.admin-sidebar .navigation-toggle,.ksan-admin aside.admin-sidebar .nav-section>summary{color:var(--ink)}
+.ksan-admin aside.admin-sidebar a.nav-link,.ksan-admin aside.admin-sidebar a.nav-public{color:#365775}
+.ksan-admin aside.admin-sidebar a.nav-link:hover{background:var(--soft);color:var(--accent)}
+.ksan-admin aside.admin-sidebar a.nav-link[aria-current]{color:#fff}
+.ksan-admin aside.admin-sidebar .nav-section[open]>summary{color:var(--accent)}
+.ksan-admin .source-data-summary{border:1px solid var(--line);border-radius:12px;padding:14px;margin:18px 0}
+.ksan-admin .source-data-summary>summary{font-size:13px;font-weight:600}
+
+/* Управление KSAN. All overrides stay inside the private workspace. */
+body.ksan-admin {
+  --ink:#192a39; --accent:#066958; --muted:#536879; --page:#f4f7f8;
+  --surface:#fff; --line:#dce4e7; --soft:#e9f5f1; --focus:#118974;
+  background:var(--page);color:var(--ink);font:14px/1.55 system-ui,sans-serif;
+}
+.ksan-admin [hidden]{display:none!important}
+.ksan-admin :is(main,section,header,form,fieldset,nav,details,label,article,div){min-width:0;overflow-wrap:anywhere}
+.ksan-admin :is(h1,h2,h3){color:var(--ink);letter-spacing:-.02em}
+.ksan-admin main h1{font-size:clamp(23px,2.1vw,32px);font-weight:730}
+.ksan-admin main h2{font-size:18px}
+.ksan-admin :is(.muted,small,.field-help,.foot){color:var(--muted)}
+.ksan-admin header.top{background:#102e36;border:0;padding:13px 26px;min-height:64px;color:#edfffc}
+.ksan-admin header.top :is(a,.text-button){color:white}
+.ksan-admin header.top .brand{display:flex;align-items:center;gap:9px;font-size:20px;letter-spacing:-.5px}
+.ksan-admin .brand-mark{background:#85ebc4;color:#103d39;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-size:23px}
+.ksan-admin header.top .brand span{color:#c1dfdc;letter-spacing:.04em}
+.ksan-admin header.top .top-right{color:#d8e6e5}
+.ksan-admin .top-right .text-button{background:transparent;border:1px solid #547579;padding:6px 12px}
+.ksan-admin .layout{max-width:1760px}
+.ksan-admin .content{padding:26px clamp(18px,3vw,48px) 48px}
+.ksan-admin aside.admin-sidebar{padding:22px 15px;width:263px;border-right:1px solid var(--line)}
+.ksan-admin aside.admin-sidebar .nav-home{background:var(--soft);border:0;color:#155a50!important;margin:12px 0;padding:10px 13px}
+.ksan-admin .nav-home span,.ksan-admin aside .nav-symbol{color:#177363}
+.ksan-admin aside.admin-sidebar .nav-section>summary{font-size:14px!important;padding:12px 10px!important;letter-spacing:0}
+.ksan-admin aside.admin-sidebar .nav-branch>summary{color:#516579;font-weight:650;font-size:12px;padding:8px 4px}
+.ksan-admin aside.admin-sidebar .nav-children{margin:0;border:0;padding:0}
+.ksan-admin aside.admin-sidebar a.nav-link{padding:8px 9px;font-size:13px;line-height:1.45;color:#2e4657;border-radius:8px}
+.ksan-admin aside.admin-sidebar a.nav-link[aria-current],.ksan-admin aside.admin-sidebar .nav-home[aria-current]{background:#126855;color:white!important}
+.ksan-admin .nav-home[aria-current] span{color:white}
+.ksan-admin aside.admin-sidebar a.nav-public{border-color:var(--line);margin-top:15px}
+.ksan-admin .nav-search input{font-size:13px;background:#f6f9fa}
+.ksan-admin :is(.trail,.breadcrumbs,.related,.jump,.task-links,.setting-tools,.list-info,.overview-heading){display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 16px}
+.ksan-admin :is(.trail,.breadcrumbs){font-size:13px;color:var(--muted)}
+.ksan-admin :is(.trail,.breadcrumbs) a{font-weight:600}
+.ksan-admin .list-info,.ksan-admin .overview-heading{justify-content:space-between}
+.ksan-admin .list-info{font-size:13px;color:var(--muted)}
+.ksan-admin .related a,.ksan-admin .jump a,.ksan-admin .child-tabs a,.ksan-admin .tabs a{background:#fff;border:1px solid #d5e0e1;border-radius:9px;font-size:13px;color:#155f54;padding:8px 12px;font-weight:550}
+.ksan-admin .related a{background:transparent;border:0;padding:4px 0;margin-right:8px}
+.ksan-admin .jump a{background:var(--soft);border-color:#d1e5de}
+.ksan-admin .jump{margin-top:22px}
+.ksan-admin .tabs,.ksan-admin .child-tabs{display:flex;flex-wrap:wrap;gap:7px;overflow:visible}
+.ksan-admin :is(.child-tabs,.tabs) a:is([data-current],[aria-current=page],:hover){background:#106854;color:white;border-color:#106854}
+.ksan-admin :is(.eyebrow,.overview-heading .eyebrow){color:#116f5c;font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:720}
+.ksan-admin :is(.panel,.workspace-hub,.record-section,.table-wrap,.table-scroll,.media-tile,.login-box,.setting-field,.metric-card,.rights,.editor>.form-grid,.editor>fieldset,.setting-tools,.quick-start,.attention){
+  background:white;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 8px #18394a04
+}
+.ksan-admin :is(.panel,.workspace-hub,.setting-field,.editor>fieldset,.quick-start,.attention,.setting-tools){padding:clamp(15px,1.6vw,24px);margin-bottom:18px}
+.ksan-admin .attention{background:#fff8e9;border-color:#eedeba}
+.ksan-admin .attention h2{color:#775018}
+.ksan-admin .task-links{margin:12px 0 0}
+.ksan-admin .task-links a{display:flex;align-items:center;gap:12px;color:#68440d;background:white;border:1px solid #eddfc5;padding:8px 13px;border-radius:10px}
+.ksan-admin .task-links b{font-variant-numeric:tabular-nums;background:#fcedcf;padding:1px 7px;border-radius:6px}
+.ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 22px}
+.ksan-admin .dashboard-metrics .metric-card{display:flex;flex-direction:column;align-items:flex-start;padding:16px;gap:6px;color:#35485a}
+.ksan-admin .metric-card strong{color:var(--accent);font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+.ksan-admin .secondary .metric-card strong{font-size:23px;color:var(--ink)}
+.ksan-admin .section-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-top:22px}
+.ksan-admin .section-heading h2{margin-bottom:0}
+.ksan-admin .workspace-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;align-items:start;margin:15px 0 24px}
+.ksan-admin .workspace-hub{margin:0}
+.ksan-admin .workspace-hub h2{font-size:18px}
+.ksan-admin .workspace-hub .muted{min-height:44px;font-size:13px}
+.ksan-admin .workspace-hub details{border:0;padding:0;background:transparent;margin:8px 0 0}
+.ksan-admin .workspace-hub summary{font-size:13px;color:var(--accent);cursor:pointer}
+.ksan-admin .hub-links a{color:#203d49;padding:10px 4px;font-size:14px}
+.ksan-admin .hub-count{color:#126552;background:var(--soft);border-radius:7px;padding:2px 9px}
+.ksan-admin :is(.hub-links a,.metric-card[href],.workspace-card,.media-tile):hover{background:#f2fbf8;border-color:#8fbfb1;text-decoration:none}
+.ksan-admin main :is(button,.primary){border-radius:10px;font-weight:620;min-height:40px}
+.ksan-admin main .primary{background:#0b705c;color:white;border:1px solid #0b705c;box-shadow:none}
+.ksan-admin main .primary:hover{background:#095445}
+.ksan-admin main button:disabled{opacity:.62;cursor:not-allowed}
+.ksan-admin main :is(input:not([type=checkbox],[type=radio]),select,textarea),.ksan-admin .nav-search input{border-radius:9px;border:1px solid #c6d3d9;max-width:100%;min-width:0;background:#fbfcfd;color:var(--ink);min-height:42px}
+.ksan-admin main :is(input,textarea):read-only:not([type=checkbox],[type=radio]){background:#eff3f5}
+.ksan-admin :is(input,select,textarea,button,summary,a):focus-visible{outline:3px solid #1b9881;outline-offset:2px}
+.ksan-admin :is(input[type=checkbox],input[type=radio]){accent-color:var(--accent)}
+.ksan-admin .setting-tools{align-items:center;gap:12px 22px}
+.ksan-admin .setting-tools label{margin:0}
+.ksan-admin .setting-tools label:first-child{flex:1 1 270px}
+.ksan-admin .setting-tools [role=status]{font-size:13px;color:var(--muted)}
+.ksan-admin .settings-grid,.ksan-admin .grant-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:14px}
+.ksan-admin .setting-field,.ksan-admin .rights{margin:0;padding:17px}
+.ksan-admin .setting-field.changed{border-color:#398f77;background:#f0faf6}
+.ksan-admin .rights legend{font-weight:650}
+.ksan-admin .grant-grid{margin-bottom:20px}
+.ksan-admin .setting-action{font-size:13px}
+.ksan-admin main button.reveal{min-height:32px;background:transparent;color:var(--accent);padding:3px 0;border:0;font-size:13px;width:auto;justify-self:start}
+.ksan-admin .editor>.sticky-actions,.ksan-admin .editor .sticky-actions{display:flex;align-items:center;gap:12px;background:white;padding:12px;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 18px #192a3910}
+.ksan-admin .editor .field-section-heading{font-size:17px;border-color:var(--line);scroll-margin-top:16px}
+.ksan-admin .filter{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.ksan-admin .filter #q{flex:1 1 200px}
+.ksan-admin .filter select{width:auto;max-width:100%}
+.ksan-admin :is(.table-wrap,.table-scroll){overflow:auto;margin:12px 0}
+.ksan-admin table th{color:#475f6e;background:#f2f6f7;letter-spacing:.01em;font-size:13px}
+.ksan-admin table :is(th,td){border-color:#e3eaed;padding:14px}
+.ksan-admin tbody tr:focus-within,.ksan-admin tbody tr:hover{background:#f2faf7}
+.ksan-admin .notice{border-radius:12px;padding:14px 18px}
+.ksan-admin .notice.success{background:#e2f6ed;border-color:#abdcc8;color:#105841}
+.ksan-admin :is(.notice.error,.danger-zone){background:#fff5f4;border:1px solid #e8c1be;color:#942c29;border-radius:12px;padding:16px}
+.ksan-admin .login-box{max-width:440px;margin:7vh auto;padding:clamp(18px,3vw,36px);border-top:4px solid var(--accent)}
+.ksan-admin .login-box .primary{width:100%;margin-top:15px}
+.ksan-admin :is(.schema-view,pre){max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+.ksan-admin :is(.filter-bar,.toolbar,.text-languages,.backup-actions){flex-wrap:wrap;gap:12px}
+.ksan-admin summary{cursor:pointer}
+@media(max-width:1120px){
+  .ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:800px){
+  .ksan-admin .layout{display:block}
+  .ksan-admin aside.admin-sidebar{width:100%;padding:8px 16px;position:static;max-height:none}
+  .ksan-admin header.top{padding:12px 16px;gap:10px;flex-wrap:wrap}
+  .ksan-admin .content{padding:20px 14px}
+  .ksan-admin .top-right{flex-wrap:wrap;gap:10px}
+  .ksan-admin .nav-section .nav-link,.ksan-admin .nav-branch summary{min-height:42px}
+  .ksan-admin .related{gap:4px 8px}
+  .ksan-admin .related a{font-size:12px;padding:6px 0}
+  .ksan-admin .filter #q{flex-basis:100%}
+  .ksan-admin .setting-tools>*{flex-basis:100%}
+  .ksan-admin .workspace-hub .muted{min-height:auto}
+}
+@media(max-width:480px){
+  .ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{grid-template-columns:1fr}
+  .ksan-admin .top-right span,.ksan-admin header.top .brand span{display:none}
+  .ksan-admin .task-links a{justify-content:space-between;width:100%}
+  .ksan-admin table :is(th,td){padding:10px}
+}
+
+.ksan-admin .lookup{margin-bottom:10px}
+.ksan-admin .lookup-go{font-size:13px;border:0;background:transparent;color:var(--accent);padding:6px}
+.ksan-admin .lookup .nav-search{margin-bottom:0}
+.ksan-admin .lookup:not(:focus-within):has(input:placeholder-shown) .lookup-go{display:none}
+.ksan-admin .filter input[name=find]{flex:1 1 270px}
+
+/* KSAN admin • shared control geometry */
+body.ksan-admin{
+  --control:44px;--gap:12px;--space:20px;--small:10px;--radius:16px;
+  --line:#dce5e7;--muted:#546875;--page:#f4f7f8;--accent:#066955;
+  --soft:#e8f6f0;--shadow:0 2px 4px #18394a05;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+.ksan-admin .ui-icon{flex:none;vertical-align:middle;display:inline-block}
+.ksan-admin .content{padding:28px clamp(20px,2.7vw,44px) 48px;container-type:inline-size}
+.ksan-admin main :is(h1,h2,h3){line-height:1.26;text-wrap:pretty}
+.ksan-admin main h1{margin:0 0 18px;font-size:clamp(23px,2vw,30px)}
+.ksan-admin main h2{margin:0 0 14px}
+.ksan-admin main p{line-height:1.6}
+.ksan-admin .content>.muted{margin:0 0 18px;font-size:14px}
+.ksan-admin .content>.eyebrow:not(:first-child){display:none}
+.ksan-admin .content :is(.panel,.record-section,.sync-controls,.workspace-hub,.setting-tools,.setting-field,.editor>fieldset){
+  padding:var(--space);border-radius:var(--radius);box-shadow:var(--shadow)
+}
+.ksan-admin .content :is(.panel,.sync-controls,.setting-tools){margin:0 0 var(--space)}
+.ksan-admin .content :is(.panel,.record-section,.workspace-hub,.sync-controls)>:first-child{margin-top:0}
+.ksan-admin .content :is(.panel,.record-section,.workspace-hub,.sync-controls)>:last-child{margin-bottom:0}
+.ksan-admin main :is(button,.button,.primary,.open-entry,.filter>a,.toolbar>a,.quiet,.page-direction,.page-number,.media-tabs a,.tabs a,.jump a,.child-tabs a){
+  display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;
+  vertical-align:middle;min-height:var(--control);max-width:100%;margin:0;padding:10px 16px;
+  line-height:1.35;font-family:inherit;font-size:14px;font-weight:600;
+  border-radius:var(--small);white-space:normal;word-break:normal;overflow-wrap:break-word;
+  text-decoration:none;box-shadow:none
+}
+.ksan-admin main :is(button:not(.danger,.primary,.reveal,.help-trigger),.button:not(.primary),.open-entry,.filter>a,.toolbar>a,.quiet){
+  background:#fff;border:1px solid #c9d8da;color:#195e53
+}
+.ksan-admin main :is(button:not(.danger,.primary,.reveal,.help-trigger),.button,.open-entry,.filter>a,.toolbar>a,.quiet):hover{background:#e8f6f0;border-color:#95baae}
+.ksan-admin main :is(button.primary,a.primary){background:#096d59;border:1px solid #096d59;color:#fff}
+.ksan-admin main :is(button.primary,a.primary):hover{background:#085344;color:white}
+.ksan-admin main button.danger{background:#fff5f3;color:#9e3024;border-color:#edb3ab}
+.ksan-admin main button.danger:hover{background:#a63122;color:white}
+.ksan-admin main button[disabled]{opacity:.65;cursor:not-allowed}
+.ksan-admin main :is(input:not([type=hidden],[type=checkbox],[type=radio]),select,textarea){
+  box-sizing:border-box;min-height:var(--control);margin:0;padding:10px 12px;
+  font-size:14px;font-weight:400;line-height:1.45;border-radius:var(--small);background:#fcfdfd;border:1px solid #c8d4d9
+}
+.ksan-admin main :is(select:not([multiple]),input:not([type=checkbox],[type=radio],[type=file],[type=hidden])){height:var(--control)}
+.ksan-admin main select:not([multiple]){text-overflow:ellipsis;padding-right:24px}
+.ksan-admin main input[type=file]{padding:6px;max-width:100%;min-width:0}
+.ksan-admin input::file-selector-button{border:0;border-radius:7px;background:#e4f2ee;color:#165c50;padding:7px 10px;margin-right:10px;cursor:pointer}
+.ksan-admin .content :is(input[type=checkbox],input[type=radio]){width:18px;height:18px;margin:0;flex:none;align-self:center}
+.ksan-admin main :is(input,textarea)::placeholder,.ksan-admin .nav-search input::placeholder{font-weight:400;color:#647683;opacity:1}
+.ksan-admin main label{font-size:13px;font-weight:600;line-height:1.45;margin:0 0 14px;min-width:0}
+.ksan-admin main label>:is(input:not([type=hidden],[type=checkbox],[type=radio]),textarea,select,.password-input,.choice){display:block;width:100%;margin-top:7px}
+.ksan-admin main label.check,.ksan-admin main .bulk-select-all{display:flex;align-items:center;gap:9px;min-height:var(--control);margin:0;cursor:pointer}
+.ksan-admin .password-input{position:relative;display:block;width:100%}
+.ksan-admin main .password-input input{width:100%;margin:0;padding-right:93px!important}
+.ksan-admin main .password-input button.reveal{position:absolute;inset:1px 3px 1px auto;padding:0 11px;background:transparent;font-size:13px;border:0;color:var(--accent);min-height:0}
+.ksan-admin :is(button,a,select,input,textarea,summary):focus-visible{outline:3px solid #40aa92;outline-offset:2px}
+.ksan-admin .content .notice{margin:0 0 16px;padding:14px 16px;font-size:13px}
+.ksan-admin main .notice>p{margin:0}
+.ksan-admin .notice>p+p{padding-top:6px}
+.ksan-admin main .narrow{width:100%;max-width:640px}
+.ksan-admin main .login-box{max-width:min(440px,100%);padding:clamp(18px,3vw,34px);box-shadow:0 16px 52px #0f393812}
+.ksan-admin .login-box .eyebrow{margin-bottom:12px}
+.ksan-admin .login-box .primary{margin-top:6px}
+.ksan-admin .login-box .muted{margin:0 0 20px}
+.ksan-admin .layout:not(:has(aside.admin-sidebar)) .content{margin:auto}
+.ksan-admin .content .toolbar,.ksan-admin .content .section-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+.ksan-admin .content :is(.toolbar,.section-heading) h2{margin:0}
+.ksan-admin .content .section-heading a{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;min-height:32px}
+.ksan-admin .content :is(.tabs,.media-tabs,.jump,.child-tabs){gap:8px;display:flex;flex-wrap:wrap;align-items:stretch;margin:0 0 var(--space)}
+.ksan-admin .content :is(.tabs,.media-tabs,.jump,.child-tabs) a{font-size:13px;min-height:40px;padding:9px 13px;flex:0 1 auto}
+.ksan-admin .content :is(.tabs,.media-tabs,.child-tabs) a:is(.active,[aria-current=page]){color:white;background:#096d59;border-color:#096d59}
+.ksan-admin main .pagination{margin:12px 0;align-items:center;gap:10px}
+.ksan-admin main .pagination-pages{gap:6px;align-items:center}
+.ksan-admin main :is(.page-number,.page-direction){min-width:38px;min-height:38px;padding:7px 10px}
+.ksan-admin main .page-number.is-current{background:var(--accent);color:white;border-color:var(--accent)}
+/* Contextual help. The visual question mark has a larger hit target. */
+.ksan-admin main button.help-trigger{
+  position:relative;z-index:1;display:inline-grid;place-items:center;vertical-align:middle;
+  flex:0 0 32px;width:32px;height:32px;min-height:32px;min-width:32px;margin:0;padding:0;
+  background:transparent;border:0;border-radius:50%;font:650 13px/1 system-ui;color:#426b65;cursor:help
+}
+.ksan-admin main button.help-trigger:before{content:"";position:absolute;inset:6px;z-index:-1;background:#f0f7f5;border:1px solid #abcac3;border-radius:50%}
+.ksan-admin main button.help-trigger:is(:hover,:focus-visible,[aria-expanded=true]){color:white}
+.ksan-admin main button.help-trigger:is(:hover,:focus-visible,[aria-expanded=true]):before{background:#0b705c;border-color:#0b705c}
+.ksan-admin .explanation{
+  position:fixed;inset:auto;margin:0;padding:22px;border-radius:18px;max-width:none;width:min(365px,100vw - 24px);
+  max-height:calc(100dvh - 24px);overflow:auto;border:1px solid #caddd7;color:#203744;background:white;
+  box-shadow:0 15px 64px #0f302b2b;overflow-wrap:anywhere;overscroll-behavior:contain
+}
+.ksan-admin .explanation::backdrop{background:#0b2a3033}
+.ksan-admin .explanation h2{margin:0 30px 12px 0;font-size:17px;font-weight:700;color:#0c6151;line-height:1.35}
+.ksan-admin .explanation p{margin:0;color:#354d5c;font-size:15px;line-height:1.58}
+.ksan-admin .explanation button{position:absolute;right:9px;top:10px;background:#f2f6f7;color:#304855;border:0;padding:0;width:38px;height:38px;border-radius:50%;font:400 25px/1 system-ui}
+html.showing-explanation{overflow:hidden;scrollbar-gutter:stable}
+/* Header & navigation */
+.ksan-admin header.top{padding:0 24px;min-height:68px}
+.ksan-admin header.top .brand{gap:10px}
+.ksan-admin header.top .top-right{gap:16px;align-items:center}
+.ksan-admin header.top :is(.user-badge,.text-button,.top-right>a){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;font-size:13px;line-height:1.3}
+.ksan-admin header.top .user-badge{padding-right:16px;border-right:1px solid #37555c}
+.ksan-admin .user-badge svg{color:#8ce7c9}
+.ksan-admin .layout{min-height:calc(100vh - 68px)}
+.ksan-admin aside.admin-sidebar{padding:20px 14px 22px;width:260px;scrollbar-width:thin}
+.ksan-admin aside.admin-sidebar .nav-home{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:650;margin:12px 0 6px;padding:9px 12px;font-size:14px;background:transparent;color:var(--ink)!important}
+.ksan-admin aside.admin-sidebar .nav-home span{display:flex;align-items:center}
+.ksan-admin aside.admin-sidebar .nav-section>summary{min-height:46px;line-height:1.4;padding:9px 12px!important;font-weight:600}
+.ksan-admin aside.admin-sidebar .nav-section>summary:hover,.ksan-admin aside.admin-sidebar a.nav-home:not([aria-current]):hover{background:#eff7f5;border-radius:10px;text-decoration:none}
+.ksan-admin aside.admin-sidebar .nav-section-body{margin:2px 0 8px 20px;padding:0 0 0 10px}
+.ksan-admin aside.admin-sidebar .nav-branch>summary{font-size:12px;padding:9px 6px;color:#57717b}
+.ksan-admin aside.admin-sidebar .nav-link[aria-current]{border:0}
+.ksan-admin aside.admin-sidebar a.nav-public{display:flex;gap:8px;align-items:center}
+.ksan-admin .lookup{margin:0 0 16px}
+.ksan-admin .lookup .nav-search,.ksan-admin main .tool-search{position:relative;display:block;margin:0}
+.ksan-admin .lookup .nav-search input,.ksan-admin main .tool-search input{width:100%;margin:0;padding:10px 12px 10px 40px;height:var(--control);font-size:14px}
+.ksan-admin :is(.nav-search,.tool-search)>.ui-icon{position:absolute;top:50%;left:13px;transform:translateY(-50%);color:#607987;pointer-events:none}
+.ksan-admin .path-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin:0 0 18px}
+.ksan-admin main .path-row :is(.trail,.breadcrumbs){margin:0;gap:4px 8px;line-height:1.45}
+.ksan-admin .content .context-nav{position:relative;display:block;width:fit-content;margin:0 0 14px;border:0;padding:0}
+.ksan-admin .content .path-row .context-nav{margin:0}
+.ksan-admin .context-nav>summary{display:flex;gap:12px;align-items:center;color:#24564e;font-size:13px;min-height:36px;border-radius:10px;border:1px solid #d6e1e3;padding:6px 12px;background:white;list-style:none}
+.ksan-admin .context-nav>summary::after,.ksan-admin .navigation-toggle::after{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-4px 2px 0 auto}
+.ksan-admin :is(.context-nav,.navigation-shell)[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.ksan-admin .context-nav>summary::-webkit-details-marker{display:none}
+.ksan-admin main .context-nav .related{display:grid;position:absolute;top:calc(100% + 6px);left:0;z-index:20;padding:6px;gap:0;width:min(265px,100vw - 40px);background:white;box-shadow:0 8px 28px #102e361a;border:1px solid var(--line);border-radius:12px}
+.ksan-admin .content .path-row .related{right:0;left:auto}
+.ksan-admin .context-nav .related a{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;padding:12px;border-radius:8px}
+.ksan-admin .context-nav .related a:hover{background:var(--soft)}
+/* Dashboard */
+.ksan-admin .overview-heading{margin:0 0 20px;align-items:center}
+.ksan-admin .overview-heading h1{margin:0}
+.ksan-admin .overview-heading small{display:inline-flex;gap:7px;align-items:center;margin:0;font-size:13px}
+.ksan-admin .attention{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;background:#fff8e9;border-color:#efdeba;justify-content:space-between;margin:0 0 var(--space);padding:14px var(--space)}
+.ksan-admin .attention h2,.ksan-admin .task-links a{display:flex;align-items:center;gap:10px;font-size:15px;margin:0}
+.ksan-admin .attention h2 .ui-icon{color:#ae6709;width:22px;height:22px}
+.ksan-admin .task-links{margin:0;gap:8px}
+.ksan-admin .task-links a{padding:7px 12px;min-height:40px;font-size:14px;font-weight:600}
+.ksan-admin .task-links a:hover{border-color:#b08a45;text-decoration:none}
+.ksan-admin .dashboard-overview{margin:0 0 24px}
+.ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 20px}
+.ksan-admin .dashboard-metrics .metric-card{position:relative;display:grid;grid-template-rows:auto 1fr auto;align-items:center;padding:16px 18px;gap:10px;background:white;border-radius:var(--radius);box-shadow:var(--shadow)}
+.ksan-admin .metric-label{display:flex;gap:10px;align-items:center;font-size:15px;color:#213646;font-weight:630;line-height:1.35}
+.ksan-admin .metric-label .help-trigger{margin:-3px 0 -3px auto}
+.ksan-admin .metric-label a{color:inherit;text-decoration:none}
+.ksan-admin .metric-label a::before{content:"";position:absolute;inset:0;border-radius:var(--radius)}
+.ksan-admin .metric-icon{display:inline-grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;color:#096a54;background:#e4f6ed}
+.ksan-admin .metric-icon svg{width:20px;height:20px}
+.ksan-admin .metric-card:nth-child(2) .metric-icon{background:#e6f1ff;color:#3266a0}
+.ksan-admin .metric-card:nth-child(3) .metric-icon{background:#f1edfc;color:#6949a0}
+.ksan-admin .metric-card:nth-child(4) .metric-icon{background:#fff1df;color:#a45c17}
+.ksan-admin .metric-card:has(a):is(:hover,:focus-within){border-color:#95bdb4;box-shadow:0 4px 14px #1656430d}
+.ksan-admin .metric-card strong{font-size:30px;font-weight:680;letter-spacing:-.03em;color:var(--ink);line-height:1.2}
+.ksan-admin .metric-states{display:grid;gap:4px;padding-top:10px;border-top:1px solid #e8edef;color:var(--muted);font-size:13px}
+.ksan-admin .metric-states span{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.ksan-admin .metric-states b{font-variant-numeric:tabular-nums;color:#253b49}
+.ksan-admin .secondary .metric-card strong{font-size:24px}
+.ksan-admin .secondary .metric-card small{margin:0;font-size:13px}
+.ksan-admin .media-line{display:flex;gap:8px 24px;align-items:center;flex-wrap:wrap;background:#eaf0f2;border-radius:12px;padding:8px 16px;font-size:13px;color:#48616b}
+.ksan-admin .media-line a{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.ksan-admin .media-line b{color:#253d48;margin-left:4px}
+.ksan-admin .media-line span:last-child{margin-left:auto}
+.ksan-admin main .workspace-grid{align-items:stretch;gap:16px;margin-top:12px}
+.ksan-admin main .workspace-hub{display:flex;flex-direction:column;gap:10px}
+.ksan-admin main .workspace-hub :is(h2,p){margin:0}
+.ksan-admin main .workspace-hub .muted{margin:0;line-height:1.45}
+.ksan-admin .shortcuts .workspace-hub>.hub-links{flex:1}
+.ksan-admin main .hub-links a{min-height:42px}
+.ksan-admin .balance-grid{gap:12px}
+.ksan-admin .balance-card{display:flex;flex-direction:column;gap:10px;min-width:0}
+.ksan-admin .balance-card form{margin-top:auto}
+.ksan-admin .balance-card button{width:100%}
+/* Lists, status and actions */
+.ksan-admin .content .heading{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 18px;margin:0 0 20px}
+.ksan-admin main .heading :is(h1,.primary){margin:0}
+.ksan-admin .heading>div{flex:1 1 270px}
+.ksan-admin main :is(.record-filter,.filter-bar,.media-filters,.workspace-filter,.bulk-bar){
+  max-width:none;width:100%;margin:0 0 16px;display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;background:white;padding:16px;border:1px solid var(--line);border-radius:var(--radius)
+}
+.ksan-admin main :is(.record-filter,.filter-bar,.media-filters,.workspace-filter,.bulk-bar)>label{margin:0;flex:1 1 172px;display:block}
+.ksan-admin .content .record-filter>.tool-search{flex:1 1 220px}
+.ksan-admin .content .record-filter>.publication-filter{width:auto;min-width:150px;flex:0 1 180px}
+.ksan-admin .content .record-filter label.page-size{display:flex;align-items:center;gap:8px;flex:0 0 auto;min-height:var(--control);font-size:13px}
+.ksan-admin .content .record-filter label.page-size select{margin:0;width:80px}
+.ksan-admin .content .record-filter>button{min-width:108px}
+.ksan-admin .content .list-info{margin:0 0 8px;line-height:1.4;font-size:14px}
+.ksan-admin .list-info b{margin-left:4px;color:#273f4d}
+.ksan-admin main .record-list{margin:0 0 14px}
+.ksan-admin main .record-list table{width:100%;table-layout:auto;min-width:0}
+.ksan-admin main .record-list :is(th,td){text-align:left;padding:14px 20px;vertical-align:middle;border-color:#e4eaec}
+.ksan-admin main .record-list th{font-weight:620;letter-spacing:0;font-size:13px;text-transform:none;background:#edf2f4;padding-block:10px}
+.ksan-admin main .record-list :is(td,th):first-child{width:43%}
+.ksan-admin main .record-list :is(td,th):last-child:not([colspan]){width:145px;text-align:right}
+.ksan-admin main .record-list .open-entry{min-width:105px;min-height:38px;white-space:nowrap;padding:8px 14px;font-size:13px}
+.ksan-admin .record-list .publication{display:inline-flex;gap:7px;align-items:center;border-radius:30px;background:#edf1f4;color:#485f6e;padding:5px 11px;font-size:13px;font-weight:600;line-height:1.4}
+.ksan-admin .publication::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.ksan-admin .publication[data-state=published]{color:#127050;background:#e5f6ed}
+.ksan-admin .publication[data-state=pending]{color:#8e560e;background:#fff2d6}
+.ksan-admin .content .bulk-bar .bulk-select-all{display:flex;flex:0 1 auto}
+.ksan-admin .content .bulk-bar .bulk-confirm{flex:0 1 140px}
+.ksan-admin .bulk-confirm input[name=confirm]{width:100%}
+.ksan-admin .bulk-bar [data-selected-count]{min-height:var(--control);display:flex;align-items:center;font-size:13px}
+.ksan-admin .content .bulk-bar small{margin:0}
+/* Form rows */
+.ksan-admin .record-sections{gap:16px;margin:0 0 20px;align-items:stretch}
+.ksan-admin main .record-section{margin:0;background:#fff}
+.ksan-admin main .record-section h2{font-size:16px;color:var(--ink);text-transform:none;letter-spacing:0;margin-bottom:12px}
+.ksan-admin main .record-section .child-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));margin:0}
+.ksan-admin main .record-section .child-tabs a{justify-content:space-between;text-align:left;background:#f4f9f8;padding:10px 12px;border-color:#dae9e4}
+.ksan-admin main .record-section .child-tabs a:hover{background:#e2f2eb;color:#125948}
+.ksan-admin .record-section svg{width:16px;height:16px}
+.ksan-admin main .form-grid{margin:0;gap:18px 22px;align-items:start}
+.ksan-admin .form-grid :is(label,.field-section-heading){margin:0}
+.ksan-admin .editor .field-section-heading{font-size:17px;padding:18px 0 0;border-top:1px solid var(--line)}
+.ksan-admin .editor .field-section-heading:first-child{padding-top:0;border:0}
+.ksan-admin .guided-field{position:relative}
+.ksan-admin main .guided-field>label{display:block;margin:0}
+.ksan-admin .guided-field>label>span:first-child{padding-right:36px;min-height:28px;display:flex;align-items:center;line-height:1.35}
+.ksan-admin .guided-field>.help-trigger{position:absolute;right:0;top:-2px}
+.ksan-admin .guided-field .choice{display:grid;gap:8px}
+.ksan-admin .guided-field .choice>:is(select,input){margin:0}
+.ksan-admin .editor .sticky-actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0 0;bottom:8px;z-index:5}
+.ksan-admin .editor .sticky-actions small{margin:0}
+.ksan-admin .editor .sticky-actions small:empty{display:none}
+.ksan-admin .editor .sticky-actions .primary{min-width:162px}
+.ksan-admin .content .sync-controls{background:#fff;border:1px solid #cfe2db}
+.ksan-admin .content .sync-heading{gap:12px;align-items:baseline;margin:0 0 16px;flex-wrap:wrap}
+.ksan-admin .content .sync-heading h2{font-size:18px;margin-bottom:6px}
+.ksan-admin .content :is(.sync-actions,.account-actions,.workspace-actions){display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));align-items:stretch;margin:12px 0}
+.ksan-admin .content .sync-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ksan-admin .content .sync-actions .sync-worker-select{display:flex;justify-content:space-between;gap:10px;padding:0 12px;width:100%;font-size:14px}
+.ksan-admin .content .sync-actions .sync-worker-select select{width:86px;margin:0}
+.ksan-admin .content :is(.sync-actions,.account-actions,.workspace-actions) button{width:100%;height:100%;min-height:var(--control);font-size:13px;line-height:1.4}
+.ksan-admin main .sync-actions button[value=products]:last-child:nth-of-type(9){grid-column:1/-1}
+.ksan-admin .backup-actions,.ksan-admin .text-languages,.ksan-admin .grant-grid{gap:16px}
+.ksan-admin .content .backup-actions>.panel{display:flex;flex-direction:column}
+.ksan-admin .content .backup-actions>.panel>form{display:flex;flex-direction:column;flex:1}
+.ksan-admin .content .backup-actions form button.primary{margin-top:auto}
+.ksan-admin .content .rights{padding:12px 16px}
+.ksan-admin .content .media-tile-body{padding:14px}
+.ksan-admin .content .media-tile-body a{overflow-wrap:anywhere}
+.ksan-admin .content .tabs a,.ksan-admin .content .media-tabs a{flex:1 1 135px}
+.ksan-admin .content .media-tabs a:not(.active){border:1px solid #d5e0e1;color:#254d48;background:#fff}
+.ksan-admin main :is(.workspace-wrap,.workspace-text){overflow-wrap:anywhere}
+/* Settings */
+.ksan-admin main .safety-note{display:block;max-width:none;padding:9px 16px;background:#fffaed;border:1px solid #f1e2bf;color:#764d16}
+.ksan-admin main .setting-tools{display:grid;grid-template-columns:minmax(180px,1fr) repeat(3,auto);align-items:center;gap:12px 16px;padding:16px}
+.ksan-admin main .setting-tools [data-change-count]{grid-column:1/-1;font-size:13px;line-height:1.4}
+.ksan-admin main .setting-tools .tool-search{margin:0}
+.ksan-admin .settings-layout{display:grid;grid-template-columns:202px minmax(0,1fr);align-items:start;gap:18px}
+.ksan-admin .settings-layout .setting-picker{display:none}
+.ksan-admin main nav.setting-tabs{display:flex;flex-direction:column;flex-wrap:nowrap;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px;gap:3px;position:sticky;top:10px;max-height:calc(100dvh - 20px);overflow-y:auto;scrollbar-width:thin}
+.ksan-admin main nav.setting-tabs a{justify-content:flex-start;text-align:left;border:0;font-size:13px;padding:10px 12px;flex:none}
+.ksan-admin main nav.setting-tabs a:not([data-current]){color:#3e535f;background:transparent}
+.ksan-admin main nav.setting-tabs a:not([data-current]):hover{background:#eff7f4;color:var(--accent)}
+.ksan-admin .system-settings-form{margin:0;min-width:0}
+.ksan-admin .system-settings-form .settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ksan-admin .content .settings-grid .setting-field{display:flex;flex-direction:column;margin:0;padding:16px;gap:10px;border-radius:12px;background:#fcfdfd}
+.ksan-admin .settings-grid .setting-field.changed{border-color:#68ae96;background:#f3fbf7}
+.ksan-admin .setting-wide{grid-column:1/-1}
+.ksan-admin .setting-caption{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:1}
+.ksan-admin .setting-caption label{line-height:1.4;margin:0;font-weight:650;font-size:14px;color:#243d4a}
+.ksan-admin .setting-caption .help-trigger{margin-right:-5px}
+.ksan-admin main .setting-field :is(.field-value input,.field-value select,.field-value textarea,.setting-action select){background:white;width:100%;font-size:14px}
+.ksan-admin .content .setting-meta{display:flex;gap:8px;margin:0;flex-wrap:wrap;font-size:12px;min-height:20px;color:#4f6270}
+.ksan-admin .content .source-badge{background:#e9f1f3;border-radius:6px;color:#465e6a;padding:3px 8px;font-size:11px}
+.ksan-admin .content .setting-field label.setting-action{margin:0;font-weight:500;line-height:1.4;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px}
+.ksan-admin .content .setting-action select{margin:0;font-size:13px;padding-left:9px}
+.ksan-admin .technical-name{font-size:12px;color:var(--muted)}
+.ksan-admin .technical-name summary{font-size:12px;padding:4px 0}
+.ksan-admin .technical-name code{overflow-wrap:anywhere}
+@container (max-width:980px){
+  .ksan-admin .settings-layout{display:block}
+  .ksan-admin .settings-layout .setting-picker{display:block;width:100%;margin-bottom:14px;font-weight:600;background:white}
+  .ksan-admin .settings-layout .setting-picker+.setting-tabs{display:none}
+  .ksan-admin .settings-layout .setting-tabs{position:static;max-height:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr))}
+  .ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .ksan-admin .dashboard-metrics .metric-card{padding:14px}
+}
+@container (max-width:770px){
+  .ksan-admin main .setting-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ksan-admin .setting-tools .tool-search{grid-column:1/-1}
+  .ksan-admin .setting-tools .check{grid-column:1/-1;min-height:32px}
+  .ksan-admin main .record-filter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:12px}
+  .ksan-admin .content .record-filter>.tool-search{grid-column:1/-1}
+  .ksan-admin .content .record-filter>:is(button,a,select){width:100%;min-width:0}
+  .ksan-admin .content .record-filter>.page-size{display:flex;justify-content:space-between}
+  .ksan-admin .content .record-filter button:last-child{grid-column:1/-1}
+  .ksan-admin .content .record-filter:not(:has(>.publication-filter)) .page-size{grid-column:1/-1;justify-content:flex-start}
+  .ksan-admin .content .sync-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ksan-admin .content .sync-actions .sync-worker-select{grid-column:1/-1;justify-content:flex-start;padding:0}
+  .ksan-admin .content .record-sections{grid-template-columns:1fr}
+  .ksan-admin .media-line{gap:6px 14px}
+  .ksan-admin .media-line span:last-child{margin-left:0}
+  .ksan-admin .system-settings-form .settings-grid{grid-template-columns:minmax(0,1fr)}
+}
+@container (max-width:650px){
+  .ksan-admin main .heading{gap:10px}
+  .ksan-admin .content .heading .primary{width:100%}
+  .ksan-admin .content .path-row{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:16px}
+  .ksan-admin .content .path-row .related{left:0;right:auto}
+  .ksan-admin main .record-list{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+  .ksan-admin main .record-list :is(table,tbody){display:block;width:100%;min-width:0;max-width:100%;border:0;background:transparent}
+  .ksan-admin main .record-list thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  .ksan-admin main .record-list tr{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px;margin:0 0 12px;border:1px solid var(--line);border-radius:14px;background:white}
+  .ksan-admin .content main .record-list td,.ksan-admin main .record-list table tr td:nth-child(n){display:block;width:100%;text-align:left;border:0;background:none;padding:0;margin:0;font-size:14px;min-width:0;max-width:100%}
+  .ksan-admin main .record-list tr td:nth-child(2):empty{display:none}
+  .ksan-admin main .record-list tr td::before{display:none}
+  .ksan-admin main .record-list .open-entry{width:100%;min-height:44px;background:#edf7f3;border-color:#dbece6}
+  .ksan-admin .content .form-grid,.ksan-admin .content .text-languages,.ksan-admin .content .backup-actions,.ksan-admin .content .grant-grid{grid-template-columns:minmax(0,1fr)}
+  .ksan-admin .content .workspace-actions{grid-template-columns:1fr}
+  .ksan-admin main :is(.media-filters,.filter-bar,.workspace-filter,.bulk-bar){display:grid;grid-template-columns:1fr;gap:12px}
+  .ksan-admin .content .bulk-bar .bulk-confirm{width:100%}
+  .ksan-admin main :is(.media-filters,.filter-bar,.workspace-filter,.bulk-bar)>:is(button,a){width:100%}
+  .ksan-admin main .editor .sticky-actions{justify-content:stretch;gap:6px}
+  .ksan-admin main .editor .sticky-actions .primary{width:100%}
+  .ksan-admin main .editor .sticky-actions small{text-align:center;width:100%}
+}
+@container (max-width:510px){
+  .ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{gap:10px;margin-bottom:18px}
+  .ksan-admin .dashboard-metrics .metric-card{padding:12px;gap:7px;border-radius:14px}
+  .ksan-admin .metric-label{gap:2px;justify-content:space-between;font-size:13px}
+  .ksan-admin .metric-label .help-trigger{margin:-3px 0 -3px 0}
+  .ksan-admin .metric-icon{display:none}
+  .ksan-admin .metric-states{font-size:12px;line-height:1.45;gap:4px;padding-top:7px}
+  .ksan-admin .secondary .metric-card small{font-size:12px}
+  .ksan-admin .dashboard-metrics .metric-card strong{font-size:24px}
+  .ksan-admin .overview-heading{gap:6px;margin-bottom:15px}
+  .ksan-admin .overview-heading small{font-size:12px}
+  .ksan-admin .attention{padding:12px 14px;gap:8px}
+  .ksan-admin .attention h2{font-size:14px}
+  .ksan-admin .task-links{display:grid;width:100%}
+  .ksan-admin .task-links a{justify-content:flex-start;font-size:14px;min-height:44px}
+  .ksan-admin .task-links a b{margin-left:auto}
+  .ksan-admin .media-line a{width:100%}
+  .ksan-admin .content .task-links a{gap:10px}
+  .ksan-admin .content .sync-actions{grid-template-columns:1fr;grid-auto-rows:auto}
+  .ksan-admin .content :is(.tabs,.media-tabs,.jump){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .ksan-admin .content :is(.tabs,.media-tabs,.jump) a{font-size:13px;padding:9px 7px;min-height:44px}
+  .ksan-admin .content :is(.tabs,.media-tabs,.jump) a:last-child:nth-child(odd){grid-column:1/-1}
+  .ksan-admin main .record-filter{padding:14px}
+  .ksan-admin .content .record-filter>.publication-filter{grid-column:1/-1}
+  .ksan-admin .content .record-filter .page-size{grid-column:1/-1}
+  .ksan-admin .content .record-filter label.page-size select{width:50%}
+  .ksan-admin .content .setting-tools{padding:12px}
+  .ksan-admin main .setting-tools :is(button,.primary){padding:9px 6px;font-size:13px}
+  .ksan-admin .content .setting-field label.setting-action{grid-template-columns:minmax(0,1fr);gap:6px}
+  .ksan-admin main .setting-field label.setting-action select{font-size:14px}
+  .ksan-admin .content .settings-grid .setting-field{padding:13px}
+  .ksan-admin .content :is(.narrow,.panel,.danger-zone,.media-action-form,.prompt-editor)>button:not(.help-trigger,.reveal),.ksan-admin main .panel>a.primary{width:100%}
+  .ksan-admin .content :is(.panel,.narrow,.danger-zone)>form>button:not(.help-trigger,.reveal){width:100%}
+  .ksan-admin .content .command-line button{width:100%}
+}
+@container (max-width:335px){
+  .ksan-admin main .dashboard-metrics .metric-card{padding:9px}
+  .ksan-admin main .metric-label,.ksan-admin main .metric-states{font-size:11.5px}
+  .ksan-admin main .metric-states span{gap:1px}
+  .ksan-admin .content .tabs{grid-template-columns:1fr}
+}
+@media(max-width:800px){
+  body.ksan-admin{--space:16px;--radius:14px}
+  .ksan-admin .content{padding:18px 14px 36px}
+  .ksan-admin .layout{display:block}
+  .ksan-admin header.top{padding:10px 14px;min-height:60px;gap:10px}
+  .ksan-admin header.top .brand{gap:7px;font-size:18px}
+  .ksan-admin header.top .top-right{gap:10px}
+  .ksan-admin header.top .text-button{padding:7px 10px}
+  .ksan-admin aside.admin-sidebar{padding:0 14px;width:100%;max-height:none;border:0;border-bottom:1px solid var(--line)}
+  .ksan-admin aside.admin-sidebar .navigation-shell{margin:0;padding:0}
+  .ksan-admin aside.admin-sidebar .navigation-toggle{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 2px;list-style:none}
+  .ksan-admin .navigation-toggle::-webkit-details-marker{display:none}
+  .ksan-admin .navigation-shell[open] .lookup{margin:6px 0 12px}
+  .ksan-admin aside.admin-sidebar a.nav-link{padding:12px 10px;min-height:44px}
+  .ksan-admin .content h1{font-size:24px;margin-top:0}
+  .ksan-admin .content .overview-heading h1{margin-bottom:0}
+  .ksan-admin main .safety-note{font-size:13px;line-height:1.55}
+  .ksan-admin .content .setting-caption .help-trigger{margin-right:-3px}
+  .ksan-admin main button.help-trigger{min-width:36px;width:36px;height:36px}
+  .ksan-admin main button.help-trigger:before{inset:7px}
+  .ksan-admin .guided-field>.help-trigger{top:-4px}
+  .ksan-admin .content :is(.tool-search input,input:not([type=hidden],[type=checkbox],[type=radio],[type=file]),select,textarea),.ksan-admin .lookup .nav-search input{font-size:16px}
+  .ksan-admin .content .login-box{margin:4vh auto}
+}
+@media(max-width:640px){
+  .ksan-admin header.top .top-right .user-badge,.ksan-admin header.top .brand span,.ksan-admin header.top .text-button svg{display:none}
+  .ksan-admin .explanation{padding:24px 20px max(24px,env(safe-area-inset-bottom))}
+  .ksan-admin .explanation button{min-height:42px;width:42px}
+}
+@media(max-width:355px){
+  .ksan-admin header.top .brand-mark{display:none}
+  .ksan-admin header.top .top-right a{font-size:12px}
+}
+/* Form controls inside table and toolbar contexts. */
+.ksan-admin main.content label.tool-search>input:not([type=hidden]){margin:0;padding:9px 10px 9px 41px}
+.ksan-admin main.content .safety-note{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ksan-admin main.content .safety-note button.help-trigger{margin:0}
+.ksan-admin .setting-tabs a[data-current]{font-weight:650}
+.ksan-admin .editor>.guided-field .help-trigger{align-self:start}
+.ksan-admin .dashboard-metrics .metric-card:not(:has(.help-trigger)) .metric-label{flex-wrap:wrap}
+.ksan-admin .setting-caption:has(small){flex-wrap:wrap}
+.ksan-admin .content .record-list th button.help-trigger{margin-left:3px}
+.ksan-admin .content .record-list td[colspan]{text-align:center;padding:24px}
+.ksan-admin .content .sync-actions .sync-worker-select select{height:var(--control);padding:8px 12px}
+.ksan-admin .content .sync-actions .sync-worker-select{min-width:0}
+.ksan-admin .content .media-filters label.page-size select{width:100%}
+.ksan-admin main .record-section:last-child:nth-child(odd){grid-column:1/-1}
+.ksan-admin main .record-section:last-child:nth-child(odd) .child-tabs{grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr))}
+.ksan-admin .content .record-section .child-tabs a:only-child{width:100%}
+.ksan-admin .content .record-list td strong{font-size:14px}
+.ksan-admin .content .filter-bar label:first-child{flex-grow:2}
+.ksan-admin .content .setting-field .field-value input,.ksan-admin .content .setting-field .field-value select{margin-top:0}
+.ksan-admin .content .settings-grid .source-badge{font-size:12px}
+.ksan-admin main .path-row .context-nav[open]{z-index:25}
+@media(min-width:801px){
+  .ksan-admin .layout:has(aside.admin-sidebar){background:linear-gradient(to right,#fff 259px,var(--line) 259px,var(--line) 260px,transparent 260px)}
+}
+@container(max-width:650px){
+  .ksan-admin .content .record-list table tbody tr td:last-child:not([colspan]){width:100%;text-align:left}
+  .ksan-admin main .record-list table,.ksan-admin main .record-list tbody{background:transparent}
+  .ksan-admin main .record-list table tr td:first-child strong{font-size:15px}
+  .ksan-admin .content .record-list table tbody tr:has(.publication):not(:has(.seller-record-identity,.domain-address,.link-statistics,td small)){
+    grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px
+  }
+  .ksan-admin .content .record-list table tbody tr:has(.publication):not(:has(.seller-record-identity,.domain-address,.link-statistics,td small)) td:last-child{
+    width:auto;grid-column:2;grid-row:1/3;text-align:right
+  }
+  .ksan-admin .content .record-list .publication{font-size:12px;padding:4px 9px}
+  .ksan-admin .content .record-list .open-entry{min-width:90px;padding:9px 12px}
+  .ksan-admin .content .record-list{border:none;background:none;box-shadow:none}
+  .ksan-admin .content .record-list tbody tr{background:white}
+}
+@container(max-width:510px){
+  .ksan-admin .content .record-filter:has(>.publication-filter) {grid-template-columns:minmax(0,1fr) 110px;gap:12px}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.tool-search{grid-column:1/-1}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.publication-filter{grid-column:1;grid-row:2;align-self:end}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.page-size{grid-column:2;grid-row:2;flex-direction:column;align-items:flex-start;gap:4px;font-size:12px;line-height:1.3}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.page-size select{width:100%}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>button:not(:last-child){min-width:0}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>a{font-size:13px;padding:8px}
+}
+@container(max-width:355px){
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.publication-filter{grid-column:1/-1}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.page-size{grid-column:1/-1;grid-row:3;flex-direction:row;align-items:center}
+  .ksan-admin .content .record-filter:has(>.publication-filter)>.page-size select{width:50%}
+}
+.ksan-admin .content .record-filter .publication-filter span{display:none}
+.ksan-admin .content .record-filter .publication-filter select{width:100%;margin:0}
+.ksan-admin main .scanner-toolbar{justify-content:flex-start;gap:12px;margin-bottom:20px}
+.ksan-admin main .scanner-card .toolbar h2{margin-bottom:8px;font-size:19px}
+.ksan-admin main .scanner-card .scanner-summary{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted)}
+.ksan-admin .scanner-summary b{color:var(--ink);font-weight:620}
+.ksan-admin main .scanner-card .sync-compact{border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:14px 0 0;margin-top:16px}
+.ksan-admin .content .sync-explainer{margin-top:12px;font-size:13px}
+.ksan-admin .sync-explainer summary{font-weight:600;color:var(--accent);padding-block:8px}
+.ksan-admin .content .media-detail-grid button:not(.help-trigger){width:100%}
+.ksan-admin .content .media-detail-grid .media-action-form{margin:14px 0}
+.ksan-admin .content .media-action-form:has([value=approve]){grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr))}
+.ksan-admin .content .media-action-form label{margin-bottom:0}
+.ksan-admin .content .employee-data,.ksan-admin .content .grant-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ksan-admin .content .employee-data{margin:0 0 22px;align-items:end}
+.ksan-admin .content .employee-data label{margin:0}
+.ksan-admin .content .rights{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;padding:6px 16px 10px}
+.ksan-admin .content .rights legend{font-size:14px}
+.ksan-admin .content .rights label.check{display:flex}
+.ksan-admin .content .backup-actions>section.panel{margin:0;gap:12px}
+.ksan-admin .content .backup-actions{margin-bottom:20px}
+.ksan-admin .content .backup-actions>section.panel :is(h2,p,label){margin:0}
+.ksan-admin .content .backup-actions>section.panel>form{gap:16px}
+.ksan-admin .content .backup-actions>section.panel>form button:not(.reveal,.help-trigger){margin-top:auto;width:100%}
+.ksan-admin .content .backup-actions>section.panel>form input[type=file]{padding:4px;height:var(--control)}
+@supports(grid-template-rows:subgrid){
+  .ksan-admin .content .backup-actions>section.panel{display:grid;grid-row:span 3;grid-template-rows:subgrid}
+}
+@container(max-width:770px){
+  .ksan-admin .content .record-filter>.publication-filter{width:100%;min-width:0}
+  .ksan-admin .content :is(.media-detail-grid,.employee-data,.grant-grid,.backup-actions){grid-template-columns:1fr}
+  .ksan-admin .content .backup-actions>section.panel{display:flex;grid-row:auto}
+  .ksan-admin .content .scanner-card .toolbar>a{min-height:44px}
+}
+@container(max-width:510px){
+  .ksan-admin main .scanner-toolbar>a,.ksan-admin .content .scanner-card .toolbar>a{width:100%}
+  .ksan-admin .content .record-filter .publication-filter span{display:block;font-size:12px;margin-bottom:4px;line-height:1.3}
+  .ksan-admin .content .record-filter .publication-filter select{font-size:15px}
+  .ksan-admin .content .backup-actions>section.panel{gap:10px}
+  .ksan-admin main .scanner-summary{flex-direction:column}
+  .ksan-admin .content .media-detail-grid .media-action-form{grid-template-columns:1fr}
+}
+@container(min-width:881px) and (max-width:980px){
+  .ksan-admin .dashboard-metrics,.ksan-admin .dashboard-metrics.secondary{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ksan-admin .dashboard-metrics .metric-card{padding:12px}
+  .ksan-admin .metric-label{gap:6px;font-size:14px}
+  .ksan-admin .metric-label .metric-icon{width:29px;height:29px}
+}
+@container(max-width:335px){
+  .ksan-admin .metric-label{font-size:11px;gap:0}
+  .ksan-admin main .metric-label button.help-trigger{min-width:32px;width:32px}
+}

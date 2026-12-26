@@ -1,0 +1,1 @@
+<label class="page-size">На странице <select name="per_page"><?php foreach(\App\Ksan\Admin\Pagination::SIZES as $size): ?><option value="<?= $size ?>" <?= $perPage===$size?'selected':'' ?>><?= $size ?></option><?php endforeach; ?></select></label>

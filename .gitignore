@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.ksan.example
+/vendor/
+/node_modules/
+/storage/
+*.sqlite*
+*.log
+*.key
+*.pem
+*.bak
+*.zip
+__pycache__/

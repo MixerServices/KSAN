@@ -1,0 +1,34 @@
+<?php
+declare(strict_types=1);
+namespace Illuminate\Contracts\Queue {interface ShouldQueue{}}
+namespace Illuminate\Contracts\Bus {interface Dispatcher{public function dispatch($job);}}
+namespace Illuminate\Bus {trait Queueable{public ?string $connection=null;public ?string $queue=null;public function onConnection($v):static{$this->connection=$v;return $this;}public function onQueue($v):static{$this->queue=$v;return $this;}}}
+namespace Illuminate\Foundation\Bus {trait Dispatchable{}}
+namespace Illuminate\Queue {trait SerializesModels{}trait InteractsWithQueue{}}
+namespace Illuminate\Console {class Command{public array $options=[],$arguments=[],$lines=[];public function option($n){return $this->options[$n]??null;}public function argument($n){return $this->arguments[$n]??null;}public function line($s){$this->lines[]=$s;}public function info($s){$this->line($s);}public function error($s){$this->line($s);}public function trap(...$a){}public function untrap(){}public function getOutput(){return new class($this){public function __construct(private object $c){}public function writeln($s,...$a){$this->c->line($s);}};}}}
+namespace Symfony\Component\Console\Formatter{class OutputFormatter{public static function escape($s){return $s;}}}
+namespace Symfony\Component\Console\Output{interface OutputInterface{const OUTPUT_RAW=1;}}
+namespace App\Ksan\Parser{
+ class Settings{public function __construct(private array $s,private \App\Ksan\Db $db){}public function platform($p):array{return $this->s;}public function catalog():\App\Ksan\Db{return $this->db;}}
+ class Runner{public array $calls=[],$outcomes=[];public function run(...$args):array{$this->calls[]=$args;$id=(int)$args[1];if(isset($args['stop'])&&($args['stop'])())return ['status'=>'cancelled','account_id'=>$id,'error_code'=>'CANCELLED'];return $this->outcomes[$id]??['status'=>'succeeded','account_id'=>$id,'stage'=>['authentication'=>'authenticated']];}}
+}
+namespace{
+require __DIR__.'/bootstrap.php';
+use App\Ksan\Parser\{AccountCheckWorker,SyncStore,SyncDispatcher,Settings,Runner};use App\Ksan\Console\Parser\ParserSyncCommand;use App\Ksan\Text;
+$checks=[];function ca(bool $v,string $s){global $checks;$checks[]=['name'=>$s,'passed'=>$v];if(!$v)fwrite(STDERR,"FAIL $s\n");}
+$root=dirname(__DIR__,2);$dir=sys_get_temp_dir().'/ksan-v32-accounts-'.bin2hex(random_bytes(5));mkdir($dir,0700,true);$db=test_db($dir.'/catalog.sqlite');$db->pdo->exec(file_get_contents($root.'/database/ksan/catalog.sql'));
+$p=$db->insert('platforms',['code'=>'accounts32','name'=>'Test','status'=>'published']);$db->insert('parser_platform_settings',['platform_id'=>$p,'module'=>'bumerang','enabled'=>1,'updated_at'=>date('c')]);
+for($i=0;$i<3;$i++)$db->insert('parser_accounts',['platform_id'=>$p,'login_hash'=>hash('sha256','synthetic-'.$i),'login_encrypted'=>'test','password_encrypted'=>'test','enabled'=>$i<2?1:0,'created_at'=>date('c'),'updated_at'=>date('c')]);
+$tasks=new SyncStore($db,$dir.'/profiles');$runner=new Runner;$r=$tasks->start($p,'accounts');$events=[];$out=(new AccountCheckWorker($runner,$tasks))->run($r['id'],['headless'=>false],function($n,$d)use(&$events){$events[]=[$n,$d];});
+ca($out['done']&&$out['counts']['done']===2&&count($runner->calls)===2,'all enabled accounts checked once');
+foreach($runner->calls as $a)ca($a[2]==='auth.verify'&&$a['strictAccount']===true&&$a[4]['headless']===false,'real liveness step, strict account, headed forwarded');
+$runner=new Runner;$runner->outcomes[1]=['status'=>'failed','account_id'=>null,'error_code'=>'PROFILE_BUSY'];$r=$tasks->start($p,'accounts');$out=(new AccountCheckWorker($runner,$tasks))->run($r['id']);ca($out['busy']&&!$out['done']&&($out['counts']['pending']??0)===1&&($out['counts']['done']??0)===1,'busy account stays pending while other free accounts are checked');ca((int)$db->value("SELECT attempts FROM parser_sync_tasks WHERE run_id=? AND target='1'",[$r['id']])===0,'busy retry does not consume task attempts');unset($runner->outcomes[1]);$out=(new AccountCheckWorker($runner,$tasks))->run($r['id']);ca($out['done']&&$out['counts']['done']===2,'pending accounts complete after profile is free');
+$runner=new Runner;$runner->outcomes[1]=['status'=>'failed','account_id'=>1,'error_code'=>'AUTH_REJECTED'];$r=$tasks->start($p,'accounts');$out=(new AccountCheckWorker($runner,$tasks))->run($r['id']);ca($out['done']&&$out['counts']['failed']===1&&$out['counts']['done']===1,'rejected account does not prevent remaining accounts from being checked');
+$cfg=require $root.'/config/ksan-parser.php';$settings=new Settings($cfg+['platform_id'=>$p],$db);$dispatcher=new SyncDispatcher($settings,$tasks);
+function config($key,$default=null){return ['ksan-parser.queue_connection'=>'database','queue.connections.database'=>['driver'=>'database','retry_after'=>43200],'ksan-parser.queue'=>'ksan-parser'][$key]??$default;}
+$bus=new class implements \Illuminate\Contracts\Bus\Dispatcher{public array $jobs=[];public function dispatch($j){$this->jobs[]=$j;}};app()->services[\Illuminate\Contracts\Bus\Dispatcher::class]=$bus;
+foreach([['headed'=>true],['log'=>true],['json'=>true],['inline'=>true,'headed'=>true,'headless'=>true],['mode'=>'unknown'],['cities'=>true,'sellers'=>true],['workers'=>6]]as $opts){$cmd=new ParserSyncCommand;$cmd->options=$opts+['workers'=>5];$cmd->arguments=['platform'=>(string)$p];$before=(int)$db->value('SELECT COUNT(*) FROM parser_sync_runs');ca($cmd->handle($dispatcher,$tasks,new Runner)===1&&(int)$db->value('SELECT COUNT(*) FROM parser_sync_runs')===$before,'invalid CLI option rejected before creating a campaign: '.Text::json($opts));}
+$cmd=new ParserSyncCommand;$cmd->options=['workers'=>5,'accounts'=>true,'inline'=>true,'headed'=>true,'log'=>true];$cmd->arguments=['platform'=>(string)$p];$runner=new Runner;ca($cmd->handle($dispatcher,$tasks,$runner)===0&&count($runner->calls)===2&&count($bus->jobs)===0,'headed inline account check completes with no Laravel queue dispatch');ca(str_contains(implode("\n",$cmd->lines),'вход подтверждён'),'safe live log includes account results');
+foreach(['cities','categories','sellers','descriptions','accounts']as $mode){$cmd=new ParserSyncCommand;$cmd->options=[$mode=>true,'workers'=>5];$cmd->arguments=['platform'=>(string)$p];$before=count($bus->jobs);ca($cmd->handle($dispatcher,$tasks,new Runner)===0,'CLI queues mode '.$mode);$r=$tasks->latest($p);ca($r['mode']===$mode&&count($bus->jobs)===$before+2,'workers capped by enabled accounts: '.$mode);$tasks->cancel($r['id']);}
+$report=['suite'=>'v32 account campaigns and CLI modes','checks'=>count($checks),'failed'=>count(array_filter($checks,fn($x)=>!$x['passed'])),'tests'=>$checks,'scope'=>'production workers, dispatcher, command and SQLite with Runner/framework doubles; not real login/queue'];echo Text::json($report)."\n";exit($report['failed']?1:0);
+}

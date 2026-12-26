@@ -1,0 +1,5 @@
+# Install as /etc/cron.d/ksan, owner root:root, mode 0644. Not a user crontab.
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+HOME=/home/ksan
+* * * * * ksan cd /srv/ksan && /usr/bin/php8.3 artisan schedule:run >> /srv/ksan/storage/logs/scheduler.log 2>&1

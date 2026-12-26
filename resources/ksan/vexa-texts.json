@@ -1,0 +1,4856 @@
+{
+  "t_ceecb0a171bf049b": {
+    "source": " · дата требует проверки",
+    "ru": " · дата требует проверки",
+    "en": " · check the date",
+    "section": "cards"
+  },
+  "t_99b22bee72c27e57": {
+    "source": " · обязательное",
+    "ru": " · обязательное",
+    "en": " · required",
+    "section": "chat"
+  },
+  "t_94c7162a12f962f9": {
+    "source": " Напишите «покажи каталог», чтобы посмотреть доступные разделы.",
+    "ru": " Напишите «покажи каталог», чтобы посмотреть доступные разделы.",
+    "en": " Ask “show the catalog” to see the available sections.",
+    "section": "cards"
+  },
+  "t_22d4c8c38cd79bad": {
+    "source": " Ниже следующая подборка; остальные — по кнопке «Показать ещё».",
+    "ru": " Ниже следующая подборка; остальные — по кнопке «Показать ещё».",
+    "en": " Here is the next selection. Use “Show more” for the rest.",
+    "section": "cards"
+  },
+  "t_15f19169e1073c56": {
+    "source": " Показываю подборку; остальные — по кнопке «Показать ещё», когда они есть.",
+    "ru": " Показываю подборку; остальные — по кнопке «Показать ещё», когда они есть.",
+    "en": " Here is a selection. Use “Show more” when additional entries are available.",
+    "section": "cards"
+  },
+  "t_57d6d20a70406c7d": {
+    "source": " для города ",
+    "ru": " для города ",
+    "en": " for the city of ",
+    "section": "chat"
+  },
+  "t_5ab9acd9f3404db2": {
+    "source": " из 5 по ",
+    "ru": " из 5 по ",
+    "en": " out of 5 from ",
+    "section": "chat"
+  },
+  "t_002f580fd12b1eba": {
+    "source": " из отзыва",
+    "ru": " из отзыва",
+    "en": " from a review",
+    "section": "chat"
+  },
+  "t_fbcb2658779af7d2": {
+    "source": " на ",
+    "ru": " на ",
+    "en": " on ",
+    "section": "chat"
+  },
+  "t_545d642c1bbb1a1b": {
+    "source": " на площадке ",
+    "ru": " на площадке ",
+    "en": " on the platform ",
+    "section": "chat"
+  },
+  "t_f159710f36f0e3dd": {
+    "source": " оценкам",
+    "ru": " оценкам",
+    "en": " ratings",
+    "section": "chat"
+  },
+  "t_408a4a28aba779c7": {
+    "source": " по словам и условиям запроса. Сейчас работаю без генерации ИИ: сравнить цены, вес, площадки и оценки можно в карточках. Условия не расширяла молча.",
+    "ru": " по словам и условиям запроса. Сейчас работаю без генерации ИИ: сравнить цены, вес, площадки и оценки можно в карточках. Условия не расширяла молча.",
+    "en": " using the query terms and constraints. I am currently searching without AI generation: compare prices, weights, platforms and ratings in the cards. I did not silently broaden your criteria.",
+    "section": "chat"
+  },
+  "t_e12571ec6475b546": {
+    "source": " под ваш запрос. В карточках можно сравнить цены, условия и отзывы.",
+    "ru": " под ваш запрос. В карточках можно сравнить цены, условия и отзывы.",
+    "en": " for your request. Compare prices, terms and reviews in the cards.",
+    "section": "chat"
+  },
+  "t_4821ba4178ed5b6b": {
+    "source": ", магазины — ",
+    "ru": ", магазины — ",
+    "en": ", stores — ",
+    "section": "chat"
+  },
+  "t_e21f8b884a24e474": {
+    "source": ", предложения товаров — ",
+    "ru": ", предложения товаров — ",
+    "en": ", product offers — ",
+    "section": "chat"
+  },
+  "t_11f729ebc1d9a10a": {
+    "source": ", район ",
+    "ru": ", район ",
+    "en": ", district ",
+    "section": "chat"
+  },
+  "t_e3ac1b430c297b8c": {
+    "source": ". Карточки других площадок могут отличаться.",
+    "ru": ". Карточки других площадок могут отличаться.",
+    "en": ". Cards on other platforms may differ.",
+    "section": "cards"
+  },
+  "t_c751801912c605f3": {
+    "source": ". Снять его можно только серверной командой. Запрет действует также на удаление.",
+    "ru": ". Снять его можно только серверной командой. Запрет действует также на удаление.",
+    "en": ". Only a server command can unlock it. Deletion is also blocked.",
+    "section": "chat"
+  },
+  "t_b45ea1bb3f43f13c": {
+    "source": ". Цены, условия и отзывы — в карточках.",
+    "ru": ". Цены, условия и отзывы — в карточках.",
+    "en": ". See the cards for prices, terms, and reviews.",
+    "section": "chat"
+  },
+  "t_cf6108387c0f2a8e": {
+    "source": ". Это не означает, что товар есть везде.",
+    "ru": ". Это не означает, что товар есть везде.",
+    "en": ". This does not mean the product is offered everywhere.",
+    "section": "cards"
+  },
+  "t_c8e5998f6a3955c2": {
+    "source": "API",
+    "ru": "API",
+    "en": "API",
+    "section": "mirrors"
+  },
+  "t_caf4d382cff42639": {
+    "source": "API KSAN.AI",
+    "ru": "API KSAN.AI",
+    "en": "KSAN.AI API",
+    "section": "chat"
+  },
+  "t_418f1343d34a7886": {
+    "source": "API-вызовов/пользователь/сутки",
+    "ru": "API-вызовов/пользователь/сутки",
+    "en": "API calls/user/day",
+    "section": "chat"
+  },
+  "t_340e3488d8c02e6b": {
+    "source": "ID варианта",
+    "ru": "ID варианта",
+    "en": "Variant ID",
+    "section": "chat"
+  },
+  "t_6e9d60c8db0af9a6": {
+    "source": "ID во внешней площадке",
+    "ru": "ID во внешней площадке",
+    "en": "External platform ID",
+    "section": "chat"
+  },
+  "t_749ea0d649ca8ef3": {
+    "source": "ID города в справочнике площадки",
+    "ru": "ID города в справочнике площадки",
+    "en": "Platform city record ID",
+    "section": "chat"
+  },
+  "t_55eb8e06bd7e8c75": {
+    "source": "ID городов площадок",
+    "ru": "ID городов площадок",
+    "en": "Platform city identifiers",
+    "section": "chat"
+  },
+  "t_f26599f37b74d082": {
+    "source": "ID единого города",
+    "ru": "ID единого города",
+    "en": "Canonical city ID",
+    "section": "chat"
+  },
+  "t_85fe0c22e7a30de9": {
+    "source": "ID единого района",
+    "ru": "ID единого района",
+    "en": "Canonical district ID",
+    "section": "chat"
+  },
+  "t_52e4ac81f7064237": {
+    "source": "ID карточек через запятую",
+    "ru": "ID карточек через запятую",
+    "en": "Card IDs, separated by commas",
+    "section": "chat"
+  },
+  "t_bf962181518f03d3": {
+    "source": "ID карточки продавца",
+    "ru": "ID карточки продавца",
+    "en": "Seller card ID",
+    "section": "chat"
+  },
+  "t_b29fdb71925f915d": {
+    "source": "ID модели товара",
+    "ru": "ID модели товара",
+    "en": "Product model ID",
+    "section": "chat"
+  },
+  "t_3f632256a8bc9d0e": {
+    "source": "ID объединённого продавца",
+    "ru": "ID объединённого продавца",
+    "en": "Unified seller ID",
+    "section": "chat"
+  },
+  "t_cc7c29b165af6729": {
+    "source": "ID площадки",
+    "ru": "ID площадки",
+    "en": "Platform ID",
+    "section": "chat"
+  },
+  "t_e5f6b73e4c90d7ad": {
+    "source": "ID пользователя сайта",
+    "ru": "ID пользователя сайта",
+    "en": "Site user ID",
+    "section": "chat"
+  },
+  "t_25a5d8ca19b4d583": {
+    "source": "ID предложения",
+    "ru": "ID предложения",
+    "en": "Offer ID",
+    "section": "chat"
+  },
+  "t_f22b80c4b7f1c8d0": {
+    "source": "ID района в справочнике площадки",
+    "ru": "ID района в справочнике площадки",
+    "en": "Platform district record ID",
+    "section": "chat"
+  },
+  "t_80a5f5fbc1a58eac": {
+    "source": "ID районов площадок",
+    "ru": "ID районов площадок",
+    "en": "Platform district identifiers",
+    "section": "chat"
+  },
+  "t_bd063195a2ef8dcd": {
+    "source": "ID рекламной цели",
+    "ru": "ID рекламной цели",
+    "en": "Promotion target ID",
+    "section": "chat"
+  },
+  "t_ab39c841a7bc3bba": {
+    "source": "KSAN.AI помогает находить опубликованные площадки, магазины и предложения. Векса объясняет подборки по данным каталога и принимает сообщения о неточностях.",
+    "ru": "KSAN.AI помогает находить опубликованные площадки, магазины и предложения. Векса объясняет подборки по данным каталога и принимает сообщения о неточностях.",
+    "en": "KSAN.AI helps you find published marketplaces, stores and offers. Vexa explains results using the catalogue and accepts reports of incorrect information.",
+    "section": "mirrors"
+  },
+  "t_e29638944f389c8a": {
+    "source": "Ksan · Векса. Изменения каталога журналируются. Приватный интерфейс.",
+    "ru": "Ksan · Векса. Изменения каталога журналируются. Приватный интерфейс.",
+    "en": "Ksan · Vexa. Catalog changes are audited. Private interface.",
+    "section": "chat"
+  },
+  "t_70963d2efac75bd1": {
+    "source": "Offline: ищу по словам, справочникам и условиям",
+    "ru": "Offline: ищу по словам, справочникам и условиям",
+    "en": "Offline: searching keywords, dictionaries and constraints",
+    "section": "chat"
+  },
+  "t_e37e78f4afa9d629": {
+    "source": "POST-запросам нужны сессия этого сайта и CSRF-токен. Токен и идентификатор диалога выдаёт главная страница. Лимиты запросов сохраняются.",
+    "ru": "POST-запросам нужны сессия этого сайта и CSRF-токен. Токен и идентификатор диалога выдаёт главная страница. Лимиты запросов сохраняются.",
+    "en": "POST requests require this site’s session and a CSRF token. The home page supplies the token and conversation ID. Request limits still apply.",
+    "section": "mirrors"
+  },
+  "t_b8ffce7f9c83c58c": {
+    "source": "UID логотипа",
+    "ru": "UID логотипа",
+    "en": "Logo UID",
+    "section": "chat"
+  },
+  "t_dc33d3d7427f0f9e": {
+    "source": "UID миниатюры",
+    "ru": "UID миниатюры",
+    "en": "Thumbnail UID",
+    "section": "chat"
+  },
+  "t_07d9006fd2b3fdca": {
+    "source": "UID файла",
+    "ru": "UID файла",
+    "en": "File UID",
+    "section": "chat"
+  },
+  "t_ca743af58238f721": {
+    "source": "UID фотографии",
+    "ru": "UID фотографии",
+    "en": "Photo UID",
+    "section": "chat"
+  },
+  "t_5dbae100514d1885": {
+    "source": "available — доступна",
+    "ru": "available — доступна",
+    "en": "available — visible",
+    "section": "chat"
+  },
+  "t_76b0116eb96c6ba2": {
+    "source": "offline убирает адрес из всех новых переходов и выдачи.",
+    "ru": "offline убирает адрес из всех новых переходов и выдачи.",
+    "en": "offline removes this address from new results and redirects.",
+    "section": "chat"
+  },
+  "t_da435c21d25c0abd": {
+    "source": "offline — не показывать",
+    "ru": "offline — не показывать",
+    "en": "offline — do not display",
+    "section": "chat"
+  },
+  "t_b231f1bb7f21ad1f": {
+    "source": "· Служебная таблица: только просмотр",
+    "ru": "· Служебная таблица: только просмотр",
+    "en": "· Service table: read only",
+    "section": "chat"
+  },
+  "t_5a06605b473d9b1f": {
+    "source": "· базовая цена предложения. Территориальные цены могут отличаться.",
+    "ru": "· базовая цена предложения. Территориальные цены могут отличаться.",
+    "en": "· base offer price. Regional prices may differ.",
+    "section": "cards"
+  },
+  "t_87a69adbeef7fe16": {
+    "source": "· отзывы о продавце",
+    "ru": "· отзывы о продавце",
+    "en": "· seller reviews",
+    "section": "cards"
+  },
+  "t_ff248edd463ea9f1": {
+    "source": "· пауза до",
+    "ru": "· пауза до",
+    "en": "· paused until",
+    "section": "chat"
+  },
+  "t_8ba06e5dc54ecc33": {
+    "source": "». Мнение автора, не вывод обо всех покупках.",
+    "ru": "». Мнение автора, не вывод обо всех покупках.",
+    "en": "”. This is the reviewer’s opinion, not a conclusion about every purchase.",
+    "section": "chat"
+  },
+  "t_f39d0ce7467b916a": {
+    "source": "». Это мнение автора; частоту проблемы по этой выборке не определяю.",
+    "ru": "». Это мнение автора; частоту проблемы по этой выборке не определяю.",
+    "en": "”. This is the review author's opinion; this sample does not establish how often the issue occurs.",
+    "section": "chat"
+  },
+  "t_e8287e6063acddfd": {
+    "source": "Автор",
+    "ru": "Автор",
+    "en": "Author",
+    "section": "chat"
+  },
+  "t_e92ceb701db7bdaa": {
+    "source": "Административный вход разрешён только через HTTPS.",
+    "ru": "Административный вход разрешён только через HTTPS.",
+    "en": "Administration requires HTTPS.",
+    "section": "chat"
+  },
+  "t_beac71b2c692248b": {
+    "source": "Администратор сохранён. Его предыдущие сеансы отозваны.",
+    "ru": "Администратор сохранён. Его предыдущие сеансы отозваны.",
+    "en": "Administrator saved. Their previous sessions have been revoked.",
+    "section": "chat"
+  },
+  "t_ba7a93979c37be94": {
+    "source": "Администрация",
+    "ru": "Администрация",
+    "en": "Staff",
+    "section": "chat"
+  },
+  "t_eff775aa4e8ce24d": {
+    "source": "Администрирование",
+    "ru": "Администрирование",
+    "en": "Administration",
+    "section": "chat"
+  },
+  "t_da82e80563d75a61": {
+    "source": "Адрес",
+    "ru": "Адрес",
+    "en": "Address",
+    "section": "chat"
+  },
+  "t_f3198d8431705b56": {
+    "source": "Адрес логотипа",
+    "ru": "Адрес логотипа",
+    "en": "Logo UID",
+    "section": "chat"
+  },
+  "t_a496e5e585e3b7a6": {
+    "source": "Адрес миниатюры",
+    "ru": "Адрес миниатюры",
+    "en": "Thumbnail UID",
+    "section": "chat"
+  },
+  "t_4d9e5e2b6bd99a73": {
+    "source": "Адреса из базы; Векса не проверяла их доступность прямо сейчас.",
+    "ru": "Адреса из базы; Векса не проверяла их доступность прямо сейчас.",
+    "en": "Addresses from the catalog; Vexa has not checked their availability in real time.",
+    "section": "chat"
+  },
+  "t_a87a4b39c30404ad": {
+    "source": "Активен",
+    "ru": "Активен",
+    "en": "Active",
+    "section": "chat"
+  },
+  "t_db07c0dba7a2c29b": {
+    "source": "Активных записей о сбое нет.",
+    "ru": "Активных записей о сбое нет.",
+    "en": "No active failure records.",
+    "section": "chat"
+  },
+  "t_61a68c5583b84ab3": {
+    "source": "Анализ объединения",
+    "ru": "Анализ объединения",
+    "en": "Merge analysis",
+    "section": "chat"
+  },
+  "t_8ac2edb15d7221d6": {
+    "source": "Артикул варианта",
+    "ru": "Артикул варианта",
+    "en": "Variant SKU",
+    "section": "chat"
+  },
+  "t_dbd0d8acc77b8fde": {
+    "source": "Аудитория",
+    "ru": "Аудитория",
+    "en": "Audience",
+    "section": "chat"
+  },
+  "t_49ce2d7d4060dc28": {
+    "source": "Без оценки",
+    "ru": "Без оценки",
+    "en": "No rating",
+    "section": "cards"
+  },
+  "t_8c3761153abda85b": {
+    "source": "Бренд",
+    "ru": "Бренд",
+    "en": "Brand",
+    "section": "chat"
+  },
+  "t_6ff0192e1990b5ac": {
+    "source": "В галерее до пяти файлов. PNG, JPEG или WebP, до 5 МБ каждый.",
+    "ru": "В галерее до пяти файлов. PNG, JPEG или WebP, до 5 МБ каждый.",
+    "en": "Up to five gallery images: PNG, JPEG or WebP, up to 5 MB each.",
+    "section": "chat"
+  },
+  "t_add5b3f3e577b51f": {
+    "source": "В каком городе ищем? Уточните название, чтобы я не перепутала место.",
+    "ru": "В каком городе ищем? Уточните название, чтобы я не перепутала место.",
+    "en": "Which city should I look in? Please specify the name.",
+    "section": "errors"
+  },
+  "t_57257f7090bfbf8f": {
+    "source": "В каталоге пока нет опубликованных площадок, магазинов и товаров.",
+    "ru": "В каталоге пока нет опубликованных площадок, магазинов и товаров.",
+    "en": "There are no published marketplaces, stores or products in the catalog yet.",
+    "section": "cards"
+  },
+  "t_97023b38ead4cb2b": {
+    "source": "В наличии",
+    "ru": "В наличии",
+    "en": "In stock",
+    "section": "chat"
+  },
+  "t_1930633a2ff295e8": {
+    "source": "В наличии по данным каталога",
+    "ru": "В наличии по данным каталога",
+    "en": "In stock according to the catalog",
+    "section": "cards"
+  },
+  "t_b8661b2f2495008e": {
+    "source": "В начало диалога",
+    "ru": "В начало диалога",
+    "en": "Go to the start",
+    "section": "chat"
+  },
+  "t_b1698363b5665626": {
+    "source": "В обращении уже достаточно сообщений. Напишите «Отправить», чтобы передать их администрации, или «Отмена».",
+    "ru": "В обращении уже достаточно сообщений. Напишите «Отправить», чтобы передать их администрации, или «Отмена».",
+    "en": "This report has enough messages. Write “Send” to submit it or “Cancel” to discard it.",
+    "section": "support"
+  },
+  "t_7b72829756a78b68": {
+    "source": "В опубликованном каталоге: площадки — ",
+    "ru": "В опубликованном каталоге: площадки — ",
+    "en": "Published catalog: marketplaces — ",
+    "section": "chat"
+  },
+  "t_f1597a9d4e7a854c": {
+    "source": "В опубликованном каталоге: площадки — :platforms, магазины — :sellers, предложения товаров — :offers.",
+    "ru": "В опубликованном каталоге: площадки — :platforms, магазины — :sellers, предложения товаров — :offers.",
+    "en": "Published catalogue: :platforms marketplaces, :sellers stores, :offers product offers.",
+    "section": "cards"
+  },
+  "t_ba94a11734c757ac": {
+    "source": "ВАШ ПОМОЩНИК В КАТАЛОГЕ",
+    "ru": "ВАШ ПОМОЩНИК В КАТАЛОГЕ",
+    "en": "YOUR CATALOG ASSISTANT",
+    "section": "welcome"
+  },
+  "t_2809ea9aecefdd28": {
+    "source": "ВЕКСА · ИИ-ПОМОЩНИЦА KSAN",
+    "ru": "ВЕКСА · ИИ-ПОМОЩНИЦА KSAN",
+    "en": "VEXA · KSAN AI SEARCH ASSISTANT",
+    "section": "chat"
+  },
+  "t_f6ee03331bb2140b": {
+    "source": "Валюта (RUB, USD…)",
+    "ru": "Валюта (RUB, USD…)",
+    "en": "Currency (RUB, USD…)",
+    "section": "chat"
+  },
+  "t_167c084a745ba9d5": {
+    "source": "Вариант должен принадлежать той же модели product_id.",
+    "ru": "Вариант должен принадлежать той же модели product_id.",
+    "en": "The variant must belong to the same product_id.",
+    "section": "chat"
+  },
+  "t_9d47b908ddee3b50": {
+    "source": "Вариант предложения",
+    "ru": "Вариант предложения",
+    "en": "Offer variant",
+    "section": "cards"
+  },
+  "t_0fa5a88eb05fbd91": {
+    "source": "Варианты названий городов",
+    "ru": "Варианты названий городов",
+    "en": "City name aliases",
+    "section": "chat"
+  },
+  "t_dc696850f642f0ca": {
+    "source": "Варианты названий районов",
+    "ru": "Варианты названий районов",
+    "en": "District name aliases",
+    "section": "chat"
+  },
+  "t_021a222030c43d4e": {
+    "source": "Варианты: вес и упаковка",
+    "ru": "Варианты: вес и упаковка",
+    "en": "Variants: weight and packaging",
+    "section": "chat"
+  },
+  "t_defcf1e7caaccc28": {
+    "source": "Введите DELETE",
+    "ru": "Введите DELETE",
+    "en": "Type DELETE",
+    "section": "chat"
+  },
+  "t_8db3cee4d1c271e2": {
+    "source": "Веб-изменения запрещены флагом",
+    "ru": "Веб-изменения запрещены флагом",
+    "en": "Web edits are blocked by",
+    "section": "chat"
+  },
+  "t_5d62b0c870ebd7c8": {
+    "source": "Веб-правки",
+    "ru": "Веб-правки",
+    "en": "Web editing",
+    "section": "chat"
+  },
+  "t_da0640b0bf7641aa": {
+    "source": "Векса",
+    "ru": "Векса",
+    "en": "Vexa",
+    "section": "welcome"
+  },
+  "t_c1dc9e2abee197a1": {
+    "source": "Векса может ошибаться",
+    "ru": "Векса может ошибаться",
+    "en": "Vexa can make mistakes",
+    "section": "mirrors"
+  },
+  "t_30669697547b6e7e": {
+    "source": "Векса может ошибаться.",
+    "ru": "Векса может ошибаться.",
+    "en": "Vexa can make mistakes.",
+    "section": "errors"
+  },
+  "t_b144ded3e1a1f5d8": {
+    "source": "Векса получила запрос",
+    "ru": "Векса получила запрос",
+    "en": "Vexa received your request",
+    "section": "chat"
+  },
+  "t_be9f74dea753c02c": {
+    "source": "Векса — поиск Ksan",
+    "ru": "Векса — поиск Ksan",
+    "en": "Vexa — Ksan search",
+    "section": "chat"
+  },
+  "t_7eba189ffe5580ed": {
+    "source": "Вернуть сообщение в поле",
+    "ru": "Вернуть сообщение в поле",
+    "en": "Restore message to input",
+    "section": "chat"
+  },
+  "t_807bfdd203420c44": {
+    "source": "Вернуться к поиску",
+    "ru": "Вернуться к поиску",
+    "en": "Back to search",
+    "section": "chat"
+  },
+  "t_9968ff1c2b9a0408": {
+    "source": "Версия каталога",
+    "ru": "Версия каталога",
+    "en": "Catalog revision",
+    "section": "chat"
+  },
+  "t_b255133ac5a9bfb9": {
+    "source": "Вес продвижения (0–100)",
+    "ru": "Вес продвижения (0–100)",
+    "en": "Promotion weight (0–100)",
+    "section": "chat"
+  },
+  "t_08abe2fccc1b8eac": {
+    "source": "Вес, г",
+    "ru": "Вес, г",
+    "en": "Weight, g",
+    "section": "cards"
+  },
+  "t_efcdc453dc62d549": {
+    "source": "Вес, граммы",
+    "ru": "Вес, граммы",
+    "en": "Weight, grams",
+    "section": "chat"
+  },
+  "t_d3ede28d125ea859": {
+    "source": "Виртуальная высота страницы. 240–2160. Например, 1366 × 768. Масштаб — 1 CSS-пиксель на пиксель снимка; cookies не удаляются.",
+    "ru": "Виртуальная высота страницы. 240–2160. Например, 1366 × 768. Масштаб — 1 CSS-пиксель на пиксель снимка; cookies не удаляются.",
+    "en": "Virtual page height: 240–2160. For example, 1366 × 768. One CSS pixel per screenshot pixel; cookies are preserved.",
+    "section": "chat"
+  },
+  "t_1a933609f313f93f": {
+    "source": "Виртуальная ширина страницы, не разрешение вашего монитора. 320–3840. Применится при следующем запуске браузера.",
+    "ru": "Виртуальная ширина страницы, не разрешение вашего монитора. 320–3840. Применится при следующем запуске браузера.",
+    "en": "Virtual page width, not your monitor resolution. 320–3840. Applied on the next browser start.",
+    "section": "chat"
+  },
+  "t_4d1d43042e73c2dc": {
+    "source": "Включено",
+    "ru": "Включено",
+    "en": "Enabled",
+    "section": "chat"
+  },
+  "t_a8308d20caae042a": {
+    "source": "Вместимость",
+    "ru": "Вместимость",
+    "en": "Capacity",
+    "section": "chat"
+  },
+  "t_a920a998fd616b15": {
+    "source": "Возможное объединение · требует проверки",
+    "ru": "Возможное объединение · требует проверки",
+    "en": "Possible match · review required",
+    "section": "cards"
+  },
+  "t_8fc9ab2eeb38ad7a": {
+    "source": "Войти",
+    "ru": "Войти",
+    "en": "Sign in",
+    "section": "chat"
+  },
+  "t_b0e9e4372076c320": {
+    "source": "Вот найденные варианты. Откройте карточку, чтобы посмотреть условия, фотографии и отзывы.",
+    "ru": "Вот найденные варианты. Откройте карточку, чтобы посмотреть условия, фотографии и отзывы.",
+    "en": "Here are the options I found. Open a card to see details, photos and reviews.",
+    "section": "errors"
+  },
+  "t_83fb880d5f00d160": {
+    "source": "Вошедшие пользователи",
+    "ru": "Вошедшие пользователи",
+    "en": "Signed-in users",
+    "section": "chat"
+  },
+  "t_14089640a70a3e81": {
+    "source": "Временный пароль",
+    "ru": "Временный пароль",
+    "en": "Temporary password",
+    "section": "chat"
+  },
+  "t_9daf0f8a173db37d": {
+    "source": "Все отзывы этого источника",
+    "ru": "Все отзывы этого источника",
+    "en": "All reviews from this source",
+    "section": "cards"
+  },
+  "t_9ff2657dfc5787ce": {
+    "source": "Все поисковые процессы заняты. Попробуйте снова чуть позже.",
+    "ru": "Все поисковые процессы заняты. Попробуйте снова чуть позже.",
+    "en": "All search workers are busy. Please try again shortly.",
+    "section": "chat"
+  },
+  "t_0950cb6789f4413d": {
+    "source": "Все посетители",
+    "ru": "Все посетители",
+    "en": "All visitors",
+    "section": "chat"
+  },
+  "t_0ff4708ef6e1f8a9": {
+    "source": "Все разделы",
+    "ru": "Все разделы",
+    "en": "All sections",
+    "section": "chat"
+  },
+  "t_241f9f69b641537e": {
+    "source": "Все товарные отзывы этого источника",
+    "ru": "Все товарные отзывы этого источника",
+    "en": "All product reviews from this source",
+    "section": "cards"
+  },
+  "t_ea098bf897dd7541": {
+    "source": "Вся ваша история поиска с Вексой будет удалена. Восстановить сообщения в чате не получится. Отправленные обращения администрации сохранятся.",
+    "ru": "Вся ваша история поиска с Вексой будет удалена. Восстановить сообщения в чате не получится. Отправленные обращения администрации сохранятся.",
+    "en": "All your Vexa search conversations will be deleted. Chat messages cannot be restored here. Reports already sent to the administration will be kept.",
+    "section": "support"
+  },
+  "t_56463ccac6892840": {
+    "source": "Вся страна",
+    "ru": "Вся страна",
+    "en": "Entire country",
+    "section": "chat"
+  },
+  "t_2310a5e60fc452a6": {
+    "source": "Второе",
+    "ru": "Второе",
+    "en": "Second",
+    "section": "chat"
+  },
+  "t_63f5c2c2f95afc7b": {
+    "source": "Вход",
+    "ru": "Вход",
+    "en": "Sign in",
+    "section": "chat"
+  },
+  "t_ccd1341319942e14": {
+    "source": "Вход в Ksan",
+    "ru": "Вход в Ksan",
+    "en": "Sign in to Ksan",
+    "section": "chat"
+  },
+  "t_3a858a0463a75e62": {
+    "source": "Вход не выполнен. Проверьте реквизиты или обратитесь к главному администратору.",
+    "ru": "Вход не выполнен. Проверьте реквизиты или обратитесь к главному администратору.",
+    "en": "Sign-in failed. Check your credentials or contact the administrator.",
+    "section": "chat"
+  },
+  "t_28c57b9bf35006e6": {
+    "source": "Выбор недоступен: требуется право просмотра справочника.",
+    "ru": "Выбор недоступен: требуется право просмотра справочника.",
+    "en": "Dictionary view permission is required.",
+    "section": "chat"
+  },
+  "t_eabe7af650627d39": {
+    "source": "Выборка маленькая, высокий балл ещё не делает вариант лучшим.",
+    "ru": "Выборка маленькая, высокий балл ещё не делает вариант лучшим.",
+    "en": "The sample is small; a high score does not yet establish a better choice.",
+    "section": "chat"
+  },
+  "t_5690c2e63b9da5a0": {
+    "source": "Выйти",
+    "ru": "Выйти",
+    "en": "Sign out",
+    "section": "chat"
+  },
+  "t_e059aa9c6d5559dc": {
+    "source": "Высота рабочей области браузера, px",
+    "ru": "Высота рабочей области браузера, px",
+    "en": "Browser viewport height, px",
+    "section": "chat"
+  },
+  "t_219eac643e57ca9f": {
+    "source": "Гарантия",
+    "ru": "Гарантия",
+    "en": "Warranty",
+    "section": "chat"
+  },
+  "t_0da73397a9f73aac": {
+    "source": "Где доступно",
+    "ru": "Где доступно",
+    "en": "Where it is available",
+    "section": "cards"
+  },
+  "t_a918baabc39794b4": {
+    "source": "Где продаётся и по какой цене",
+    "ru": "Где продаётся и по какой цене",
+    "en": "Availability and territorial prices",
+    "section": "chat"
+  },
+  "t_7c0d52e87a7fb25e": {
+    "source": "География",
+    "ru": "География",
+    "en": "Geography",
+    "section": "chat"
+  },
+  "t_29ac06d87dcc485e": {
+    "source": "Город",
+    "ru": "Город",
+    "en": "City",
+    "section": "chat"
+  },
+  "t_0167de25d574ab9d": {
+    "source": "Город ещё не сопоставлен",
+    "ru": "Город ещё не сопоставлен",
+    "en": "City has not been mapped yet",
+    "section": "cards"
+  },
+  "t_43ea25a1ebd4c4bd": {
+    "source": "Города Ksan",
+    "ru": "Города Ksan",
+    "en": "Ksan cities",
+    "section": "chat"
+  },
+  "t_7345bcbc67c56e5a": {
+    "source": "Города площадки",
+    "ru": "Города площадки",
+    "en": "Marketplace cities",
+    "section": "chat"
+  },
+  "t_1356c2c625727065": {
+    "source": "Гости",
+    "ru": "Гости",
+    "en": "Guests",
+    "section": "chat"
+  },
+  "t_d0be118a7df2735c": {
+    "source": "ДОСТУП К УПРАВЛЕНИЮ",
+    "ru": "ДОСТУП К УПРАВЛЕНИЮ",
+    "en": "ADMINISTRATIVE ACCESS",
+    "section": "chat"
+  },
+  "t_93e6073f9005224b": {
+    "source": "Да",
+    "ru": "Да",
+    "en": "Yes",
+    "section": "chat"
+  },
+  "t_dbeeb4e1b2263614": {
+    "source": "Давайте сделаем небольшую паузу. Попробуйте отправить запрос чуть позже.",
+    "ru": "Давайте сделаем небольшую паузу. Попробуйте отправить запрос чуть позже.",
+    "en": "Let’s take a short pause. Please try your request again a little later.",
+    "section": "chat"
+  },
+  "t_e8cbd6de6490e60f": {
+    "source": "Давайте уточним, что ищем: товар, продавца, город или площадку.",
+    "ru": "Давайте уточним, что ищем: товар, продавца, город или площадку.",
+    "en": "Let’s narrow down the search: a product, seller, city or marketplace.",
+    "section": "errors"
+  },
+  "t_baf120df13c2d289": {
+    "source": "Дальше →",
+    "ru": "Дальше →",
+    "en": "Next →",
+    "section": "chat"
+  },
+  "t_623d789c3c35491f": {
+    "source": "Данные, доступные вашей роли. Цены задаются в копейках, вес — в граммах.",
+    "ru": "Данные, доступные вашей роли. Цены задаются в копейках, вес — в граммах.",
+    "en": "Data available to your role. Enter prices in minor currency units and weights in grams.",
+    "section": "chat"
+  },
+  "t_e8559a21a44a4593": {
+    "source": "Дата UTC",
+    "ru": "Дата UTC",
+    "en": "UTC date",
+    "section": "chat"
+  },
+  "t_097cb773a641f8e5": {
+    "source": "Дата изменения",
+    "ru": "Дата изменения",
+    "en": "Last modified",
+    "section": "chat"
+  },
+  "t_732063f16e43e91b": {
+    "source": "Дата не указана",
+    "ru": "Дата не указана",
+    "en": "Date unknown",
+    "section": "cards"
+  },
+  "t_5838285940705b37": {
+    "source": "Дата проверки не указана",
+    "ru": "Дата проверки не указана",
+    "en": "Verification date unknown",
+    "section": "cards"
+  },
+  "t_77aa30ccd8c0713a": {
+    "source": "Дата проверки: ",
+    "ru": "Дата проверки: ",
+    "en": "Verified on: ",
+    "section": "cards"
+  },
+  "t_db520573ca6c84c0": {
+    "source": "Дата сведений",
+    "ru": "Дата сведений",
+    "en": "Information date",
+    "section": "cards"
+  },
+  "t_2127bd13d123fd7b": {
+    "source": "Дата создания / публикации",
+    "ru": "Дата создания / публикации",
+    "en": "Creation / publication date",
+    "section": "chat"
+  },
+  "t_6b53aafe28bdd5aa": {
+    "source": "Действие",
+    "ru": "Действие",
+    "en": "Action",
+    "section": "chat"
+  },
+  "t_773190d8a02615fc": {
+    "source": "Детали",
+    "ru": "Детали",
+    "en": "Details",
+    "section": "chat"
+  },
+  "t_273e6c8892d29337": {
+    "source": "Диагностика Вексы",
+    "ru": "Диагностика Вексы",
+    "en": "Vexa diagnostics",
+    "section": "chat"
+  },
+  "t_764b405b4c21f894": {
+    "source": "Диалог уже закрыт. Новый диалог готов — отправьте сообщение ещё раз.",
+    "ru": "Диалог уже закрыт. Новый диалог готов — отправьте сообщение ещё раз.",
+    "en": "This conversation has closed. A new one is ready — please send your message again.",
+    "section": "errors"
+  },
+  "t_852d14fd2e701e33": {
+    "source": "Для дальнейшего поиска уточните категорию или город.",
+    "ru": "Для дальнейшего поиска уточните категорию или город.",
+    "en": "Refine the category or city to continue searching.",
+    "section": "errors"
+  },
+  "t_aa1a76a20b23e8cb": {
+    "source": "Для переноса карточки между продавцами используйте раздел объединения.",
+    "ru": "Для переноса карточки между продавцами используйте раздел объединения.",
+    "en": "Use the merge section to move a card between sellers.",
+    "section": "chat"
+  },
+  "t_8f44a5f2d47c8777": {
+    "source": "Для расчёта ближайших точек в каталоге не хватает координат. Могу искать по указанному городу без выдуманных километров.",
+    "ru": "Для расчёта ближайших точек в каталоге не хватает координат. Могу искать по указанному городу без выдуманных километров.",
+    "en": "The catalog lacks coordinates for calculating nearby locations. I can search the specified city without inventing distances.",
+    "section": "chat"
+  },
+  "t_0e34e89798fc51bc": {
+    "source": "Для удаления введите DELETE в поле подтверждения.",
+    "ru": "Для удаления введите DELETE в поле подтверждения.",
+    "en": "Type DELETE to confirm deletion.",
+    "section": "chat"
+  },
+  "t_0e0f2a4dcf5f042d": {
+    "source": "До смены временного пароля остальные разделы закрыты. После сохранения одноразовый код активации перестанет действовать.",
+    "ru": "До смены временного пароля остальные разделы закрыты. После сохранения одноразовый код активации перестанет действовать.",
+    "en": "Other sections are unavailable until you change the temporary password. Saving your new password will invalidate the activation code.",
+    "section": "chat"
+  },
+  "t_e53034c7750ddb17": {
+    "source": "Добавила описание. Передать обращение администрации? Напишите «Отправить» или добавьте подробности; «Отмена» отменит обращение.",
+    "ru": "Добавила описание. Передать обращение администрации? Напишите «Отправить» или добавьте подробности; «Отмена» отменит обращение.",
+    "en": "Details added. Send this report to the administrators? Write “Send” or add more details; “Cancel” discards the report.",
+    "section": "support"
+  },
+  "t_4fbe75a465301cce": {
+    "source": "Добавить запись",
+    "ru": "Добавить запись",
+    "en": "Add record",
+    "section": "chat"
+  },
+  "t_1e9e599ee8547777": {
+    "source": "Добавить подкатегорию",
+    "ru": "Добавить подкатегорию",
+    "en": "Add a subcategory",
+    "section": "chat"
+  },
+  "t_9391d596a34f895c": {
+    "source": "Добавить участника",
+    "ru": "Добавить участника",
+    "en": "Add staff member",
+    "section": "chat"
+  },
+  "t_5687cb6cd68c6775": {
+    "source": "Добавить фотографии",
+    "ru": "Добавить фотографии",
+    "en": "Add photos",
+    "section": "chat"
+  },
+  "t_de9904449176ab77": {
+    "source": "Добавить: ",
+    "ru": "Добавить: ",
+    "en": "Add: ",
+    "section": "chat"
+  },
+  "t_fa282f8efb9ef8c6": {
+    "source": "Долгота",
+    "ru": "Долгота",
+    "en": "Longitude",
+    "section": "chat"
+  },
+  "t_1550c64481fa16c7": {
+    "source": "Домены, зеркала и адреса",
+    "ru": "Домены, зеркала и адреса",
+    "en": "Domains, mirrors and addresses",
+    "section": "chat"
+  },
+  "t_e0e021a0411e0527": {
+    "source": "Дополнительные параметры",
+    "ru": "Дополнительные параметры",
+    "en": "Additional settings",
+    "section": "chat"
+  },
+  "t_243dae8f734dff49": {
+    "source": "Дополнительные разделы",
+    "ru": "Дополнительные разделы",
+    "en": "More sections",
+    "section": "chat"
+  },
+  "t_50725155f96c9f42": {
+    "source": "Дополнительные характеристики JSON",
+    "ru": "Дополнительные характеристики JSON",
+    "en": "Additional attributes (JSON)",
+    "section": "chat"
+  },
+  "t_77439d23b79a4fef": {
+    "source": "Доставка",
+    "ru": "Доставка",
+    "en": "Delivery",
+    "section": "cards"
+  },
+  "t_f6f1ad02a4772e23": {
+    "source": "Доставка в город не означает наличие местного склада.",
+    "ru": "Доставка в город не означает наличие местного склада.",
+    "en": "Delivery to a city does not mean that a local warehouse exists.",
+    "section": "cards"
+  },
+  "t_91a835a4c2f5d355": {
+    "source": "Достигнут лимит вашей сессии или учётной записи. Он не связан с IP. Попробуйте позже.",
+    "ru": "Достигнут лимит вашей сессии или учётной записи. Он не связан с IP. Попробуйте позже.",
+    "en": "Your session or account has reached its limit. This limit is not based on IP. Please try later.",
+    "section": "chat"
+  },
+  "t_a6a60f97b0163efe": {
+    "source": "Доступ",
+    "ru": "Доступ",
+    "en": "Access",
+    "section": "chat"
+  },
+  "t_41c245f21fda76b2": {
+    "source": "Доступ и контроль",
+    "ru": "Доступ и контроль",
+    "en": "Access and oversight",
+    "section": "chat"
+  },
+  "t_16499bcd7fd263a1": {
+    "source": "Доступ к разделам",
+    "ru": "Доступ к разделам",
+    "en": "Section permissions",
+    "section": "chat"
+  },
+  "t_7875c24153e08dba": {
+    "source": "Доступность и условия другого предложения проверяйте отдельно.",
+    "ru": "Доступность и условия другого предложения проверяйте отдельно.",
+    "en": "Check the availability and terms of the other offer separately.",
+    "section": "cards"
+  },
+  "t_ad22b2dde2d9e9f7": {
+    "source": "Доступность ссылки",
+    "ru": "Доступность ссылки",
+    "en": "Link availability",
+    "section": "chat"
+  },
+  "t_e5295b450f27f270": {
+    "source": "Доступность этих адресов прямо сейчас я не проверяла.",
+    "ru": "Доступность этих адресов прямо сейчас я не проверяла.",
+    "en": "I haven’t checked whether these addresses are available right now.",
+    "section": "cards"
+  },
+  "t_71b2121d6637c985": {
+    "source": "Другие контакты",
+    "ru": "Другие контакты",
+    "en": "Other contacts",
+    "section": "cards"
+  },
+  "t_0c093dafa326a0aa": {
+    "source": "Другие предложения этой модели у продавца",
+    "ru": "Другие предложения этой модели у продавца",
+    "en": "This seller's other offers of this model",
+    "section": "cards"
+  },
+  "t_db6fc7c8de696073": {
+    "source": "Других записей в этой подборке пока нет. ",
+    "ru": "Других записей в этой подборке пока нет. ",
+    "en": "There are no other entries in this selection. ",
+    "section": "cards"
+  },
+  "t_4b954f58f47ec00e": {
+    "source": "Других подходящих вариантов пока нет. Можно уточнить условия поиска.",
+    "ru": "Других подходящих вариантов пока нет. Можно уточнить условия поиска.",
+    "en": "There are no further matching options. You can refine your search.",
+    "section": "errors"
+  },
+  "t_001f75c6b3f4631a": {
+    "source": "Другое",
+    "ru": "Другое",
+    "en": "Other",
+    "section": "chat"
+  },
+  "t_65099a08fc07b2ec": {
+    "source": "Единиц в упаковке",
+    "ru": "Единиц в упаковке",
+    "en": "Units per pack",
+    "section": "cards"
+  },
+  "t_34f3415030894c9f": {
+    "source": "Единица измерения",
+    "ru": "Единица измерения",
+    "en": "Measurement unit",
+    "section": "chat"
+  },
+  "t_6979ada0bf1de9af": {
+    "source": "Единица продажи",
+    "ru": "Единица продажи",
+    "en": "Sales unit",
+    "section": "cards"
+  },
+  "t_8a614dd9b4aa9580": {
+    "source": "Единицы и фасовки",
+    "ru": "Единицы и фасовки",
+    "en": "Units and packaging",
+    "section": "chat"
+  },
+  "t_688797b246cea7aa": {
+    "source": "Если API недоступен, поиск продолжает работать локально. Отсутствие записи ниже не подтверждает доступность внешнего сервиса.",
+    "ru": "Если API недоступен, поиск продолжает работать локально. Отсутствие записи ниже не подтверждает доступность внешнего сервиса.",
+    "en": "If the API is unavailable, local search continues. No failure record does not prove that the external service is reachable.",
+    "section": "chat"
+  },
+  "t_97c459a6bb7c9174": {
+    "source": "Журнал",
+    "ru": "Журнал",
+    "en": "Audit",
+    "section": "chat"
+  },
+  "t_ac5dad760e33c2f0": {
+    "source": "Журнал действий",
+    "ru": "Журнал действий",
+    "en": "Activity log",
+    "section": "chat"
+  },
+  "t_4cc91b80a292ae65": {
+    "source": "Журнал объединений",
+    "ru": "Журнал объединений",
+    "en": "Merge audit",
+    "section": "chat"
+  },
+  "t_78157ae0c597fc6d": {
+    "source": "Заблокирован",
+    "ru": "Заблокирован",
+    "en": "Blocked",
+    "section": "chat"
+  },
+  "t_dd734709fff95bba": {
+    "source": "Заблокированы",
+    "ru": "Заблокированы",
+    "en": "Blocked",
+    "section": "chat"
+  },
+  "t_64a44b0bff92dd9f": {
+    "source": "Заблокировать вход",
+    "ru": "Заблокировать вход",
+    "en": "Block sign-in",
+    "section": "chat"
+  },
+  "t_cbc7c1750ff8e72e": {
+    "source": "Завершённые импорты",
+    "ru": "Завершённые импорты",
+    "en": "Completed imports",
+    "section": "chat"
+  },
+  "t_0109721c60df7494": {
+    "source": "Заголовок предложения",
+    "ru": "Заголовок предложения",
+    "en": "Offer title",
+    "section": "chat"
+  },
+  "t_74734acaaf79bf67": {
+    "source": "Загружаю сведения…",
+    "ru": "Загружаю сведения…",
+    "en": "Loading details…",
+    "section": "chat"
+  },
+  "t_7c3a0a11d639a251": {
+    "source": "Загрузите PNG, JPEG или WebP размером до 5 МБ. Используйте выданный UID в photo_uid, thumb_uid или logo_uid. Внешние URL не принимаются.",
+    "ru": "Загрузите PNG, JPEG или WebP размером до 5 МБ. Используйте выданный UID в photo_uid, thumb_uid или logo_uid. Внешние URL не принимаются.",
+    "en": "Upload a PNG, JPEG or WebP file up to 5 MiB. Use the generated UID in photo_uid, thumb_uid or logo_uid. External image URLs are not accepted.",
+    "section": "chat"
+  },
+  "t_9053d64435f1e2f9": {
+    "source": "Загрузить",
+    "ru": "Загрузить",
+    "en": "Upload",
+    "section": "chat"
+  },
+  "t_a137dd0ef761bcd1": {
+    "source": "Загрузить ещё",
+    "ru": "Загрузить ещё",
+    "en": "Load more",
+    "section": "chat"
+  },
+  "t_46e94c7f7ef35582": {
+    "source": "Загрузка изображений",
+    "ru": "Загрузка изображений",
+    "en": "Upload images",
+    "section": "chat"
+  },
+  "t_e08c033dae1660a6": {
+    "source": "Замечания:",
+    "ru": "Замечания:",
+    "en": "Notes:",
+    "section": "cards"
+  },
+  "t_233610cf83527723": {
+    "source": "Записей не найдено.",
+    "ru": "Записей не найдено.",
+    "en": "No records found.",
+    "section": "chat"
+  },
+  "t_1d80e1757a7a8273": {
+    "source": "Запись",
+    "ru": "Запись",
+    "en": "Record",
+    "section": "chat"
+  },
+  "t_15b7bfacddaa040d": {
+    "source": "Запись заблокирована для веб-изменений. Даже root не может снять этот флаг через браузер.",
+    "ru": "Запись заблокирована для веб-изменений. Даже root не может снять этот флаг через браузер.",
+    "en": "This record is locked against web changes. Even root cannot remove this lock in the browser.",
+    "section": "chat"
+  },
+  "t_b1e07d8b772a7cfa": {
+    "source": "Запись связана с другими данными. Проверьте ID или сначала скройте карточку вместо удаления.",
+    "ru": "Запись связана с другими данными. Проверьте ID или сначала скройте карточку вместо удаления.",
+    "en": "This record has related data. Check the IDs or hide the card instead of deleting it.",
+    "section": "chat"
+  },
+  "t_91d81cd2107795c1": {
+    "source": "Запись удалена.",
+    "ru": "Запись удалена.",
+    "en": "Record deleted.",
+    "section": "chat"
+  },
+  "t_4885f520f95cbf3f": {
+    "source": "Запись уже изменилась. Обновите страницу и внесите правку заново.",
+    "ru": "Запись уже изменилась. Обновите страницу и внесите правку заново.",
+    "en": "This record has changed. Reload the page before editing it again.",
+    "section": "chat"
+  },
+  "t_96805615899796ed": {
+    "source": "Запрет автоматического объединения",
+    "ru": "Запрет автоматического объединения",
+    "en": "Prevent automatic merging",
+    "section": "chat"
+  },
+  "t_7f7adb176a7a0122": {
+    "source": "Запретить дальнейшее веб-редактирование",
+    "ru": "Запретить дальнейшее веб-редактирование",
+    "en": "Lock future web edits",
+    "section": "chat"
+  },
+  "t_0d03fa37d0ccf8cf": {
+    "source": "Зеркала",
+    "ru": "Зеркала",
+    "en": "Mirrors",
+    "section": "mirrors"
+  },
+  "t_e8942f1ab955148b": {
+    "source": "Значение контакта",
+    "ru": "Значение контакта",
+    "en": "Contact value",
+    "section": "chat"
+  },
+  "t_9f0cda93578fcf5b": {
+    "source": "Изменение",
+    "ru": "Изменение",
+    "en": "Edit",
+    "section": "chat"
+  },
+  "t_50406bdc6ca87010": {
+    "source": "Изменения сохранены. Кеш каталога обновлён.",
+    "ru": "Изменения сохранены. Кеш каталога обновлён.",
+    "en": "Changes saved. Catalog cache invalidated.",
+    "section": "chat"
+  },
+  "t_b8b151d4174391f0": {
+    "source": "Изменить",
+    "ru": "Изменить",
+    "en": "Edit",
+    "section": "chat"
+  },
+  "t_ce56529561074048": {
+    "source": "Изменить пароль",
+    "ru": "Изменить пароль",
+    "en": "Change password",
+    "section": "chat"
+  },
+  "t_f3b9bf7d7db2dfb4": {
+    "source": "Изменить участника",
+    "ru": "Изменить участника",
+    "en": "Edit staff member",
+    "section": "chat"
+  },
+  "t_e5f534734c3678af": {
+    "source": "Изображение",
+    "ru": "Изображение",
+    "en": "Image",
+    "section": "chat"
+  },
+  "t_36f6b542d5707c93": {
+    "source": "Или загрузить новый файл",
+    "ru": "Или загрузить новый файл",
+    "en": "Or upload a new file",
+    "section": "chat"
+  },
+  "t_6e5142c48f0b151d": {
+    "source": "Импорт",
+    "ru": "Импорт",
+    "en": "Import",
+    "section": "chat"
+  },
+  "t_1da7e9372e2f45a2": {
+    "source": "Имя",
+    "ru": "Имя",
+    "en": "Name",
+    "section": "chat"
+  },
+  "t_008e0c713b473a74": {
+    "source": "Имя / форма для поиска",
+    "ru": "Имя / форма для поиска",
+    "en": "Search name / alias",
+    "section": "chat"
+  },
+  "t_7303fdb334562341": {
+    "source": "Исключение: ",
+    "ru": "Исключение: ",
+    "en": "Excluded: ",
+    "section": "cards"
+  },
+  "t_a85a9cb7988b22ce": {
+    "source": "История диалога",
+    "ru": "История диалога",
+    "en": "Conversation history",
+    "section": "chat"
+  },
+  "t_b05ddcbd108e2e15": {
+    "source": "Источник создания",
+    "ru": "Источник создания",
+    "en": "Creation source",
+    "section": "chat"
+  },
+  "t_fbdf2cb23bf3e289": {
+    "source": "Источники подборки",
+    "ru": "Источники подборки",
+    "en": "Selection sources",
+    "section": "chat"
+  },
+  "t_eacc9db7fc775b96": {
+    "source": "Ищу подходящие варианты",
+    "ru": "Ищу подходящие варианты",
+    "en": "Looking for matching options",
+    "section": "chat"
+  },
+  "t_cb8c722262c4921c": {
+    "source": "Ищу подходящие записи каталога",
+    "ru": "Ищу подходящие записи каталога",
+    "en": "Searching matching catalog records",
+    "section": "chat"
+  },
+  "t_37e9b842fd508e00": {
+    "source": "К поиску с Вексой",
+    "ru": "К поиску с Вексой",
+    "en": "Back to Vexa search",
+    "section": "chat"
+  },
+  "t_b0b5a19c1174a050": {
+    "source": "К последним сообщениям",
+    "ru": "К последним сообщениям",
+    "en": "Latest messages",
+    "section": "chat"
+  },
+  "t_21a583833b6ac66a": {
+    "source": "КАТАЛОГ И ПОИСК",
+    "ru": "КАТАЛОГ И ПОИСК",
+    "en": "CATALOG AND SEARCH",
+    "section": "chat"
+  },
+  "t_ea0caba1af497ce4": {
+    "source": "Какую площадку вы имеете в виду? Уточните её название.",
+    "ru": "Какую площадку вы имеете в виду? Уточните её название.",
+    "en": "Which marketplace do you mean? Please give its name.",
+    "section": "errors"
+  },
+  "t_0755b614fc04baf4": {
+    "source": "Карточка больше не доступна или временно не загрузилась.",
+    "ru": "Карточка больше не доступна или временно не загрузилась.",
+    "en": "The card is unavailable or could not be loaded.",
+    "section": "errors"
+  },
+  "t_68400db2850bfcb4": {
+    "source": "Карточка записи",
+    "ru": "Карточка записи",
+    "en": "Record details",
+    "section": "chat"
+  },
+  "t_e2991db77f20281f": {
+    "source": "Карточки объединены. Исходные тексты, площадки и отзывы сохранены.",
+    "ru": "Карточки объединены. Исходные тексты, площадки и отзывы сохранены.",
+    "en": "Cards merged. Source descriptions, platforms and reviews have been preserved.",
+    "section": "chat"
+  },
+  "t_c7cf66d75047c4ce": {
+    "source": "Карточки площадок",
+    "ru": "Карточки площадок",
+    "en": "Platform seller cards",
+    "section": "chat"
+  },
+  "t_787d26c8ac03f02f": {
+    "source": "Карточки продавца на маркетплейсах",
+    "ru": "Карточки продавца на маркетплейсах",
+    "en": "Marketplace seller records",
+    "section": "chat"
+  },
+  "t_bca5ee4cd6cb5afd": {
+    "source": "Карточки разных площадок связываются с единым продавцом. Их описания, ссылки, ассортимент и источники отзывов не смешиваются.",
+    "ru": "Карточки разных площадок связываются с единым продавцом. Их описания, ссылки, ассортимент и источники отзывов не смешиваются.",
+    "en": "Cards from different platforms are linked to one seller. Their descriptions, links, inventory and review sources remain separate.",
+    "section": "chat"
+  },
+  "t_1079ff1761afc422": {
+    "source": "Каталог изменился. Повторите запрос, чтобы Векса проверила актуальные карточки и ссылки.",
+    "ru": "Каталог изменился. Повторите запрос, чтобы Векса проверила актуальные карточки и ссылки.",
+    "en": "The catalog has changed. Send the query again so Vexa can check the current cards and links.",
+    "section": "chat"
+  },
+  "t_f15692852503af68": {
+    "source": "Каталог обновился во время поиска. Повторите запрос.",
+    "ru": "Каталог обновился во время поиска. Повторите запрос.",
+    "en": "The catalog changed during the search. Please send the query again.",
+    "section": "chat"
+  },
+  "t_1614b9a37319ba45": {
+    "source": "Категории Ksan",
+    "ru": "Категории Ksan",
+    "en": "Ksan categories",
+    "section": "chat"
+  },
+  "t_3e314a20e8eddb47": {
+    "source": "Категории маркетплейса",
+    "ru": "Категории маркетплейса",
+    "en": "Marketplace categories",
+    "section": "chat"
+  },
+  "t_b6ec9ddd99b20be3": {
+    "source": "Категории площадки",
+    "ru": "Категории площадки",
+    "en": "Marketplace categories",
+    "section": "chat"
+  },
+  "t_809b1c5a752565d5": {
+    "source": "Категории продавца",
+    "ru": "Категории продавца",
+    "en": "Seller categories",
+    "section": "chat"
+  },
+  "t_f14d61f878efe90d": {
+    "source": "Категория Ksan",
+    "ru": "Категория Ksan",
+    "en": "Ksan category",
+    "section": "chat"
+  },
+  "t_c68445aaeb96c92a": {
+    "source": "Категория маркетплейса",
+    "ru": "Категория маркетплейса",
+    "en": "Marketplace category",
+    "section": "chat"
+  },
+  "t_2bdb957460be2c60": {
+    "source": "Категория товара",
+    "ru": "Категория товара",
+    "en": "Product category",
+    "section": "chat"
+  },
+  "t_f50a6f7d8172567d": {
+    "source": "Когда проверяли ссылку",
+    "ru": "Когда проверяли ссылку",
+    "en": "When the link was verified",
+    "section": "chat"
+  },
+  "t_92755a82548f0fb9": {
+    "source": "Когда проверяли цену и наличие",
+    "ru": "Когда проверяли цену и наличие",
+    "en": "When price and stock were checked",
+    "section": "chat"
+  },
+  "t_9c797742319f4c7b": {
+    "source": "Код активации первого входа",
+    "ru": "Код активации первого входа",
+    "en": "First sign-in activation code",
+    "section": "chat"
+  },
+  "t_682ccbaeb530217b": {
+    "source": "Код страны",
+    "ru": "Код страны",
+    "en": "Country code",
+    "section": "chat"
+  },
+  "t_c42f6a28e6605c50": {
+    "source": "Количество базовых единиц",
+    "ru": "Количество базовых единиц",
+    "en": "Base-unit multiplier",
+    "section": "chat"
+  },
+  "t_1305edd458be0972": {
+    "source": "Контакты продавцов",
+    "ru": "Контакты продавцов",
+    "en": "Seller contacts",
+    "section": "chat"
+  },
+  "t_4ed6cfc67cc1bb19": {
+    "source": "Краткий отзыв",
+    "ru": "Краткий отзыв",
+    "en": "Review summary",
+    "section": "chat"
+  },
+  "t_ae7c87cb50a27078": {
+    "source": "Лимиты",
+    "ru": "Лимиты",
+    "en": "Quotas",
+    "section": "chat"
+  },
+  "t_5be12bfe49ea673f": {
+    "source": "Логин",
+    "ru": "Логин",
+    "en": "Username",
+    "section": "chat"
+  },
+  "t_30084d6b0510d9e9": {
+    "source": "Логин: 3–48 латинских букв, цифр, точек, дефисов или подчёркиваний.",
+    "ru": "Логин: 3–48 латинских букв, цифр, точек, дефисов или подчёркиваний.",
+    "en": "Username: 3–48 Latin letters, digits, dots, hyphens or underscores.",
+    "section": "chat"
+  },
+  "t_cc17a4f511f22203": {
+    "source": "Логотип",
+    "ru": "Логотип",
+    "en": "Logo",
+    "section": "chat"
+  },
+  "t_ce5f9335b8736a75": {
+    "source": "Локальные изображения",
+    "ru": "Локальные изображения",
+    "en": "Local images",
+    "section": "chat"
+  },
+  "t_e7e5adaaf973eff5": {
+    "source": "Локальный поиск по каталогу без генерации ИИ",
+    "ru": "Локальный поиск по каталогу без генерации ИИ",
+    "en": "Local catalog search without AI generation",
+    "section": "chat"
+  },
+  "t_540cddb138218a23": {
+    "source": "Локальный режим",
+    "ru": "Локальный режим",
+    "en": "Local mode",
+    "section": "chat"
+  },
+  "t_f9d8c7ad03511eec": {
+    "source": "Магазины",
+    "ru": "Магазины",
+    "en": "Stores",
+    "section": "cards"
+  },
+  "t_e1708e8fd7d29fde": {
+    "source": "Маркетплейсы",
+    "ru": "Маркетплейсы",
+    "en": "Marketplaces",
+    "section": "chat"
+  },
+  "t_6d799943076585da": {
+    "source": "Масштаб территории",
+    "ru": "Масштаб территории",
+    "en": "Coverage scope",
+    "section": "chat"
+  },
+  "t_7e00703fc124af6b": {
+    "source": "Материал",
+    "ru": "Материал",
+    "en": "Material",
+    "section": "chat"
+  },
+  "t_0a20ddc9928f61aa": {
+    "source": "Медиатека",
+    "ru": "Медиатека",
+    "en": "Media library",
+    "section": "chat"
+  },
+  "t_8cfeb84712d74ef4": {
+    "source": "Мессенджер",
+    "ru": "Мессенджер",
+    "en": "Messenger",
+    "section": "chat"
+  },
+  "t_315bd20ce47cf1ea": {
+    "source": "Миниатюра (необязательно)",
+    "ru": "Миниатюра (необязательно)",
+    "en": "Thumbnail (optional)",
+    "section": "chat"
+  },
+  "t_5757e5678df0ec00": {
+    "source": "Минимальный заказ",
+    "ru": "Минимальный заказ",
+    "en": "Minimum order",
+    "section": "chat"
+  },
+  "t_6340592217a2ed68": {
+    "source": "Минимум заказа",
+    "ru": "Минимум заказа",
+    "en": "Minimum order",
+    "section": "cards"
+  },
+  "t_cc238127f7a0429e": {
+    "source": "Минусы",
+    "ru": "Минусы",
+    "en": "Cons",
+    "section": "chat"
+  },
+  "t_f3bdf7cce35565df": {
+    "source": "Модель",
+    "ru": "Модель",
+    "en": "Model",
+    "section": "chat"
+  },
+  "t_04b3d55ba6911550": {
+    "source": "Модель товара",
+    "ru": "Модель товара",
+    "en": "Product model",
+    "section": "chat"
+  },
+  "t_8ca2fbe189af6e98": {
+    "source": "Можно выбрать несколько значений.",
+    "ru": "Можно выбрать несколько значений.",
+    "en": "You can select multiple values.",
+    "section": "chat"
+  },
+  "t_758c445598c76c3f": {
+    "source": "Мой пароль",
+    "ru": "Мой пароль",
+    "en": "My password",
+    "section": "chat"
+  },
+  "t_f6a4cea83f3e5e42": {
+    "source": "Мощность, Вт",
+    "ru": "Мощность, Вт",
+    "en": "Power, W",
+    "section": "chat"
+  },
+  "t_c566b929e5ccd0fc": {
+    "source": "На проверке",
+    "ru": "На проверке",
+    "en": "Pending review",
+    "section": "chat"
+  },
+  "t_0918b4ba92684eaa": {
+    "source": "Название",
+    "ru": "Название",
+    "en": "Name",
+    "section": "chat"
+  },
+  "t_d7f85c33f6e84e13": {
+    "source": "Название, подпись или код",
+    "ru": "Название, подпись или код",
+    "en": "Name, label or code",
+    "section": "chat"
+  },
+  "t_38eb545975a49785": {
+    "source": "Названия площадок для поиска",
+    "ru": "Названия площадок для поиска",
+    "en": "Platform search aliases",
+    "section": "chat"
+  },
+  "t_e862bd55aec809a1": {
+    "source": "Найди продавцов бытовой техники",
+    "ru": "Найди продавцов бытовой техники",
+    "en": "Find appliance sellers",
+    "section": "chat"
+  },
+  "t_3ff0aa776a3b601e": {
+    "source": "Найдём то, что вам нужно.",
+    "ru": "Найдём то, что вам нужно.",
+    "en": "Let’s find what you need.",
+    "section": "welcome"
+  },
+  "t_be6156b8e4de367a": {
+    "source": "Найти",
+    "ru": "Найти",
+    "en": "Find",
+    "section": "chat"
+  },
+  "t_d0e4294e0920d7d7": {
+    "source": "Наличие не подтверждено",
+    "ru": "Наличие не подтверждено",
+    "en": "Stock not confirmed",
+    "section": "cards"
+  },
+  "t_269af377ba5948a8": {
+    "source": "Наличие товара",
+    "ru": "Наличие товара",
+    "en": "Stock status",
+    "section": "chat"
+  },
+  "t_1ad04cfdab23668e": {
+    "source": "Наличие требует проверки",
+    "ru": "Наличие требует проверки",
+    "en": "Stock needs checking",
+    "section": "cards"
+  },
+  "t_18d0d7ce2e0bb1b4": {
+    "source": "Наличие, цены и доступность ссылок могут измениться. Проверяйте условия на стороне продавца. Сообщить об ошибке можно прямо в диалоге.",
+    "ru": "Наличие, цены и доступность ссылок могут измениться. Проверяйте условия на стороне продавца. Сообщить об ошибке можно прямо в диалоге.",
+    "en": "Availability, prices and links can change. Check the terms with the seller. You can report a problem directly in the conversation.",
+    "section": "mirrors"
+  },
+  "t_81f675ee4ca1f3b8": {
+    "source": "Например, 17900 означает 179,00 RUB. Валюта наследуется от предложения.",
+    "ru": "Например, 17900 означает 179,00 RUB. Валюта наследуется от предложения.",
+    "en": "For example, 17900 means 179.00 RUB. Currency is inherited from the offer.",
+    "section": "chat"
+  },
+  "t_6a1adcbdeca45539": {
+    "source": "Настройки системы",
+    "ru": "Настройки системы",
+    "en": "System settings",
+    "section": "chat"
+  },
+  "t_cdd2f9b1f1e6c2d8": {
+    "source": "Начало UTC",
+    "ru": "Начало UTC",
+    "en": "Starts at (UTC)",
+    "section": "chat"
+  },
+  "t_2227ac05de4c10db": {
+    "source": "Начать новый диалог?",
+    "ru": "Начать новый диалог?",
+    "en": "Start a new conversation?",
+    "section": "chat"
+  },
+  "t_b3ff3f590030b987": {
+    "source": "Начните вводить название",
+    "ru": "Начните вводить название",
+    "en": "Start typing a name",
+    "section": "chat"
+  },
+  "t_a1607cfbb2a7ffec": {
+    "source": "Нашла ",
+    "ru": "Нашла ",
+    "en": "Found ",
+    "section": "chat"
+  },
+  "t_ddee9e0e7a37eb85": {
+    "source": "Нашла карточки со ссылками из каталога. Откройте результат: у адресов указан источник и дата проверки, когда она известна. Текущую доступность сайтов я не проверяю.",
+    "ru": "Нашла карточки со ссылками из каталога. Откройте результат: у адресов указан источник и дата проверки, когда она известна. Текущую доступность сайтов я не проверяю.",
+    "en": "I found catalog cards with links. Open a result to see the source and verification date, when known. I am not checking live site availability.",
+    "section": "chat"
+  },
+  "t_6e95795dbec598ba": {
+    "source": "Нашла ссылки на выбранные площадки. Они находятся в карточках; там же указана дата последней проверки, когда она известна. Доступность сайтов прямо сейчас я не проверяла.",
+    "ru": "Нашла ссылки на выбранные площадки. Они находятся в карточках; там же указана дата последней проверки, когда она известна. Доступность сайтов прямо сейчас я не проверяла.",
+    "en": "I found links to the selected marketplaces in the cards, along with the last check date where known. I haven’t checked whether those sites are available right now.",
+    "section": "chat"
+  },
+  "t_397075e8e6b68e0c": {
+    "source": "Не выбрано",
+    "ru": "Не выбрано",
+    "en": "Not selected",
+    "section": "chat"
+  },
+  "t_f76b2129f3f1001f": {
+    "source": "Не получилось завершить поиск. Попробуйте ещё раз чуть позже.",
+    "ru": "Не получилось завершить поиск. Попробуйте ещё раз чуть позже.",
+    "en": "I couldn’t finish the search. Please try again a little later.",
+    "section": "chat"
+  },
+  "t_b4bc1392a61c45bc": {
+    "source": "Не получилось отправить сообщение. Обновите страницу и попробуйте ещё раз.",
+    "ru": "Не получилось отправить сообщение. Обновите страницу и попробуйте ещё раз.",
+    "en": "Your message could not be sent. Refresh the page and try again.",
+    "section": "support"
+  },
+  "t_e5fd3d587f8364da": {
+    "source": "Не поняла, что именно найти. Напишите название товара, магазина или попросите «покажи каталог».",
+    "ru": "Не поняла, что именно найти. Напишите название товара, магазина или попросите «покажи каталог».",
+    "en": "I didn’t understand what to find. Enter a product or store name, or ask “show the catalog”.",
+    "section": "chat"
+  },
+  "t_c0adea7c75d533d1": {
+    "source": "Не смогла однозначно определить площадку в справочнике. Уточните её название.",
+    "ru": "Не смогла однозначно определить площадку в справочнике. Уточните её название.",
+    "en": "I could not identify the platform unambiguously. Please specify its name.",
+    "section": "errors"
+  },
+  "t_b555150285cf5ab9": {
+    "source": "Не удалось завершить поиск. Проверьте настройки каталога и API или повторите запрос.",
+    "ru": "Не удалось завершить поиск. Проверьте настройки каталога и API или повторите запрос.",
+    "en": "Search could not finish. Check the catalog and API settings or try again.",
+    "section": "errors"
+  },
+  "t_88fbd214ba049b5f": {
+    "source": "Не удалось завершить этот запрос. Можно отправить новый.",
+    "ru": "Не удалось завершить этот запрос. Можно отправить новый.",
+    "en": "This request could not finish. You can send a new one.",
+    "section": "errors"
+  },
+  "t_c0e80bc9682b3231": {
+    "source": "Не удалось загрузить историю. Попробуйте ещё раз.",
+    "ru": "Не удалось загрузить историю. Попробуйте ещё раз.",
+    "en": "Could not load the history. Please try again.",
+    "section": "errors"
+  },
+  "t_a4a37442f4d286da": {
+    "source": "Не удалось открыть карточку. Попробуйте ещё раз.",
+    "ru": "Не удалось открыть карточку. Попробуйте ещё раз.",
+    "en": "The card could not be opened. Please try again.",
+    "section": "errors"
+  },
+  "t_ac621ca149133342": {
+    "source": "Не удалось связаться с сервером.",
+    "ru": "Не удалось связаться с сервером.",
+    "en": "Could not connect to the server.",
+    "section": "errors"
+  },
+  "t_901a587cbaa9619f": {
+    "source": "Не удалось сохранить. Проверьте обязательные поля, форматы ссылок, JSON и связи записей.",
+    "ru": "Не удалось сохранить. Проверьте обязательные поля, форматы ссылок, JSON и связи записей.",
+    "en": "Could not save. Check required fields, URL formats, JSON and related records.",
+    "section": "errors"
+  },
+  "t_ba4d4bf67a659ba7": {
+    "source": "Не указано",
+    "ru": "Не указано",
+    "en": "Not specified",
+    "section": "chat"
+  },
+  "t_d5464cb7a1da0e74": {
+    "source": "Недостаточно прав.",
+    "ru": "Недостаточно прав.",
+    "en": "Insufficient permissions.",
+    "section": "chat"
+  },
+  "t_6d8e839d9f67d4e2": {
+    "source": "Неизвестно",
+    "ru": "Неизвестно",
+    "en": "Unknown",
+    "section": "chat"
+  },
+  "t_1d57674c1a97fb92": {
+    "source": "Неизвестные поля запроса.",
+    "ru": "Неизвестные поля запроса.",
+    "en": "Unknown request fields.",
+    "section": "chat"
+  },
+  "t_88e663b420a52079": {
+    "source": "Некоторые предложения продавца",
+    "ru": "Некоторые предложения продавца",
+    "en": "Some of this seller's offers",
+    "section": "cards"
+  },
+  "t_43e5ab70f691a6a6": {
+    "source": "Нет",
+    "ru": "Нет",
+    "en": "No",
+    "section": "chat"
+  },
+  "t_bd374f46503b9488": {
+    "source": "Нет в наличии",
+    "ru": "Нет в наличии",
+    "en": "Out of stock",
+    "section": "cards"
+  },
+  "t_be33886bf712310a": {
+    "source": "Нет изображения",
+    "ru": "Нет изображения",
+    "en": "No image",
+    "section": "chat"
+  },
+  "t_060a588c785316c6": {
+    "source": "Нет соединения",
+    "ru": "Нет соединения",
+    "en": "No connection",
+    "section": "chat"
+  },
+  "t_6a30aeb4a74ca6dc": {
+    "source": "Новая запись",
+    "ru": "Новая запись",
+    "en": "New record",
+    "section": "chat"
+  },
+  "t_82e71f45dfed1675": {
+    "source": "Новый временный пароль · пусто — не менять",
+    "ru": "Новый временный пароль · пусто — не менять",
+    "en": "New temporary password · leave blank to keep the current one",
+    "section": "chat"
+  },
+  "t_15059ab1961f3036": {
+    "source": "Новый диалог",
+    "ru": "Новый диалог",
+    "en": "New conversation",
+    "section": "welcome"
+  },
+  "t_07377859125213fc": {
+    "source": "Новый диалог — удалить историю",
+    "ru": "Новый диалог — удалить историю",
+    "en": "New conversation — delete history",
+    "section": "chat"
+  },
+  "t_f104cf99dcdb5ddf": {
+    "source": "Новый пароль",
+    "ru": "Новый пароль",
+    "en": "New password",
+    "section": "chat"
+  },
+  "t_8379a04dd54e5cc1": {
+    "source": "Новый пароль должен отличаться от старого.",
+    "ru": "Новый пароль должен отличаться от старого.",
+    "en": "The new password must differ from the previous one.",
+    "section": "chat"
+  },
+  "t_c513771bcc44bc75": {
+    "source": "Новый участник",
+    "ru": "Новый участник",
+    "en": "New staff member",
+    "section": "chat"
+  },
+  "t_69ac85c061025fca": {
+    "source": "Нужен холодильник в Евпатории",
+    "ru": "Нужен холодильник в Евпатории",
+    "en": "I need a refrigerator in Yevpatoria",
+    "section": "chat"
+  },
+  "t_c0dd2b1e3820aecb": {
+    "source": "Нужна смена пароля",
+    "ru": "Нужна смена пароля",
+    "en": "Password change required",
+    "section": "chat"
+  },
+  "t_d09828b0005f320b": {
+    "source": "О проекте",
+    "ru": "О проекте",
+    "en": "About",
+    "section": "chat"
+  },
+  "t_bd3a5be11e2addf7": {
+    "source": "Обзор",
+    "ru": "Обзор",
+    "en": "Overview",
+    "section": "chat"
+  },
+  "t_6fa6aaf4897becd4": {
+    "source": "Обновляется",
+    "ru": "Обновляется",
+    "en": "Updating",
+    "section": "cards"
+  },
+  "t_7bbd06aa707fd76d": {
+    "source": "Обозначение",
+    "ru": "Обозначение",
+    "en": "Symbol",
+    "section": "chat"
+  },
+  "t_d077e65c2cfa2ab4": {
+    "source": "Обращение отменено. Можно продолжить поиск.",
+    "ru": "Обращение отменено. Можно продолжить поиск.",
+    "en": "Report cancelled. You can continue searching.",
+    "section": "support"
+  },
+  "t_9afa757f342c8921": {
+    "source": "Обращение №:ticket передано администрации. Сообщение сохранено для проверки; изменения в карточках появятся только после её решения.",
+    "ru": "Обращение №:ticket передано администрации. Сообщение сохранено для проверки; изменения в карточках появятся только после её решения.",
+    "en": "Report #:ticket has been sent to the administrators for review. Listings will only change after their decision.",
+    "section": "support"
+  },
+  "t_875600801ee55b1c": {
+    "source": "Общая иллюстрация модели, не собственное фото продавца.",
+    "ru": "Общая иллюстрация модели, не собственное фото продавца.",
+    "en": "General model illustration, not this seller's own photograph.",
+    "section": "cards"
+  },
+  "t_7d9f2bc5fcedf51a": {
+    "source": "Общая модель товара",
+    "ru": "Общая модель товара",
+    "en": "Product model",
+    "section": "chat"
+  },
+  "t_927e117abc9874d9": {
+    "source": "Общее имя продавца",
+    "ru": "Общее имя продавца",
+    "en": "Unified seller name",
+    "section": "chat"
+  },
+  "t_3ecaf1f11ac17fcf": {
+    "source": "Общие контакты",
+    "ru": "Общие контакты",
+    "en": "Shared contacts",
+    "section": "chat"
+  },
+  "t_171010dcf0dd6a59": {
+    "source": "Общие модели товаров",
+    "ru": "Общие модели товаров",
+    "en": "Shared product models",
+    "section": "chat"
+  },
+  "t_62bc659e7c918b7c": {
+    "source": "Общие фотографии",
+    "ru": "Общие фотографии",
+    "en": "Shared photos",
+    "section": "chat"
+  },
+  "t_96a313a372479688": {
+    "source": "Объединение",
+    "ru": "Объединение",
+    "en": "Merging",
+    "section": "chat"
+  },
+  "t_4702dca55f0999bc": {
+    "source": "Объединить карточки",
+    "ru": "Объединить карточки",
+    "en": "Merge cards",
+    "section": "chat"
+  },
+  "t_9cda92e041d2cdf2": {
+    "source": "Объединить карточки продавца",
+    "ru": "Объединить карточки продавца",
+    "en": "Merge seller cards",
+    "section": "chat"
+  },
+  "t_eae2bbe9b4aabc34": {
+    "source": "Объединённые продавцы",
+    "ru": "Объединённые продавцы",
+    "en": "Unified sellers",
+    "section": "chat"
+  },
+  "t_768ad0fb3f0bb653": {
+    "source": "Объединённый продавец",
+    "ru": "Объединённый продавец",
+    "en": "Unified seller",
+    "section": "chat"
+  },
+  "t_26ff87e6d31ba362": {
+    "source": "Объём, л",
+    "ru": "Объём, л",
+    "en": "Volume, L",
+    "section": "chat"
+  },
+  "t_2bf3d20c6ac76e21": {
+    "source": "Один пользователь",
+    "ru": "Один пользователь",
+    "en": "Specific user",
+    "section": "chat"
+  },
+  "t_cce17a3f8636ce16": {
+    "source": "Отзывов пока нет.",
+    "ru": "Отзывов пока нет.",
+    "en": "No reviews yet.",
+    "section": "cards"
+  },
+  "t_0fc3c61e232bbe01": {
+    "source": "Ожидаю уже начатый ответ без дублирования запроса к ИИ",
+    "ru": "Ожидаю уже начатый ответ без дублирования запроса к ИИ",
+    "en": "Waiting for an existing answer without a duplicate AI request",
+    "section": "chat"
+  },
+  "t_4543d29f7a4a2423": {
+    "source": "Окончание UTC",
+    "ru": "Окончание UTC",
+    "en": "Ends at (UTC)",
+    "section": "chat"
+  },
+  "t_fd6bf6cb1a549153": {
+    "source": "Онлайн",
+    "ru": "Онлайн",
+    "en": "Online",
+    "section": "cards"
+  },
+  "t_b3680f2cba5f35d0": {
+    "source": "Описание",
+    "ru": "Описание",
+    "en": "Description",
+    "section": "chat"
+  },
+  "t_1c8ffb75db238471": {
+    "source": "Описание фотографии",
+    "ru": "Описание фотографии",
+    "en": "Image description",
+    "section": "chat"
+  },
+  "t_c4a42863babb0377": {
+    "source": "Описание, ссылки и изображения",
+    "ru": "Описание, ссылки и изображения",
+    "en": "Description, links, and images",
+    "section": "chat"
+  },
+  "t_4eabfb419336d53c": {
+    "source": "Описание:",
+    "ru": "Описание:",
+    "en": "Description:",
+    "section": "cards"
+  },
+  "t_f71b024548f96233": {
+    "source": "Опишите, какая ссылка и что происходит при открытии. Укажите магазин или товар; рабочий адрес, если он известен, тоже можно прислать.",
+    "ru": "Опишите, какая ссылка и что происходит при открытии. Укажите магазин или товар; рабочий адрес, если он известен, тоже можно прислать.",
+    "en": "Describe which link fails and what happens when you open it. Name the shop or product; include a working address if known.",
+    "section": "chat"
+  },
+  "t_35f972580905fc1b": {
+    "source": "Опишите, что произошло и с каким магазином. Укажите дату и доступные подтверждения, но не присылайте пароли, коды входа и платёжные реквизиты.",
+    "ru": "Опишите, что произошло и с каким магазином. Укажите дату и доступные подтверждения, но не присылайте пароли, коды входа и платёжные реквизиты.",
+    "en": "Describe what happened and which shop was involved. Include the date and available evidence, but do not send passwords, login codes, or payment details.",
+    "section": "chat"
+  },
+  "t_6855cf3779b2b6b5": {
+    "source": "Опубликованных магазинов пока нет. ",
+    "ru": "Опубликованных магазинов пока нет. ",
+    "en": "There are no published stores yet. ",
+    "section": "cards"
+  },
+  "t_a550fb8278c09655": {
+    "source": "Опубликованных предложений товаров пока нет. ",
+    "ru": "Опубликованных предложений товаров пока нет. ",
+    "en": "There are no published product offers yet. ",
+    "section": "cards"
+  },
+  "t_382ded9c6877068d": {
+    "source": "Опубликовано",
+    "ru": "Опубликовано",
+    "en": "Published",
+    "section": "chat"
+  },
+  "t_8c6d4c309a2aa223": {
+    "source": "Основания:",
+    "ru": "Основания:",
+    "en": "Evidence:",
+    "section": "chat"
+  },
+  "t_f8602a40ef61e2cb": {
+    "source": "Основная информация",
+    "ru": "Основная информация",
+    "en": "Basic information",
+    "section": "chat"
+  },
+  "t_8a9270b89565061b": {
+    "source": "Оставьте поле пустым, чтобы использовать штатный промпт из файла. Ограничения доступа и лимиты не зависят от промпта.",
+    "ru": "Оставьте поле пустым, чтобы использовать штатный промпт из файла. Ограничения доступа и лимиты не зависят от промпта.",
+    "en": "Leave this field empty to use the default prompt file. Permissions and limits do not depend on prompt text.",
+    "section": "chat"
+  },
+  "t_4703a7fa059f321f": {
+    "source": "Оставьте пустым для нового продавца. Для объединения выберите существующего.",
+    "ru": "Оставьте пустым для нового продавца. Для объединения выберите существующего.",
+    "en": "Leave empty for a new seller. Select an existing seller to link identities.",
+    "section": "chat"
+  },
+  "t_186cfefac03d92aa": {
+    "source": "Оставьте пустым: общая модель будет создана по названию товара.",
+    "ru": "Оставьте пустым: общая модель будет создана по названию товара.",
+    "en": "Leave empty to create a shared model from this product title.",
+    "section": "chat"
+  },
+  "t_93c53d485571ca16": {
+    "source": "Остаток",
+    "ru": "Остаток",
+    "en": "Stock quantity",
+    "section": "cards"
+  },
+  "t_f0e7693fe9d46806": {
+    "source": "Остаток в единицах продажи",
+    "ru": "Остаток в единицах продажи",
+    "en": "Stock in sales units",
+    "section": "chat"
+  },
+  "t_cbf109333619b6e7": {
+    "source": "От 12 до 72 байт. Для русского текста число байт больше числа букв.",
+    "ru": "От 12 до 72 байт. Для русского текста число байт больше числа букв.",
+    "en": "12–72 bytes. Non-ASCII characters may use more than one byte.",
+    "section": "chat"
+  },
+  "t_f2b79db434163724": {
+    "source": "Ответ Вексы",
+    "ru": "Ответ Вексы",
+    "en": "Vexa's answer",
+    "section": "chat"
+  },
+  "t_985b74f6e1f8682e": {
+    "source": "Ответ не удалось показать. Попробуйте ещё раз.",
+    "ru": "Ответ не удалось показать. Попробуйте ещё раз.",
+    "en": "The answer could not be displayed. Please try again.",
+    "section": "errors"
+  },
+  "t_1ce1cae74e9081a8": {
+    "source": "Ответ обработан ИИ или сохранён из такого ответа",
+    "ru": "Ответ обработан ИИ или сохранён из такого ответа",
+    "en": "Generated by AI or cached from an AI-generated answer",
+    "section": "chat"
+  },
+  "t_4f1fd926460cdcc5": {
+    "source": "Ответы по каталогу. Векса может ошибаться.",
+    "ru": "Ответы по каталогу. Векса может ошибаться.",
+    "en": "Catalog-based answers. Vexa can make mistakes.",
+    "section": "errors"
+  },
+  "t_a55c72430a124dc6": {
+    "source": "Отзывов мало — вывод предварительный.",
+    "ru": "Отзывов мало — вывод предварительный.",
+    "en": "There are few reviews, so conclusions are provisional.",
+    "section": "chat"
+  },
+  "t_2ac97904affdece6": {
+    "source": "Отзывов об этой модели на площадке пока нет.",
+    "ru": "Отзывов об этой модели на площадке пока нет.",
+    "en": "No reviews for this model on this platform yet.",
+    "section": "cards"
+  },
+  "t_a2aea6d0f6dac218": {
+    "source": "Отзывы",
+    "ru": "Отзывы",
+    "en": "Reviews",
+    "section": "chat"
+  },
+  "t_eab47ee5402ddf93": {
+    "source": "Отзывы о модели",
+    "ru": "Отзывы о модели",
+    "en": "Model reviews",
+    "section": "chat"
+  },
+  "t_4679a5471dabfec9": {
+    "source": "Отзывы о продавцах",
+    "ru": "Отзывы о продавцах",
+    "en": "Seller reviews",
+    "section": "chat"
+  },
+  "t_5b976c8a11644e82": {
+    "source": "Отзывы о продавце ·",
+    "ru": "Отзывы о продавце ·",
+    "en": "Seller reviews ·",
+    "section": "cards"
+  },
+  "t_5744a2de82db12e8": {
+    "source": "Отзывы о товарах",
+    "ru": "Отзывы о товарах",
+    "en": "Product reviews",
+    "section": "chat"
+  },
+  "t_513979372e07b4a5": {
+    "source": "Отзывы о товаре ·",
+    "ru": "Отзывы о товаре ·",
+    "en": "Product reviews ·",
+    "section": "cards"
+  },
+  "t_a7ed7f0345392704": {
+    "source": "Отзывы по источнику",
+    "ru": "Отзывы по источнику",
+    "en": "Reviews by source",
+    "section": "cards"
+  },
+  "t_aa714b8ccf9238bf": {
+    "source": "Отзывы — Ksan",
+    "ru": "Отзывы — Ksan",
+    "en": "Reviews — Ksan",
+    "section": "cards"
+  },
+  "t_0a8bf17c6218f515": {
+    "source": "Открыть / изменить",
+    "ru": "Открыть / изменить",
+    "en": "Open / edit",
+    "section": "chat"
+  },
+  "t_e9a190f4cc66a226": {
+    "source": "Открыть изображение",
+    "ru": "Открыть изображение",
+    "en": "Open image",
+    "section": "cards"
+  },
+  "t_f4d5bb3833a11e52": {
+    "source": "Открыть полную карточку",
+    "ru": "Открыть полную карточку",
+    "en": "Open full details",
+    "section": "cards"
+  },
+  "t_8fbe9b75cbdfbfa6": {
+    "source": "Отмена",
+    "ru": "Отмена",
+    "en": "Cancel",
+    "section": "chat"
+  },
+  "t_a5e59629d2ffdee9": {
+    "source": "Относительный путь продавца",
+    "ru": "Относительный путь продавца",
+    "en": "Seller relative path",
+    "section": "chat"
+  },
+  "t_542c1e979c651ed3": {
+    "source": "Относительный путь товара",
+    "ru": "Относительный путь товара",
+    "en": "Offer relative path",
+    "section": "chat"
+  },
+  "t_ceb68a9287da00d8": {
+    "source": "Отправить",
+    "ru": "Отправить",
+    "en": "Send",
+    "section": "welcome"
+  },
+  "t_f0576365fc6a3fed": {
+    "source": "Офлайн · поиск работает",
+    "ru": "Офлайн · поиск работает",
+    "en": "Offline · search available",
+    "section": "chat"
+  },
+  "t_7646c8032a5103d6": {
+    "source": "Оценка 1–5",
+    "ru": "Оценка 1–5",
+    "en": "Rating 1–5",
+    "section": "chat"
+  },
+  "t_c479840331c5492b": {
+    "source": "Оценки обновляются",
+    "ru": "Оценки обновляются",
+    "en": "Ratings are updating",
+    "section": "cards"
+  },
+  "t_11be84fa4ef99bc6": {
+    "source": "Очередь индексации",
+    "ru": "Очередь индексации",
+    "en": "Indexing queue",
+    "section": "chat"
+  },
+  "t_c6a8d5b5943f99bf": {
+    "source": "Очистить и начать",
+    "ru": "Очистить и начать",
+    "en": "Clear and start",
+    "section": "chat"
+  },
+  "t_3f70f0ad6764ef96": {
+    "source": "Очистить историю",
+    "ru": "Очистить историю",
+    "en": "Clear history",
+    "section": "chat"
+  },
+  "t_535b003dabe96782": {
+    "source": "Память, ГБ",
+    "ru": "Память, ГБ",
+    "en": "Memory, GB",
+    "section": "chat"
+  },
+  "t_cb1a2074b3a027ff": {
+    "source": "Пароль",
+    "ru": "Пароль",
+    "en": "Password",
+    "section": "chat"
+  },
+  "t_943c1b613242cd69": {
+    "source": "Пароль root меняется в разделе «Мой пароль». Заблокировать или удалить root через веб нельзя.",
+    "ru": "Пароль root меняется в разделе «Мой пароль». Заблокировать или удалить root через веб нельзя.",
+    "en": "Change the root password in “My password”. Root cannot be blocked or deleted in the web interface.",
+    "section": "chat"
+  },
+  "t_9253d10b9c32323d": {
+    "source": "Пароль должен содержать от 12 до 72 байт; toor использовать нельзя.",
+    "ru": "Пароль должен содержать от 12 до 72 байт; toor использовать нельзя.",
+    "en": "Use a password between 12 and 72 bytes; toor is not allowed.",
+    "section": "chat"
+  },
+  "t_d7b68ac7c5cdeb39": {
+    "source": "Пароль изменён. Остальные административные сеансы отозваны.",
+    "ru": "Пароль изменён. Остальные административные сеансы отозваны.",
+    "en": "Password changed. Other administrator sessions have been revoked.",
+    "section": "chat"
+  },
+  "t_932213e7e2b2dd97": {
+    "source": "Партнёр · приоритет размещения",
+    "ru": "Партнёр · приоритет размещения",
+    "en": "Partner · sponsored placement",
+    "section": "cards"
+  },
+  "t_a212ab0cd5bad3a9": {
+    "source": "Первое",
+    "ru": "Первое",
+    "en": "First",
+    "section": "chat"
+  },
+  "t_a91f2ccbad611c13": {
+    "source": "Передать администрации",
+    "ru": "Передать администрации",
+    "en": "Send to administrators",
+    "section": "chat"
+  },
+  "t_05f7382ee28466a1": {
+    "source": "Переезжаем только по своим адресам. Здесь мои зеркала и проекты, которые администрация оставила доступными.",
+    "ru": "Переезжаем только по своим адресам. Здесь мои зеркала и проекты, которые администрация оставила доступными.",
+    "en": "Only familiar addresses here. These are my mirrors and projects marked available by the administrators.",
+    "section": "mirrors"
+  },
+  "t_c32a9b70353b2636": {
+    "source": "Переходы",
+    "ru": "Переходы",
+    "en": "Outbound visitors",
+    "section": "chat"
+  },
+  "t_4e8dd30e4d2a8285": {
+    "source": "Платное размещение",
+    "ru": "Платное размещение",
+    "en": "Sponsored placement",
+    "section": "chat"
+  },
+  "t_18f13216456872dc": {
+    "source": "Платформа",
+    "ru": "Платформа",
+    "en": "Platform",
+    "section": "chat"
+  },
+  "t_b82efb20a7fbadd4": {
+    "source": "Площадка",
+    "ru": "Площадка",
+    "en": "Platform",
+    "section": "cards"
+  },
+  "t_6fc169da73e768fd": {
+    "source": "Площадки",
+    "ru": "Площадки",
+    "en": "Marketplaces",
+    "section": "cards"
+  },
+  "t_6e3c799fbe5726bc": {
+    "source": "Площадки и ссылки",
+    "ru": "Площадки и ссылки",
+    "en": "Marketplaces and links",
+    "section": "welcome"
+  },
+  "t_6cda5572b1116421": {
+    "source": "Плюсы",
+    "ru": "Плюсы",
+    "en": "Pros",
+    "section": "chat"
+  },
+  "t_1a1e514afc48a357": {
+    "source": "Плюсы:",
+    "ru": "Плюсы:",
+    "en": "Pros:",
+    "section": "cards"
+  },
+  "t_a7c4c29e29670346": {
+    "source": "Повтор нового пароля",
+    "ru": "Повтор нового пароля",
+    "en": "Repeat new password",
+    "section": "chat"
+  },
+  "t_1f9f302b420c0ed6": {
+    "source": "Подбираю варианты, ещё немного…",
+    "ru": "Подбираю варианты, ещё немного…",
+    "en": "Still finding suitable options…",
+    "section": "chat"
+  },
+  "t_9ff22cf886bd8aed": {
+    "source": "Подбор ещё готовится…",
+    "ru": "Подбор ещё готовится…",
+    "en": "Still preparing your results…",
+    "section": "chat"
+  },
+  "t_b09fc52516fd0f9e": {
+    "source": "Подбор уже готовится; повторно токены не расходую",
+    "ru": "Подбор уже готовится; повторно токены не расходую",
+    "en": "A matching search is already running; no duplicate AI request",
+    "section": "chat"
+  },
+  "t_318351ad3010f85b": {
+    "source": "Подкатегории",
+    "ru": "Подкатегории",
+    "en": "Subcategories",
+    "section": "chat"
+  },
+  "t_f53e95611841d949": {
+    "source": "Подкатегории площадки",
+    "ru": "Подкатегории площадки",
+    "en": "Marketplace subcategories",
+    "section": "chat"
+  },
+  "t_b3f829d0633e8bc8": {
+    "source": "Подобрала варианты под ваш запрос. В карточках можно посмотреть продавца, площадку и условия.",
+    "ru": "Подобрала варианты под ваш запрос. В карточках можно посмотреть продавца, площадку и условия.",
+    "en": "I found options for your request. Open the cards to see the seller, marketplace and terms.",
+    "section": "chat"
+  },
+  "t_4a359aefd35a5fda": {
+    "source": "Подобрала подходящие варианты. Цены, условия и отзывы — в карточках.",
+    "ru": "Подобрала подходящие варианты. Цены, условия и отзывы — в карточках.",
+    "en": "Here are matching options. See the cards for prices, terms, and reviews.",
+    "section": "chat"
+  },
+  "t_ddff557d3e906697": {
+    "source": "Подобрала подходящие записи каталога. В карточках отдельно показаны продавец, площадка и подтверждённые данными условия.",
+    "ru": "Подобрала подходящие записи каталога. В карточках отдельно показаны продавец, площадка и подтверждённые данными условия.",
+    "en": "I found matching catalog records. The cards show the seller, platform and data-backed terms separately.",
+    "section": "chat"
+  },
+  "t_d3604e003dff5b04": {
+    "source": "Подпись ссылки",
+    "ru": "Подпись ссылки",
+    "en": "Link label",
+    "section": "chat"
+  },
+  "t_b56ebef983428eb7": {
+    "source": "Подскажите город и район, в котором хотите найти предложение.",
+    "ru": "Подскажите город и район, в котором хотите найти предложение.",
+    "en": "Tell me the city and district where you are looking.",
+    "section": "chat"
+  },
+  "t_8f581d177af65532": {
+    "source": "Подтверждение пароля не совпадает.",
+    "ru": "Подтверждение пароля не совпадает.",
+    "en": "Password confirmation does not match.",
+    "section": "chat"
+  },
+  "t_ea4110f7dafeccd2": {
+    "source": "Подходящих вариантов пока нет. Уточните товар, город или площадку.",
+    "ru": "Подходящих вариантов пока нет. Уточните товар, город или площадку.",
+    "en": "No matching options yet. Specify the product, city, or marketplace.",
+    "section": "errors"
+  },
+  "t_e71f416705b993e1": {
+    "source": "Подходящих записей по всем условиям не нашлось. Могу продолжить поиск после уточнения товара, города или площадки.",
+    "ru": "Подходящих записей по всем условиям не нашлось. Могу продолжить поиск после уточнения товара, города или площадки.",
+    "en": "No records matched all the criteria. I can continue after you clarify the product, city or platform.",
+    "section": "chat"
+  },
+  "t_fd9af477f07837f3": {
+    "source": "Подходящих предложений больше нет. Ассортимент мог измениться.",
+    "ru": "Подходящих предложений больше нет. Ассортимент мог измениться.",
+    "en": "No matching offers remain. The selection may have changed.",
+    "section": "cards"
+  },
+  "t_5b7121b2a3c39e89": {
+    "source": "Позиция фото (0–4)",
+    "ru": "Позиция фото (0–4)",
+    "en": "Photo position (0–4)",
+    "section": "chat"
+  },
+  "t_180f58ab975323f9": {
+    "source": "Поиск",
+    "ru": "Поиск",
+    "en": "Search",
+    "section": "chat"
+  },
+  "t_454db4703389be17": {
+    "source": "Поиск в разделе",
+    "ru": "Поиск в разделе",
+    "en": "Search this section",
+    "section": "chat"
+  },
+  "t_91d3593ad802bbc5": {
+    "source": "Поиск и словари",
+    "ru": "Поиск и словари",
+    "en": "Search and dictionaries",
+    "section": "chat"
+  },
+  "t_239643b43f3dd1dd": {
+    "source": "Поиск не завершён.",
+    "ru": "Поиск не завершён.",
+    "en": "Search did not finish.",
+    "section": "chat"
+  },
+  "t_8f5c7c0572ed22a9": {
+    "source": "Поиск по названиям",
+    "ru": "Поиск по названиям",
+    "en": "Search by name",
+    "section": "chat"
+  },
+  "t_957489fb164c3730": {
+    "source": "Поиск с Вексой",
+    "ru": "Поиск с Вексой",
+    "en": "Search with Vexa",
+    "section": "chat"
+  },
+  "t_c2905e4f0c6865b4": {
+    "source": "Поисковая фраза",
+    "ru": "Поисковая фраза",
+    "en": "Search phrase",
+    "section": "chat"
+  },
+  "t_950b5069f4bcae34": {
+    "source": "Поисковые документы",
+    "ru": "Поисковые документы",
+    "en": "Search documents",
+    "section": "chat"
+  },
+  "t_106a92c3e5f845aa": {
+    "source": "Пока без оценок",
+    "ru": "Пока без оценок",
+    "en": "No ratings yet",
+    "section": "cards"
+  },
+  "t_49769c42fe39f6e0": {
+    "source": "Пока не нашла подходящих вариантов. Уточните товар, город или площадку — продолжим поиск.",
+    "ru": "Пока не нашла подходящих вариантов. Уточните товар, город или площадку — продолжим поиск.",
+    "en": "I haven’t found matching options yet. Specify the product, city or marketplace and we can keep looking.",
+    "section": "errors"
+  },
+  "t_afb1371bfc7f1d2f": {
+    "source": "Покажи весь товар",
+    "ru": "Покажи весь товар",
+    "en": "Show all products",
+    "section": "welcome"
+  },
+  "t_897afe78003f99f8": {
+    "source": "Покажи ещё",
+    "ru": "Покажи ещё",
+    "en": "Show more",
+    "section": "chat"
+  },
+  "t_0bd3aff26b294c08": {
+    "source": "Покажи зеркала KSAN.AI",
+    "ru": "Покажи зеркала KSAN.AI",
+    "en": "Show KSAN.AI mirrors",
+    "section": "chat"
+  },
+  "t_37bed23a0117d3f6": {
+    "source": "Покажи каталог",
+    "ru": "Покажи каталог",
+    "en": "Show the catalog",
+    "section": "mirrors"
+  },
+  "t_3ea2f7a84178a2d9": {
+    "source": "Покажи площадки каталога",
+    "ru": "Покажи площадки каталога",
+    "en": "Show catalog platforms",
+    "section": "welcome"
+  },
+  "t_b43eeaf3fc677a29": {
+    "source": "Показаны все найденные подходящие предложения этого магазина.",
+    "ru": "Показаны все найденные подходящие предложения этого магазина.",
+    "en": "All matching offers found in this store are shown.",
+    "section": "cards"
+  },
+  "t_c6826c78379433a1": {
+    "source": "Показать ещё",
+    "ru": "Показать ещё",
+    "en": "Show more",
+    "section": "chat"
+  },
+  "t_2f1c82ea15ed1439": {
+    "source": "Показать изображения",
+    "ru": "Показать изображения",
+    "en": "Show images",
+    "section": "chat"
+  },
+  "t_eb1eece4d80da970": {
+    "source": "Показывать адрес самой площадки",
+    "ru": "Показывать адрес самой площадки",
+    "en": "Show the platform address",
+    "section": "chat"
+  },
+  "t_0272ea72855951f6": {
+    "source": "Показывать фото",
+    "ru": "Показывать фото",
+    "en": "Show photos",
+    "section": "chat"
+  },
+  "t_488a802e0fcf85e9": {
+    "source": "Покрытие страны ",
+    "ru": "Покрытие страны ",
+    "en": "Country coverage ",
+    "section": "cards"
+  },
+  "t_a1120793a222cd5e": {
+    "source": "Полный отзыв",
+    "ru": "Полный отзыв",
+    "en": "Full review",
+    "section": "chat"
+  },
+  "t_b9e32fbc892649f4": {
+    "source": "Получение: доставка, самовывоз или онлайн",
+    "ru": "Получение: доставка, самовывоз или онлайн",
+    "en": "Fulfillment: delivery, pickup or online",
+    "section": "chat"
+  },
+  "t_4f7e11e237c09a0e": {
+    "source": "Пользователь сайта",
+    "ru": "Пользователь сайта",
+    "en": "Website user",
+    "section": "chat"
+  },
+  "t_6a2ee55565d29dff": {
+    "source": "После сохранения «Да» эту запись нельзя будет править даже root. Разблокировка — только Artisan.",
+    "ru": "После сохранения «Да» эту запись нельзя будет править даже root. Разблокировка — только Artisan.",
+    "en": "After saving “Yes”, even root cannot edit this record on the web. Unlocking requires Artisan.",
+    "section": "chat"
+  },
+  "t_81db488e245bbfbb": {
+    "source": "Последние обращения к ИИ",
+    "ru": "Последние обращения к ИИ",
+    "en": "Recent AI requests",
+    "section": "support"
+  },
+  "t_0b8f344e3287804e": {
+    "source": "Последние события. Пароли и API-ключи не записываются. Журнал доступен только root.",
+    "ru": "Последние события. Пароли и API-ключи не записываются. Журнал доступен только root.",
+    "en": "Recent events. Passwords and API keys are not recorded. Only root can access this log.",
+    "section": "chat"
+  },
+  "t_da8022d2a5fad823": {
+    "source": "Посмотреть товары",
+    "ru": "Посмотреть товары",
+    "en": "Browse products",
+    "section": "welcome"
+  },
+  "t_f935f696aca6226a": {
+    "source": "Поток содержит события status, result, error и done. result включает HTML хода, turn_id, locale и словарь ui. Это не OpenAI-совместимый API. При устаревшем диалоге сервер возвращает 409 THREAD_EXPIRED; новую отправку подтверждает пользователь.",
+    "ru": "Поток содержит события status, result, error и done. result включает HTML хода, turn_id, locale и словарь ui. Это не OpenAI-совместимый API. При устаревшем диалоге сервер возвращает 409 THREAD_EXPIRED; новую отправку подтверждает пользователь.",
+    "en": "The stream emits status, result, error and done events. result includes turn HTML, turn_id, locale and the ui dictionary. This is not an OpenAI-compatible API. An expired conversation returns 409 THREAD_EXPIRED; the user confirms a new send.",
+    "section": "mirrors"
+  },
+  "t_66f99ed757fb187e": {
+    "source": "Правила ответов Вексы",
+    "ru": "Правила ответов Вексы",
+    "en": "Vexa response rules",
+    "section": "chat"
+  },
+  "t_9a6469ecaa8fac52": {
+    "source": "Правила площадок продавца",
+    "ru": "Правила площадок продавца",
+    "en": "Seller platform rules",
+    "section": "chat"
+  },
+  "t_c7e465c7789d4870": {
+    "source": "Правила продвижения",
+    "ru": "Правила продвижения",
+    "en": "Promotion rules",
+    "section": "chat"
+  },
+  "t_ab6f215a1d18fc01": {
+    "source": "Предзаказ",
+    "ru": "Предзаказ",
+    "en": "Preorder",
+    "section": "cards"
+  },
+  "t_c89eba90f1d8c201": {
+    "source": "Предложение",
+    "ru": "Предложение",
+    "en": "Offer",
+    "section": "chat"
+  },
+  "t_2949f53da629ba89": {
+    "source": "Предложения объединения",
+    "ru": "Предложения объединения",
+    "en": "Suggested merges",
+    "section": "chat"
+  },
+  "t_b27cd0044609f490": {
+    "source": "Предложения этой фасовки",
+    "ru": "Предложения этой фасовки",
+    "en": "Offers of this variant",
+    "section": "chat"
+  },
+  "t_0f9bf485ef46f022": {
+    "source": "Предложения: цена и остаток",
+    "ru": "Предложения: цена и остаток",
+    "en": "Offers: price and stock",
+    "section": "chat"
+  },
+  "t_c07b07a032b76ccf": {
+    "source": "Предположение",
+    "ru": "Предположение",
+    "en": "Tentative match",
+    "section": "chat"
+  },
+  "t_1e26f6babf411bb6": {
+    "source": "Предпочитаемая площадка",
+    "ru": "Предпочитаемая площадка",
+    "en": "Preferred platform",
+    "section": "chat"
+  },
+  "t_dcdb07898c533722": {
+    "source": "Предыдущие сообщения",
+    "ru": "Предыдущие сообщения",
+    "en": "Earlier messages",
+    "section": "chat"
+  },
+  "t_ddacd7c5c8bb86db": {
+    "source": "Приоритет адреса",
+    "ru": "Приоритет адреса",
+    "en": "Address priority",
+    "section": "chat"
+  },
+  "t_b9479ac120a953b0": {
+    "source": "Проверка ответа",
+    "ru": "Проверка ответа",
+    "en": "Answer verification",
+    "section": "chat"
+  },
+  "t_f6e408bf0c4ee461": {
+    "source": "Проверьте логин, пароль и одноразовый код при первом входе.",
+    "ru": "Проверьте логин, пароль и одноразовый код при первом входе.",
+    "en": "Check the username, password and activation code for the first sign-in.",
+    "section": "chat"
+  },
+  "t_a8510d357b57d551": {
+    "source": "Проверьте совпадение личности продавца. Одного похожего названия недостаточно.",
+    "ru": "Проверьте совпадение личности продавца. Одного похожего названия недостаточно.",
+    "en": "Verify that the seller is the same. Similar names alone are not enough.",
+    "section": "chat"
+  },
+  "t_dc1bcdc627c5d4d1": {
+    "source": "Проверьте числовые поля. Цены задаются целым числом копеек, вес — граммами.",
+    "ru": "Проверьте числовые поля. Цены задаются целым числом копеек, вес — граммами.",
+    "en": "Check numeric fields. Prices use integer minor currency units; weight uses grams.",
+    "section": "chat"
+  },
+  "t_491aaa18faf9028b": {
+    "source": "Проверяем связь",
+    "ru": "Проверяем связь",
+    "en": "Checking connection",
+    "section": "welcome"
+  },
+  "t_21a20c6af330ce88": {
+    "source": "Проверяю сохранённый ответ",
+    "ru": "Проверяю сохранённый ответ",
+    "en": "Checking the saved answer",
+    "section": "chat"
+  },
+  "t_4b04c51d7692ce8c": {
+    "source": "Продавец",
+    "ru": "Продавец",
+    "en": "Seller",
+    "section": "cards"
+  },
+  "t_637edde06f47023f": {
+    "source": "Продавец на маркетплейсе",
+    "ru": "Продавец на маркетплейсе",
+    "en": "Marketplace seller",
+    "section": "chat"
+  },
+  "t_4fba2321df3bcfef": {
+    "source": "Продавец на площадке",
+    "ru": "Продавец на площадке",
+    "en": "Seller on this platform",
+    "section": "cards"
+  },
+  "t_2ccffe2c72de3314": {
+    "source": "Продавец также представлен:",
+    "ru": "Продавец также представлен:",
+    "en": "The seller is also listed on:",
+    "section": "cards"
+  },
+  "t_15d59883ea74f1da": {
+    "source": "Продавцы",
+    "ru": "Продавцы",
+    "en": "Sellers",
+    "section": "chat"
+  },
+  "t_afd49686d61d1a82": {
+    "source": "Продавцы бытовой техники",
+    "ru": "Продавцы бытовой техники",
+    "en": "Appliance sellers",
+    "section": "chat"
+  },
+  "t_8e882453882d1209": {
+    "source": "Продавцы и предложения",
+    "ru": "Продавцы и предложения",
+    "en": "Sellers and offers",
+    "section": "chat"
+  },
+  "t_2f365a6e2891c51a": {
+    "source": "Продавцы на маркетплейсах",
+    "ru": "Продавцы на маркетплейсах",
+    "en": "Marketplace sellers",
+    "section": "chat"
+  },
+  "t_96fb49e4632694d9": {
+    "source": "Продавцы этого товара",
+    "ru": "Продавцы этого товара",
+    "en": "Sellers of this product",
+    "section": "chat"
+  },
+  "t_355eef1942114f7e": {
+    "source": "Продажи",
+    "ru": "Продажи",
+    "en": "Sales",
+    "section": "cards"
+  },
+  "t_1d6dc4849314cc60": {
+    "source": "Продажи на площадке",
+    "ru": "Продажи на площадке",
+    "en": "Sales on this marketplace",
+    "section": "cards"
+  },
+  "t_d152d6ed27427ff4": {
+    "source": "Продвигаемая карточка",
+    "ru": "Продвигаемая карточка",
+    "en": "Promoted record",
+    "section": "chat"
+  },
+  "t_dfed21ddb3085e4f": {
+    "source": "Продвижение",
+    "ru": "Продвижение",
+    "en": "Promotion",
+    "section": "chat"
+  },
+  "t_4e9a760a8ef1ff8e": {
+    "source": "Продолжить диалог",
+    "ru": "Продолжить диалог",
+    "en": "Keep chatting",
+    "section": "chat"
+  },
+  "t_8aeb164f59bbb131": {
+    "source": "Проект и справочники",
+    "ru": "Проект и справочники",
+    "en": "Project and reference data",
+    "section": "chat"
+  },
+  "t_d1bae6441b04e5b8": {
+    "source": "Прокрутка диалога",
+    "ru": "Прокрутка диалога",
+    "en": "Scroll conversation",
+    "section": "chat"
+  },
+  "t_029dad84e80766b5": {
+    "source": "Промпт должен содержать от 50 до 60000 байт либо быть пустым для восстановления штатного файла.",
+    "ru": "Промпт должен содержать от 50 до 60000 байт либо быть пустым для восстановления штатного файла.",
+    "en": "Enter 50–60000 bytes, or leave the prompt empty to restore the default file.",
+    "section": "chat"
+  },
+  "t_7e501fd80ce0ce95": {
+    "source": "Промпт должен содержать от 50 до 60000 байт.",
+    "ru": "Промпт должен содержать от 50 до 60000 байт.",
+    "en": "The prompt must be between 50 and 60000 bytes.",
+    "section": "chat"
+  },
+  "t_547cbf9e254f815d": {
+    "source": "Промпт сохранён. Новые ответы используют новый ключ кеша.",
+    "ru": "Промпт сохранён. Новые ответы используют новый ключ кеша.",
+    "en": "Prompt saved. New answers use an updated cache key.",
+    "section": "chat"
+  },
+  "t_b0b32c135049bebe": {
+    "source": "Промпты Вексы",
+    "ru": "Промпты Вексы",
+    "en": "Vexa prompts",
+    "section": "chat"
+  },
+  "t_f1163738deb523a9": {
+    "source": "Просмотр",
+    "ru": "Просмотр",
+    "en": "View",
+    "section": "chat"
+  },
+  "t_840692008c198048": {
+    "source": "Просмотры",
+    "ru": "Просмотры",
+    "en": "Views",
+    "section": "chat"
+  },
+  "t_8d0ec82820478114": {
+    "source": "Публикация",
+    "ru": "Публикация",
+    "en": "Publication status",
+    "section": "chat"
+  },
+  "t_7951a513b7964e3b": {
+    "source": "Публикация и проверка",
+    "ru": "Публикация и проверка",
+    "en": "Publication and verification",
+    "section": "chat"
+  },
+  "t_7d6fc664dc415589": {
+    "source": "Путь к карточке",
+    "ru": "Путь к карточке",
+    "en": "Record path",
+    "section": "chat"
+  },
+  "t_292ed2380bc6ea83": {
+    "source": "Пятое",
+    "ru": "Пятое",
+    "en": "Fifth",
+    "section": "chat"
+  },
+  "t_61b30b4461d20a59": {
+    "source": "Разбираю смысл запроса",
+    "ru": "Разбираю смысл запроса",
+    "en": "Understanding the request",
+    "section": "chat"
+  },
+  "t_d98ddad85f554940": {
+    "source": "Разбор запроса",
+    "ru": "Разбор запроса",
+    "en": "Query parsing",
+    "section": "chat"
+  },
+  "t_142170dc910287fa": {
+    "source": "Раздел не найден.",
+    "ru": "Раздел не найден.",
+    "en": "Section not found.",
+    "section": "chat"
+  },
+  "t_7617766f64bfd131": {
+    "source": "Раздел недоступен.",
+    "ru": "Раздел недоступен.",
+    "en": "Section unavailable.",
+    "section": "chat"
+  },
+  "t_bba9d068b3a12d79": {
+    "source": "Разделы карточки",
+    "ru": "Разделы карточки",
+    "en": "Record sections",
+    "section": "chat"
+  },
+  "t_ddd9726ff4f6de03": {
+    "source": "Разделы управления",
+    "ru": "Разделы управления",
+    "en": "Administration sections",
+    "section": "chat"
+  },
+  "t_572095d4a787920a": {
+    "source": "Размер",
+    "ru": "Размер",
+    "en": "Size",
+    "section": "chat"
+  },
+  "t_0f5c8283f4eb9a6c": {
+    "source": "Размеры",
+    "ru": "Размеры",
+    "en": "Dimensions",
+    "section": "chat"
+  },
+  "t_aa1c62d84b99ef3a": {
+    "source": "Разрешено для территории",
+    "ru": "Разрешено для территории",
+    "en": "Allowed in this area",
+    "section": "chat"
+  },
+  "t_505a1f95cc9181f8": {
+    "source": "Разрешены по роли",
+    "ru": "Разрешены по роли",
+    "en": "Allowed by role",
+    "section": "chat"
+  },
+  "t_20776e0065636d0f": {
+    "source": "Район",
+    "ru": "Район",
+    "en": "District",
+    "section": "chat"
+  },
+  "t_f4b0155db0025129": {
+    "source": "Районы Ksan",
+    "ru": "Районы Ksan",
+    "en": "Ksan districts",
+    "section": "chat"
+  },
+  "t_e2f2206a76ef8c53": {
+    "source": "Районы площадки",
+    "ru": "Районы площадки",
+    "en": "Marketplace districts",
+    "section": "chat"
+  },
+  "t_09b489ec89d6c2db": {
+    "source": "Расскажите своими словами, с чем нужна помощь. Я подготовлю обращение для администрации. Оператор к этому диалогу автоматически не подключается.",
+    "ru": "Расскажите своими словами, с чем нужна помощь. Я подготовлю обращение для администрации. Оператор к этому диалогу автоматически не подключается.",
+    "en": "Describe what you need help with. I will prepare a report for the administrators. A live agent will not automatically join this conversation.",
+    "section": "support"
+  },
+  "t_f930b020ef07a389": {
+    "source": "Расскажите, где неточность и как должно быть правильно. Назовите магазин или товар; новую ссылку можно прислать здесь.",
+    "ru": "Расскажите, где неточность и как должно быть правильно. Назовите магазин или товар; новую ссылку можно прислать здесь.",
+    "en": "Describe what is incorrect and the correct information. Name the shop or product; you can send the new link here.",
+    "section": "chat"
+  },
+  "t_b0aa986a4c341071": {
+    "source": "Рассчитанные рейтинги",
+    "ru": "Рассчитанные рейтинги",
+    "en": "Precomputed ratings",
+    "section": "chat"
+  },
+  "t_d7506709ce222a8e": {
+    "source": "Регион",
+    "ru": "Регион",
+    "en": "Region",
+    "section": "chat"
+  },
+  "t_56f00cc467acf30e": {
+    "source": "Режим просмотра.",
+    "ru": "Режим просмотра.",
+    "en": "Read-only mode.",
+    "section": "chat"
+  },
+  "t_0b7905aca838cd10": {
+    "source": "Режим просмотра. Изменение записи недоступно.",
+    "ru": "Режим просмотра. Изменение записи недоступно.",
+    "en": "Read-only mode. This record cannot be changed.",
+    "section": "chat"
+  },
+  "t_a952636df497d439": {
+    "source": "Рекомендует",
+    "ru": "Рекомендует",
+    "en": "Recommends",
+    "section": "chat"
+  },
+  "t_509d351ea644113c": {
+    "source": "Родительский раздел",
+    "ru": "Родительский раздел",
+    "en": "Parent category",
+    "section": "chat"
+  },
+  "t_dea2ca85654471b6": {
+    "source": "Ручное",
+    "ru": "Ручное",
+    "en": "Manual",
+    "section": "chat"
+  },
+  "t_d7482ccef8abf54b": {
+    "source": "Ручной приоритет",
+    "ru": "Ручной приоритет",
+    "en": "Manual priority",
+    "section": "chat"
+  },
+  "t_a79813872b92902f": {
+    "source": "С подтверждением",
+    "ru": "С подтверждением",
+    "en": "Confirmed",
+    "section": "chat"
+  },
+  "t_b4541abdaefd3224": {
+    "source": "Сайт",
+    "ru": "Сайт",
+    "en": "Website",
+    "section": "chat"
+  },
+  "t_9eeca1f7cadd0e9a": {
+    "source": "Самовывоз",
+    "ru": "Самовывоз",
+    "en": "Pickup",
+    "section": "cards"
+  },
+  "t_64eca76f60f8c81a": {
+    "source": "Сведения обновились, пока я искала. Повторите запрос, пожалуйста.",
+    "ru": "Сведения обновились, пока я искала. Повторите запрос, пожалуйста.",
+    "en": "The information changed while I was searching. Please send your request again.",
+    "section": "errors"
+  },
+  "t_0498255113292339": {
+    "source": "Сведения обновились. Повторите запрос — я посмотрю актуальные варианты.",
+    "ru": "Сведения обновились. Повторите запрос — я посмотрю актуальные варианты.",
+    "en": "The information has changed. Send your request again so I can check the latest options.",
+    "section": "errors"
+  },
+  "t_45e1494e22fbe03e": {
+    "source": "Связанные данные могут быть удалены каскадно. Обычно безопаснее сменить публикацию на hidden. Сделайте резервную копию перед массовыми правками.",
+    "ru": "Связанные данные могут быть удалены каскадно. Обычно безопаснее сменить публикацию на hidden. Сделайте резервную копию перед массовыми правками.",
+    "en": "Related data may be deleted through cascading relationships. It is usually safer to set status to hidden. Back up before bulk changes.",
+    "section": "chat"
+  },
+  "t_ad4e069101e10420": {
+    "source": "Связанные данные могут быть удалены. Для временного отключения выберите «Скрыто».",
+    "ru": "Связанные данные могут быть удалены. Для временного отключения выберите «Скрыто».",
+    "en": "Related data may be deleted. Use Hidden for temporary removal.",
+    "section": "chat"
+  },
+  "t_0367d2c783276781": {
+    "source": "Связать карточки",
+    "ru": "Связать карточки",
+    "en": "Link cards",
+    "section": "chat"
+  },
+  "t_c68b2e6e10d8120e": {
+    "source": "Связи и принадлежность",
+    "ru": "Связи и принадлежность",
+    "en": "Relations and ownership",
+    "section": "chat"
+  },
+  "t_92b3c146e0293203": {
+    "source": "Связь ещё не проверена",
+    "ru": "Связь ещё не проверена",
+    "en": "Connection not checked yet",
+    "section": "chat"
+  },
+  "t_69b4896a1cb0fd51": {
+    "source": "Сейчас не успеваю обработать запрос. Попробуйте ещё раз чуть позже.",
+    "ru": "Сейчас не успеваю обработать запрос. Попробуйте ещё раз чуть позже.",
+    "en": "I can’t complete your request right now. Please try again a little later.",
+    "section": "chat"
+  },
+  "t_388e78705f8079a6": {
+    "source": "Сейчас обрабатывается запрос. Дождитесь его завершения перед очисткой истории.",
+    "ru": "Сейчас обрабатывается запрос. Дождитесь его завершения перед очисткой истории.",
+    "en": "A request is still being processed. Wait for it to finish before clearing history.",
+    "section": "chat"
+  },
+  "t_53d013964a0398bf": {
+    "source": "Сейчас у меня нет опубликованных дополнительных адресов. Не буду придумывать зеркала — остаёмся здесь.",
+    "ru": "Сейчас у меня нет опубликованных дополнительных адресов. Не буду придумывать зеркала — остаёмся здесь.",
+    "en": "I have no published extra addresses right now. I won’t invent any mirrors — let’s stay here.",
+    "section": "mirrors"
+  },
+  "t_84d73f02fc397afd": {
+    "source": "Сервер вернул HTTP ",
+    "ru": "Сервер вернул HTTP ",
+    "en": "Server returned HTTP ",
+    "section": "chat"
+  },
+  "t_15735175eb2c98e5": {
+    "source": "Сессия обновилась. Перезагрузите страницу.",
+    "ru": "Сессия обновилась. Перезагрузите страницу.",
+    "en": "Your session changed. Reload the page.",
+    "section": "chat"
+  },
+  "t_c2b6b8d673a38cd4": {
+    "source": "Синонимы поиска",
+    "ru": "Синонимы поиска",
+    "en": "Search synonyms",
+    "section": "chat"
+  },
+  "t_1afe58f04c503582": {
+    "source": "Сканеры страниц",
+    "ru": "Сканеры страниц",
+    "en": "Page scanners",
+    "section": "chat"
+  },
+  "t_3576a0a1aa31d68f": {
+    "source": "Скрыто",
+    "ru": "Скрыто",
+    "en": "Hidden",
+    "section": "chat"
+  },
+  "t_75072f638ed59542": {
+    "source": "Следующая страница",
+    "ru": "Следующая страница",
+    "en": "Next page",
+    "section": "cards"
+  },
+  "t_3f0684c60f0de2c2": {
+    "source": "Следующие отзывы",
+    "ru": "Следующие отзывы",
+    "en": "More reviews",
+    "section": "cards"
+  },
+  "t_3ac14ebabcaf1b43": {
+    "source": "Следующие ссылки и контакты",
+    "ru": "Следующие ссылки и контакты",
+    "en": "More links and contacts",
+    "section": "cards"
+  },
+  "t_4d2d1f335927f4ed": {
+    "source": "Слишком большой ответ сервера.",
+    "ru": "Слишком большой ответ сервера.",
+    "en": "The server response is too large.",
+    "section": "chat"
+  },
+  "t_9213a26160a1f0fa": {
+    "source": "Слишком много попыток. Подождите перед повторным входом; ограничение не привязано к IP.",
+    "ru": "Слишком много попыток. Подождите перед повторным входом; ограничение не привязано к IP.",
+    "en": "Too many attempts. Wait before signing in again; the limit is not IP-based.",
+    "section": "chat"
+  },
+  "t_daa9276c73a5349c": {
+    "source": "Слова-синонимы через |",
+    "ru": "Слова-синонимы через |",
+    "en": "Synonyms separated by |",
+    "section": "chat"
+  },
+  "t_6fa81f092d5cf893": {
+    "source": "Служебные данные",
+    "ru": "Служебные данные",
+    "en": "Service data",
+    "section": "chat"
+  },
+  "t_154a650e755b6c7f": {
+    "source": "Смотрю, что подходит под ваш запрос",
+    "ru": "Смотрю, что подходит под ваш запрос",
+    "en": "Looking for options that match your request",
+    "section": "chat"
+  },
+  "t_ff81c5ec8dd9d112": {
+    "source": "Сначала опишите проблему: какая карточка, что не работает или что нужно исправить. Рабочая ссылка не обязательна.",
+    "ru": "Сначала опишите проблему: какая карточка, что не работает или что нужно исправить. Рабочая ссылка не обязательна.",
+    "en": "First describe the problem: which listing, what does not work, or what needs correcting. A working link is optional.",
+    "section": "chat"
+  },
+  "t_482c751a43d8907f": {
+    "source": "Снять паузу после исправления ключа",
+    "ru": "Снять паузу после исправления ключа",
+    "en": "Clear cooldown after fixing credentials",
+    "section": "chat"
+  },
+  "t_bda09a59c03a40a9": {
+    "source": "Соединение прервалось. Повторная отправка использует тот же ID и проверит уже начатый запрос.",
+    "ru": "Соединение прервалось. Повторная отправка использует тот же ID и проверит уже начатый запрос.",
+    "en": "The connection was interrupted. Retrying with the same ID will check the existing request.",
+    "section": "chat"
+  },
+  "t_b9e1af33935498b6": {
+    "source": "Соединение прервалось. Попробуйте отправить сообщение ещё раз.",
+    "ru": "Соединение прервалось. Попробуйте отправить сообщение ещё раз.",
+    "en": "The connection was interrupted. Try sending your message again.",
+    "section": "support"
+  },
+  "t_cf7ca446a6e82f6f": {
+    "source": "Создал администратор (ID)",
+    "ru": "Создал администратор (ID)",
+    "en": "Created by administrator (ID)",
+    "section": "chat"
+  },
+  "t_44da3aaca181835b": {
+    "source": "Сообщение в чат",
+    "ru": "Сообщение в чат",
+    "en": "Chat message",
+    "section": "mirrors"
+  },
+  "t_7b4f20ef4a15a531": {
+    "source": "Сообщить о проблеме",
+    "ru": "Сообщить о проблеме",
+    "en": "Report a problem",
+    "section": "support"
+  },
+  "t_7f470b69912159a5": {
+    "source": "Сообщить о проблеме с",
+    "ru": "Сообщить о проблеме с",
+    "en": "Report a problem with",
+    "section": "support"
+  },
+  "t_fadbfe8b39850505": {
+    "source": "Соответствие подтверждено",
+    "ru": "Соответствие подтверждено",
+    "en": "Mapping confirmed",
+    "section": "chat"
+  },
+  "t_b42d062d8905193c": {
+    "source": "Соответствия маркетплейсов",
+    "ru": "Соответствия маркетплейсов",
+    "en": "Marketplace mappings",
+    "section": "chat"
+  },
+  "t_6961e6a34532944b": {
+    "source": "Сопоставляйте оценку с числом отзывов и условиями конкретного предложения.",
+    "ru": "Сопоставляйте оценку с числом отзывов и условиями конкретного предложения.",
+    "en": "Compare the rating with the number of reviews and the terms of this particular offer.",
+    "section": "chat"
+  },
+  "t_4d512ecb48af60ec": {
+    "source": "Сопоставляю факты о найденных вариантах",
+    "ru": "Сопоставляю факты о найденных вариантах",
+    "en": "Comparing facts about the matching options",
+    "section": "chat"
+  },
+  "t_ca285db3dd751eb1": {
+    "source": "Состояние",
+    "ru": "Состояние",
+    "en": "Status",
+    "section": "chat"
+  },
+  "t_dd4216dde9657be2": {
+    "source": "Состояние подключения ИИ",
+    "ru": "Состояние подключения ИИ",
+    "en": "AI connection status",
+    "section": "chat"
+  },
+  "t_b4d30cae52894cf0": {
+    "source": "Сохранить",
+    "ru": "Сохранить",
+    "en": "Save",
+    "section": "chat"
+  },
+  "t_2bee95112a9378a5": {
+    "source": "Сохранить промпт",
+    "ru": "Сохранить промпт",
+    "en": "Save prompt",
+    "section": "chat"
+  },
+  "t_1bafa1a632061da5": {
+    "source": "Сохранить участника",
+    "ru": "Сохранить участника",
+    "en": "Save staff member",
+    "section": "chat"
+  },
+  "t_6f5bed64e934e44b": {
+    "source": "Список задан администрацией. Onion-адресам нужен браузер с доступом к Tor.",
+    "ru": "Список задан администрацией. Onion-адресам нужен браузер с доступом к Tor.",
+    "en": "The list is maintained by the administrators. Onion addresses require a Tor-capable browser.",
+    "section": "mirrors"
+  },
+  "t_ad33be3420df237f": {
+    "source": "Спросите Вексу или уточните подборку…",
+    "ru": "Спросите Вексу или уточните подборку…",
+    "en": "Ask Vexa or refine your search…",
+    "section": "errors"
+  },
+  "t_5f141e89711c3ad9": {
+    "source": "Спросите о товарах, магазинах или площадках.",
+    "ru": "Спросите о товарах, магазинах или площадках.",
+    "en": "Ask about products, stores or marketplaces.",
+    "section": "welcome"
+  },
+  "t_071321fef44a7aa8": {
+    "source": "Спросить Вексу о зеркалах в новой вкладке",
+    "ru": "Спросить Вексу о зеркалах в новой вкладке",
+    "en": "Ask Vexa about mirrors in a new tab",
+    "section": "mirrors"
+  },
+  "t_5d25a3a271da4bb9": {
+    "source": "Сравню предложения и объясню, на что опиралась.",
+    "ru": "Сравню предложения и объясню, на что опиралась.",
+    "en": "I will compare offers and explain the evidence.",
+    "section": "chat"
+  },
+  "t_e85eaf5b09049798": {
+    "source": "Ссылки и контакты",
+    "ru": "Ссылки и контакты",
+    "en": "Links and contacts",
+    "section": "cards"
+  },
+  "t_68cca97bfb27bba4": {
+    "source": "Ссылки на площадку",
+    "ru": "Ссылки на площадку",
+    "en": "Platform links",
+    "section": "chat"
+  },
+  "t_a03f0484019a01ff": {
+    "source": "Ссылки предложений",
+    "ru": "Ссылки предложений",
+    "en": "Offer links",
+    "section": "chat"
+  },
+  "t_2410011af6fa70d0": {
+    "source": "Ссылки — Ksan",
+    "ru": "Ссылки — Ksan",
+    "en": "Links — Ksan",
+    "section": "cards"
+  },
+  "t_a58d5f6fee0dc4cb": {
+    "source": "Ссылки — в карточках площадок. Для проверяемых адресов указано время последней проверки.",
+    "ru": "Ссылки — в карточках площадок. Для проверяемых адресов указано время последней проверки.",
+    "en": "Links are in marketplace cards. Monitored addresses include the time of the last check.",
+    "section": "chat"
+  },
+  "t_7426bc11fca8a373": {
+    "source": "Ссылки — в карточках площадок. Их доступность прямо сейчас не проверялась.",
+    "ru": "Ссылки — в карточках площадок. Их доступность прямо сейчас не проверялась.",
+    "en": "Links are in the marketplace cards. Their availability has not been checked live.",
+    "section": "chat"
+  },
+  "t_fe024288d9804016": {
+    "source": "Статистика",
+    "ru": "Статистика",
+    "en": "Statistics",
+    "section": "chat"
+  },
+  "t_369596bbc05ea3d7": {
+    "source": "Статистика карточек",
+    "ru": "Статистика карточек",
+    "en": "Card statistics",
+    "section": "chat"
+  },
+  "t_6cd13867093bd2ed": {
+    "source": "Статус / площадка / цена",
+    "ru": "Статус / площадка / цена",
+    "en": "Status / platform / price",
+    "section": "chat"
+  },
+  "t_c56ad49c3d907b2f": {
+    "source": "Статус связи неизвестен",
+    "ru": "Статус связи неизвестен",
+    "en": "Connection status unknown",
+    "section": "chat"
+  },
+  "t_1c724a72721c984a": {
+    "source": "Статус соединения, а не источник предыдущего ответа",
+    "ru": "Статус соединения, а не источник предыдущего ответа",
+    "en": "Connection status, not the source of the previous answer",
+    "section": "chat"
+  },
+  "t_1ee15e9729755cc3": {
+    "source": "Страна",
+    "ru": "Страна",
+    "en": "Country",
+    "section": "chat"
+  },
+  "t_41006963c76f49f0": {
+    "source": "Страница",
+    "ru": "Страница",
+    "en": "Page",
+    "section": "chat"
+  },
+  "t_ddba5eab70b2b83d": {
+    "source": "Страны",
+    "ru": "Страны",
+    "en": "Countries",
+    "section": "chat"
+  },
+  "t_83436a529a502dd8": {
+    "source": "Строить адрес продавца",
+    "ru": "Строить адрес продавца",
+    "en": "Build seller URL",
+    "section": "chat"
+  },
+  "t_d60f896b8d1b8726": {
+    "source": "Строить адрес товара",
+    "ru": "Строить адрес товара",
+    "en": "Build offer URL",
+    "section": "chat"
+  },
+  "t_aeba3a7ee94641c3": {
+    "source": "Счётчики уникальных браузерных идентификаторов за весь период. Товар учитывается как общая модель, без разделения фасовок. Один IP не объединяет посетителей. Это не статистика покупок и не гарантированный подсчёт людей.",
+    "ru": "Счётчики уникальных браузерных идентификаторов за весь период. Товар учитывается как общая модель, без разделения фасовок. Один IP не объединяет посетителей. Это не статистика покупок и не гарантированный подсчёт людей.",
+    "en": "Unique browser identifiers over the full retention period. Products are counted by model, not pack size. A shared IP does not merge visitors. These are not purchase statistics or a guaranteed count of people.",
+    "section": "chat"
+  },
+  "t_3fc33880a0386d29": {
+    "source": "Такая запись или сочетание ключей уже существует.",
+    "ru": "Такая запись или сочетание ключей уже существует.",
+    "en": "This record or key combination already exists.",
+    "section": "chat"
+  },
+  "t_1b32af0df85d189b": {
+    "source": "Такой запрос уже обрабатывается. Повторная генерация не запущена.",
+    "ru": "Такой запрос уже обрабатывается. Повторная генерация не запущена.",
+    "en": "This request is already being processed. No duplicate generation was started.",
+    "section": "chat"
+  },
+  "t_d83e5a22c0255480": {
+    "source": "Текущий пароль",
+    "ru": "Текущий пароль",
+    "en": "Current password",
+    "section": "chat"
+  },
+  "t_89cccd43c41b3917": {
+    "source": "Текущий пароль неверен.",
+    "ru": "Текущий пароль неверен.",
+    "en": "The current password is incorrect.",
+    "section": "chat"
+  },
+  "t_822f9fd9ba2d117e": {
+    "source": "Телефон",
+    "ru": "Телефон",
+    "en": "Phone",
+    "section": "chat"
+  },
+  "t_52efb06f54567774": {
+    "source": "Территории предложений и локальные цены",
+    "ru": "Территории предложений и локальные цены",
+    "en": "Offer coverage and regional prices",
+    "section": "chat"
+  },
+  "t_d4a6795c199fb461": {
+    "source": "Тип",
+    "ru": "Тип",
+    "en": "Type",
+    "section": "chat"
+  },
+  "t_7e7e4a1641618144": {
+    "source": "Тип величины",
+    "ru": "Тип величины",
+    "en": "Quantity type",
+    "section": "chat"
+  },
+  "t_4d1e3f6f3148f6c6": {
+    "source": "Тип рекламной цели",
+    "ru": "Тип рекламной цели",
+    "en": "Promotion target type",
+    "section": "chat"
+  },
+  "t_a2202e8cf9f99618": {
+    "source": "Товар на площадке",
+    "ru": "Товар на площадке",
+    "en": "Product on this platform",
+    "section": "cards"
+  },
+  "t_e2fefc13c215f9bd": {
+    "source": "Товар, продавец или уточнение…",
+    "ru": "Товар, продавец или уточнение…",
+    "en": "Product, seller or a follow-up…",
+    "section": "chat"
+  },
+  "t_d126705e2c12ad43": {
+    "source": "Товары",
+    "ru": "Товары",
+    "en": "Products",
+    "section": "cards"
+  },
+  "t_ac22368e2c82a237": {
+    "source": "Товары и варианты",
+    "ru": "Товары и варианты",
+    "en": "Products and variants",
+    "section": "chat"
+  },
+  "t_65029944bd848368": {
+    "source": "Товары и продвижение",
+    "ru": "Товары и продвижение",
+    "en": "Products and promotion",
+    "section": "chat"
+  },
+  "t_5fa9757682bbb2c6": {
+    "source": "Товары по вашему запросу",
+    "ru": "Товары по вашему запросу",
+    "en": "Products matching your request",
+    "section": "cards"
+  },
+  "t_e54c94160d3f099d": {
+    "source": "Товары продавца",
+    "ru": "Товары продавца",
+    "en": "Seller products",
+    "section": "chat"
+  },
+  "t_5f610f9b1fedebe0": {
+    "source": "Товары продавцов",
+    "ru": "Товары продавцов",
+    "en": "Seller products",
+    "section": "chat"
+  },
+  "t_958394ec24296ff2": {
+    "source": "Товары, продавцов и ссылки.",
+    "ru": "Товары, продавцов и ссылки.",
+    "en": "Products, sellers and links.",
+    "section": "chat"
+  },
+  "t_5039497a2146b697": {
+    "source": "Только root может назначать права, менять чужие пароли и блокировать участников.",
+    "ru": "Только root может назначать права, менять чужие пароли и блокировать участников.",
+    "en": "Only root can assign permissions, reset other users' passwords and block staff accounts.",
+    "section": "chat"
+  },
+  "t_2a1c870a32f788ad": {
+    "source": "Только root. Изменение сохраняется в приватной базе и меняет ключ кеша. Серверные фильтры доступа, статусы ссылок и лимит карточек не снимаются промптом.",
+    "ru": "Только root. Изменение сохраняется в приватной базе и меняет ключ кеша. Серверные фильтры доступа, статусы ссылок и лимит карточек не снимаются промптом.",
+    "en": "Root only. Changes are stored privately and affect the cache key. Prompts cannot remove server-side permissions, link statuses or result limits.",
+    "section": "chat"
+  },
+  "t_40779991d70cd432": {
+    "source": "Только для назначенных администраторов.",
+    "ru": "Только для назначенных администраторов.",
+    "en": "For authorized administrators only.",
+    "section": "chat"
+  },
+  "t_6608cdf1cc90a262": {
+    "source": "Только одна площадка",
+    "ru": "Только одна площадка",
+    "en": "Exclusive platform",
+    "section": "chat"
+  },
+  "t_e88677c65f108a58": {
+    "source": "Только при первом входе root или восстановлении. Код выдаётся серверной командой.",
+    "ru": "Только при первом входе root или восстановлении. Код выдаётся серверной командой.",
+    "en": "Only for root's first sign-in or recovery. The server command provides the code.",
+    "section": "chat"
+  },
+  "t_24ea1d73ae96b269": {
+    "source": "Третье",
+    "ru": "Третье",
+    "en": "Third",
+    "section": "chat"
+  },
+  "t_8cab6c4376535a6a": {
+    "source": "У меня несколько адресов, а Векса одна. Вот доступные ссылки KSAN.AI из списка администрации.",
+    "ru": "У меня несколько адресов, а Векса одна. Вот доступные ссылки KSAN.AI из списка администрации.",
+    "en": "Several addresses, one Vexa. Here are the available KSAN.AI links from the administrators’ list.",
+    "section": "mirrors"
+  },
+  "t_f59388f352b0894c": {
+    "source": "Удаление записи",
+    "ru": "Удаление записи",
+    "en": "Delete record",
+    "section": "chat"
+  },
+  "t_5f3a315499cbb8cf": {
+    "source": "Удалить запись",
+    "ru": "Удалить запись",
+    "en": "Delete record",
+    "section": "chat"
+  },
+  "t_61553e79fc22e446": {
+    "source": "Удалить запись? Это действие нельзя отменить.",
+    "ru": "Удалить запись? Это действие нельзя отменить.",
+    "en": "Delete this record? This cannot be undone.",
+    "section": "chat"
+  },
+  "t_01528dc1a80f2aca": {
+    "source": "Уникальные посетители карточки и внешних переходов; не число покупок",
+    "ru": "Уникальные посетители карточки и внешних переходов; не число покупок",
+    "en": "Unique browser visitors who opened this card or followed external links; not purchases",
+    "section": "chat"
+  },
+  "t_9a8adedb4e103ce2": {
+    "source": "Уникальные просмотры и переходы. Повторные действия одного посетителя не увеличивают счётчик.",
+    "ru": "Уникальные просмотры и переходы. Повторные действия одного посетителя не увеличивают счётчик.",
+    "en": "Unique views and visits. Repeat actions by the same visitor do not increase the count.",
+    "section": "chat"
+  },
+  "t_a4bba03c40fd1c0a": {
+    "source": "Управление",
+    "ru": "Управление",
+    "en": "Administration",
+    "section": "chat"
+  },
+  "t_a49e96dfbac02b4f": {
+    "source": "Условия запроса через |",
+    "ru": "Условия запроса через |",
+    "en": "Query terms separated by |",
+    "section": "chat"
+  },
+  "t_19f95253ea5095b5": {
+    "source": "Установите личный пароль",
+    "ru": "Установите личный пароль",
+    "en": "Set your own password",
+    "section": "chat"
+  },
+  "t_7bc51ab22d1fdf9a": {
+    "source": "Уточните город. В справочнике он не найден или название неоднозначно.",
+    "ru": "Уточните город. В справочнике он не найден или название неоднозначно.",
+    "en": "Please specify the city. It is missing from the directory or the name is ambiguous.",
+    "section": "errors"
+  },
+  "t_d9f2c6e67c829ffd": {
+    "source": "Уточните название продавца: я не хочу сравнить или объединить не те карточки.",
+    "ru": "Уточните название продавца: я не хочу сравнить или объединить не те карточки.",
+    "en": "Please clarify the seller's name; I do not want to compare or merge the wrong cards.",
+    "section": "errors"
+  },
+  "t_4fdb03ef0b402174": {
+    "source": "Уточните район и город: не удалось однозначно связать район со справочником.",
+    "ru": "Уточните район и город: не удалось однозначно связать район со справочником.",
+    "en": "Please clarify the district and city; I could not match the district unambiguously.",
+    "section": "errors"
+  },
+  "t_17435412c8885c7b": {
+    "source": "Уточните товар, продавца, площадку или условия. Например: «Нужен холодильник в Евпатории».",
+    "ru": "Уточните товар, продавца, площадку или условия. Например: «Нужен холодильник в Евпатории».",
+    "en": "Please specify a product, seller, platform or criteria. For example: “I need a refrigerator in Yevpatoria”.",
+    "section": "errors"
+  },
+  "t_a734c14778195a53": {
+    "source": "Уточните условия этой подборки",
+    "ru": "Уточните условия этой подборки",
+    "en": "Refine this selection",
+    "section": "errors"
+  },
+  "t_6998addb060ca054": {
+    "source": "Участник",
+    "ru": "Участник",
+    "en": "Staff member",
+    "section": "chat"
+  },
+  "t_be0d490661659075": {
+    "source": "Участники и права",
+    "ru": "Участники и права",
+    "en": "Members and permissions",
+    "section": "chat"
+  },
+  "t_38a2a47b5fa14c5f": {
+    "source": "Учебный каталог · вымышленные предложения и отзывы",
+    "ru": "Учебный каталог · вымышленные предложения и отзывы",
+    "en": "Demo catalog · fictional offers and reviews",
+    "section": "chat"
+  },
+  "t_87b5646056ccc496": {
+    "source": "Учитывайте число отзывов и условия.",
+    "ru": "Учитывайте число отзывов и условия.",
+    "en": "Consider the review count and the terms.",
+    "section": "chat"
+  },
+  "t_c4ae07285a8bd2f1": {
+    "source": "Фасовка / комплектация",
+    "ru": "Фасовка / комплектация",
+    "en": "Pack size / variant",
+    "section": "chat"
+  },
+  "t_9ccf389efb25f361": {
+    "source": "Фасовки и комплектации",
+    "ru": "Фасовки и комплектации",
+    "en": "Pack sizes and variants",
+    "section": "chat"
+  },
+  "t_45c2f1fa658ef1bd": {
+    "source": "Фото",
+    "ru": "Фото",
+    "en": "Photos",
+    "section": "cards"
+  },
+  "t_8b30e7e32f6ef82c": {
+    "source": "Фотографии",
+    "ru": "Фотографии",
+    "en": "Images",
+    "section": "chat"
+  },
+  "t_248eeaa19216cd51": {
+    "source": "Фотография",
+    "ru": "Фотография",
+    "en": "Photo",
+    "section": "chat"
+  },
+  "t_a07ca1b39691a237": {
+    "source": "Характеристики",
+    "ru": "Характеристики",
+    "en": "Specifications",
+    "section": "cards"
+  },
+  "t_968988c0dfcdcf5d": {
+    "source": "Холодильник в Евпатории",
+    "ru": "Холодильник в Евпатории",
+    "en": "Refrigerator in Yevpatoria",
+    "section": "chat"
+  },
+  "t_92ab62ad6f3c1e6b": {
+    "source": "Цвет",
+    "ru": "Цвет",
+    "en": "Colour",
+    "section": "chat"
+  },
+  "t_f157d71be109eb20": {
+    "source": "Цена в минимальных единицах валюты (копейках)",
+    "ru": "Цена в минимальных единицах валюты (копейках)",
+    "en": "Price in minor currency units",
+    "section": "chat"
+  },
+  "t_a55c030366eef304": {
+    "source": "Цена и характеристики",
+    "ru": "Цена и характеристики",
+    "en": "Price and specifications",
+    "section": "chat"
+  },
+  "t_50feb4e59df2a11c": {
+    "source": "Четвёртое",
+    "ru": "Четвёртое",
+    "en": "Fourth",
+    "section": "chat"
+  },
+  "t_652c1c585eb6a1ef": {
+    "source": "Что есть в каталоге?",
+    "ru": "Что есть в каталоге?",
+    "en": "What’s in the catalog?",
+    "section": "welcome"
+  },
+  "t_ac246117093c094e": {
+    "source": "Что найдём?",
+    "ru": "Что найдём?",
+    "en": "What shall we find?",
+    "section": "chat"
+  },
+  "t_9a5a16362e51c0a5": {
+    "source": "Что найти в каталоге",
+    "ru": "Что найти в каталоге",
+    "en": "What to find in the catalog",
+    "section": "chat"
+  },
+  "t_2f80e514c5722637": {
+    "source": "Ширина рабочей области браузера, px",
+    "ru": "Ширина рабочей области браузера, px",
+    "en": "Browser viewport width, px",
+    "section": "chat"
+  },
+  "t_3dd6edf68bb72caf": {
+    "source": "Широта",
+    "ru": "Широта",
+    "en": "Latitude",
+    "section": "chat"
+  },
+  "t_9c78fd1ddc9cd1c9": {
+    "source": "Эта операция не разрешена для вашей роли.",
+    "ru": "Эта операция не разрешена для вашей роли.",
+    "en": "This action is not allowed for your role.",
+    "section": "chat"
+  },
+  "t_7a47f83f89e2a4ae": {
+    "source": "Эта страница больше не доступна. Давайте найдём другой вариант.",
+    "ru": "Эта страница больше не доступна. Давайте найдём другой вариант.",
+    "en": "This page is no longer available. Let’s find another option.",
+    "section": "errors"
+  },
+  "t_e449f602d71b97be": {
+    "source": "Эти карточки уже относятся к одному продавцу. Можно сравнить его предложения на разных площадках.",
+    "ru": "Эти карточки уже относятся к одному продавцу. Можно сравнить его предложения на разных площадках.",
+    "en": "These cards already belong to one seller. You can compare that seller's offers on different platforms.",
+    "section": "chat"
+  },
+  "t_d67b87b2c6b090f1": {
+    "source": "Это действующие методы веб-интерфейса, а не открытый API без авторизации. Чужая история, административные настройки и ключи недоступны.",
+    "ru": "Это действующие методы веб-интерфейса, а не открытый API без авторизации. Чужая история, административные настройки и ключи недоступны.",
+    "en": "These are the web interface endpoints, not an unauthenticated public API. Other people’s conversations, administrative settings and keys are not exposed.",
+    "section": "mirrors"
+  },
+  "t_19b09f7d2ee6d6e7": {
+    "source": "Этот запрос ещё обрабатывается или был прерван.",
+    "ru": "Этот запрос ещё обрабатывается или был прерван.",
+    "en": "This request is still running or was interrupted.",
+    "section": "chat"
+  },
+  "t_c60c72c68019866a": {
+    "source": "Этот промпт заблокирован для веб-редактирования.",
+    "ru": "Этот промпт заблокирован для веб-редактирования.",
+    "en": "This prompt is locked against web editing.",
+    "section": "chat"
+  },
+  "t_5f11261ea3506579": {
+    "source": "Эффективный промпт",
+    "ru": "Эффективный промпт",
+    "en": "Effective prompt",
+    "section": "chat"
+  },
+  "t_317131aece014436": {
+    "source": "Я Векса, поисковая помощница KSAN.AI. Напишите, что ищем: товар, продавца или ссылки на площадку.",
+    "ru": "Я Векса, поисковая помощница KSAN.AI. Напишите, что ищем: товар, продавца или ссылки на площадку.",
+    "en": "I am Vexa, KSAN.AI's search assistant. Tell me what to find: a product, a seller or platform links.",
+    "section": "chat"
+  },
+  "t_05d97650ba14c6cb": {
+    "source": "Я живу здесь — сохраните удобный адрес, чтобы не потеряться. Ниже адреса KSAN.AI, разрешённые администрацией.",
+    "ru": "Я живу здесь — сохраните удобный адрес, чтобы не потеряться. Ниже адреса KSAN.AI, разрешённые администрацией.",
+    "en": "This is where I live — save your favourite address so we don’t lose touch. Here are the KSAN.AI addresses approved by the administrators.",
+    "section": "mirrors"
+  },
+  "t_2435b16154ccb04d": {
+    "source": "Я подберу варианты и помогу сравнить.",
+    "ru": "Я подберу варианты и помогу сравнить.",
+    "en": "I’ll find options and help you compare.",
+    "section": "welcome"
+  },
+  "t_9b213cf46d8dbeb6": {
+    "source": "Я помогаю с каталогом Ksan: товарами, продавцами, отзывами и ссылками. Посторонние задачи оставим обычному чату — что ищем?",
+    "ru": "Я помогаю с каталогом Ksan: товарами, продавцами, отзывами и ссылками. Посторонние задачи оставим обычному чату — что ищем?",
+    "en": "I help search the Ksan catalog: products, sellers, reviews and links. Other tasks belong in a general chat — what shall we find?",
+    "section": "chat"
+  },
+  "t_f4339414ef1cee55": {
+    "source": "Я уже подбираю ответ на этот запрос. Попробуйте вернуться к нему чуть позже.",
+    "ru": "Я уже подбираю ответ на этот запрос. Попробуйте вернуться к нему чуть позже.",
+    "en": "I’m already preparing an answer to this request. Please come back to it in a moment.",
+    "section": "chat"
+  },
+  "t_b3b456794d088c53": {
+    "source": "в наличии по данным источника",
+    "ru": "в наличии по данным источника",
+    "en": "in stock according to the source",
+    "section": "cards"
+  },
+  "t_e134a3e43e29e447": {
+    "source": "вариант",
+    "ru": "вариант",
+    "en": "option",
+    "section": "chat"
+  },
+  "t_f4f8ae8e8aba6147": {
+    "source": "варианта",
+    "ru": "варианта",
+    "en": "options",
+    "section": "chat"
+  },
+  "t_bcda5dfdc6f330ac": {
+    "source": "вариантов",
+    "ru": "вариантов",
+    "en": "options",
+    "section": "chat"
+  },
+  "t_c695b84f7a17be77": {
+    "source": "всего/сутки",
+    "ru": "всего/сутки",
+    "en": "total/day",
+    "section": "chat"
+  },
+  "t_89439c6859809630": {
+    "source": "дата не указана",
+    "ru": "дата не указана",
+    "en": "date unknown",
+    "section": "cards"
+  },
+  "t_682556de90120338": {
+    "source": "доставка",
+    "ru": "доставка",
+    "en": "delivery",
+    "section": "cards"
+  },
+  "t_09a96c8430326cd2": {
+    "source": "замечание",
+    "ru": "замечание",
+    "en": "issue",
+    "section": "chat"
+  },
+  "t_7422f45938e3a37c": {
+    "source": "запись",
+    "ru": "запись",
+    "en": "record",
+    "section": "chat"
+  },
+  "t_e968b9d9bbbf9b48": {
+    "source": "из кеша · без нового запроса ИИ",
+    "ru": "из кеша · без нового запроса ИИ",
+    "en": "cached · no new AI request",
+    "section": "chat"
+  },
+  "t_b799d30573b7eb35": {
+    "source": "местная точка / самовывоз",
+    "ru": "местная точка / самовывоз",
+    "en": "local point / pickup",
+    "section": "cards"
+  },
+  "t_6d50be0a122eade8": {
+    "source": "не указана",
+    "ru": "не указана",
+    "en": "not specified",
+    "section": "cards"
+  },
+  "t_ee5e057def67bc4d": {
+    "source": "нет в наличии",
+    "ru": "нет в наличии",
+    "en": "out of stock",
+    "section": "cards"
+  },
+  "t_d4e2d81d0fc81b05": {
+    "source": "онлайн",
+    "ru": "онлайн",
+    "en": "online",
+    "section": "cards"
+  },
+  "t_0f9f3dc8abf65ba2": {
+    "source": "оценок",
+    "ru": "оценок",
+    "en": "ratings",
+    "section": "cards"
+  },
+  "t_0e0ceda74caa5d9d": {
+    "source": "оценок продавца пока недостаточно",
+    "ru": "оценок продавца пока недостаточно",
+    "en": "not enough seller ratings yet",
+    "section": "chat"
+  },
+  "t_7984602841089531": {
+    "source": "переходов",
+    "ru": "переходов",
+    "en": "outbound visitors",
+    "section": "chat"
+  },
+  "t_8fc58038d2f6a855": {
+    "source": "плюс",
+    "ru": "плюс",
+    "en": "positive point",
+    "section": "chat"
+  },
+  "t_d3f0210ca7ad0add": {
+    "source": "подходящих вариантов пока нет",
+    "ru": "подходящих вариантов пока нет",
+    "en": "no matching options yet",
+    "section": "chat"
+  },
+  "t_a145a9f06e7b0def": {
+    "source": "предзаказ",
+    "ru": "предзаказ",
+    "en": "preorder",
+    "section": "cards"
+  },
+  "t_2529f84c287aa21e": {
+    "source": "просмотров",
+    "ru": "просмотров",
+    "en": "views",
+    "section": "chat"
+  },
+  "t_46a81a92e59e6d10": {
+    "source": "сек.",
+    "ru": "сек.",
+    "en": "sec.",
+    "section": "chat"
+  },
+  "t_7246c27813a5c0bb": {
+    "source": "сообщений/мин",
+    "ru": "сообщений/мин",
+    "en": "messages/minute",
+    "section": "chat"
+  },
+  "t_dc7e2bc013e815ce": {
+    "source": "средняя оценка продавца ",
+    "ru": "средняя оценка продавца ",
+    "en": "seller average rating ",
+    "section": "chat"
+  },
+  "t_75a58e50861139fa": {
+    "source": "статус неизвестен",
+    "ru": "статус неизвестен",
+    "en": "unknown status",
+    "section": "cards"
+  },
+  "t_dfd40e59cf030005": {
+    "source": "управление",
+    "ru": "управление",
+    "en": "administration",
+    "section": "chat"
+  },
+  "t_4ba5280b362948d7": {
+    "source": "← Карточка",
+    "ru": "← Карточка",
+    "en": "← Details",
+    "section": "cards"
+  },
+  "t_7e59467db9e7cc34": {
+    "source": "← Назад",
+    "ru": "← Назад",
+    "en": "← Back",
+    "section": "chat"
+  },
+  "t_73fdd64b34252ef7": {
+    "source": "Состояние связи с ИИ без сетевой проверки.",
+    "ru": "Состояние связи с ИИ без сетевой проверки.",
+    "en": "AI connection status without making a network probe.",
+    "section": "mirrors"
+  },
+  "t_e32b3fd143152746": {
+    "source": "Ограниченная проба восстановления подключения; может расходовать API-бюджет проекта.",
+    "ru": "Ограниченная проба восстановления подключения; может расходовать API-бюджет проекта.",
+    "en": "A rate-limited connection recovery probe; it may consume the project’s API budget.",
+    "section": "mirrors"
+  },
+  "t_9c30eff0af08f08a": {
+    "source": "Отправка сообщения своего диалога; SSE или обычный POST-переход.",
+    "ru": "Отправка сообщения своего диалога; SSE или обычный POST-переход.",
+    "en": "Send a message to your own conversation; SSE or a regular POST redirect.",
+    "section": "mirrors"
+  },
+  "t_30b25cb5362f3a6c": {
+    "source": "История своего диалога: thread и необязательный before.",
+    "ru": "История своего диалога: thread и необязательный before.",
+    "en": "Your conversation history: thread and an optional before cursor.",
+    "section": "mirrors"
+  },
+  "t_1b618a965a30c01e": {
+    "source": "Удаление собственной истории только при confirm=1.",
+    "ru": "Удаление собственной истории только при confirm=1.",
+    "en": "Delete your own history, only with confirm=1.",
+    "section": "mirrors"
+  },
+  "t_0e2615b52eb9d1ff": {
+    "source": "Карточка опубликованной записи; ref вида offer:ID, seller:ID или platform:ID.",
+    "ru": "Карточка опубликованной записи; ref вида offer:ID, seller:ID или platform:ID.",
+    "en": "A published record card; ref is offer:ID, seller:ID or platform:ID.",
+    "section": "mirrors"
+  },
+  "t_5ac66648c44edec2": {
+    "source": "Список разрешённых ссылок карточки; offset задаёт начало страницы.",
+    "ru": "Список разрешённых ссылок карточки; offset задаёт начало страницы.",
+    "en": "Allowed links for a card; offset selects the start of the page.",
+    "section": "mirrors"
+  },
+  "t_488f78960e658364": {
+    "source": "Чтение просмотров и переходов без записи нового события.",
+    "ru": "Чтение просмотров и переходов без записи нового события.",
+    "en": "Read view and click counts without recording another event.",
+    "section": "mirrors"
+  },
+  "t_7b4f1bdc99e9516e": {
+    "source": "Опубликованные отзывы карточки; offset — постраничный просмотр.",
+    "ru": "Опубликованные отзывы карточки; offset — постраничный просмотр.",
+    "en": "Published reviews for a card; offset selects a page.",
+    "section": "mirrors"
+  },
+  "t_efd7510b9a586776": {
+    "source": "Переход по выданному сервером UID: проверка доступности, учёт события и utm_source.",
+    "ru": "Переход по выданному сервером UID: проверка доступности, учёт события и utm_source.",
+    "en": "Follow a server-issued UID: availability validation, event recording and utm_source.",
+    "section": "mirrors"
+  },
+  "t_cf71996501938153": {
+    "source": "Открыть карточку продавца",
+    "ru": "Открыть карточку продавца",
+    "en": "Open seller profile",
+    "section": "cards"
+  },
+  "t_610c2dee01d501a8": {
+    "source": "Логотип продавца",
+    "ru": "Логотип продавца",
+    "en": "Seller logo",
+    "section": "cards"
+  },
+  "t_30306819a7af96ee": {
+    "source": "Локальный логотип",
+    "ru": "Локальный логотип",
+    "en": "Local logo",
+    "section": "cards"
+  },
+  "t_c8cad27967c89703": {
+    "source": "Файл логотипа отсутствует",
+    "ru": "Файл логотипа отсутствует",
+    "en": "Logo file is missing",
+    "section": "cards"
+  },
+  "t_de41eb3f2add5ce8": {
+    "source": "Логотип ещё не загружен",
+    "ru": "Логотип ещё не загружен",
+    "en": "Logo has not been downloaded yet",
+    "section": "cards"
+  },
+  "t_5b522dbe65b1cff8": {
+    "source": "ID на площадке",
+    "ru": "ID на площадке",
+    "en": "Marketplace ID",
+    "section": "cards"
+  },
+  "t_8e74b0d0769b3b78": {
+    "source": "Логотип и привязка продавца",
+    "ru": "Логотип и привязка продавца",
+    "en": "Seller logo and ownership",
+    "section": "cards"
+  },
+  "t_38af3352355c1aa6": {
+    "source": "Открыть оригинал логотипа",
+    "ru": "Открыть оригинал логотипа",
+    "en": "Open original logo",
+    "section": "cards"
+  },
+  "t_8da3c6b743013da4": {
+    "source": "Оригинал хранится локально в KSAN.",
+    "ru": "Оригинал хранится локально в KSAN.",
+    "en": "The original file is stored locally in KSAN.",
+    "section": "cards"
+  },
+  "t_05c771e09f05edc2": {
+    "source": "Файл логотипа отсутствует. Повторите сбор продавцов или загрузите изображение вручную.",
+    "ru": "Файл логотипа отсутствует. Повторите сбор продавцов или загрузите изображение вручную.",
+    "en": "The logo file is missing. Run the seller collector again or upload an image manually.",
+    "section": "cards"
+  },
+  "t_2e869448661cabd4": {
+    "source": "Логотип ещё не загружен. Повторите сбор продавцов или добавьте изображение вручную.",
+    "ru": "Логотип ещё не загружен. Повторите сбор продавцов или добавьте изображение вручную.",
+    "en": "The logo has not been downloaded yet. Run the seller collector again or add an image manually.",
+    "section": "cards"
+  },
+  "t_1c8fc31940023a4b": {
+    "source": "Собственный логотип KSAN. Парсер его не заменяет.",
+    "ru": "Собственный логотип KSAN. Парсер его не заменяет.",
+    "en": "Custom KSAN logo. The parser does not replace it.",
+    "section": "cards"
+  },
+  "t_7fe62077a30a8d35": {
+    "source": "Источник логотипа:",
+    "ru": "Источник логотипа:",
+    "en": "Logo source:",
+    "section": "cards"
+  },
+  "t_3331140b15175144": {
+    "source": "В поиске логотип появится после публикации продавца, его витрины и маркетплейса.",
+    "ru": "В поиске логотип появится после публикации продавца, его витрины и маркетплейса.",
+    "en": "The logo appears in search once the seller, storefront and marketplace are published.",
+    "section": "cards"
+  },
+  "t_e3dfec9404d1c621": {
+    "source": "Все фотографии этой витрины",
+    "ru": "Все фотографии этой витрины",
+    "en": "All photos of this storefront",
+    "section": "cards"
+  },
+  "t_98ce41608c83e563": {
+    "source": "Логотип:",
+    "ru": "Логотип:",
+    "en": "Logo:",
+    "section": "cards"
+  },
+  "t_2ba6a24285bb5df7": {
+    "source": "Источник фотографий общей карточки, независимо от описания. Первый сохранённый парсером логотип привязывается автоматически, если источник ещё не выбран. Ручной выбор сохраняется. Если поле пустое, используется локальное фото одной из витрин этого же продавца; в публичном поиске — только разрешённой и опубликованной.",
+    "ru": "Источник фотографий общей карточки, независимо от описания. Первый сохранённый парсером логотип привязывается автоматически, если источник ещё не выбран. Ручной выбор сохраняется. Если поле пустое, используется локальное фото одной из витрин этого же продавца; в публичном поиске — только разрешённой и опубликованной.",
+    "en": "Photo source for the common profile, independent of its description. The first downloaded logo is linked automatically when no source has been selected. Manual selections are preserved. When empty, a local photo of the same seller is used; public search only uses eligible published storefronts.",
+    "section": "cards"
+  },
+  "t_7ebb59da73562ad9": {
+    "source": "Вернуть черновик",
+    "ru": "Вернуть черновик",
+    "en": "Restore draft",
+    "section": "chat"
+  },
+  "t_6b535986d63fea2e": {
+    "source": "Опубликовано в каталоге",
+    "ru": "Опубликовано в каталоге",
+    "en": "Published in the catalog",
+    "section": "chat"
+  },
+  "t_0d635ea815a2ebca": {
+    "source": "Предложения",
+    "ru": "Предложения",
+    "en": "Offers",
+    "section": "chat"
+  },
+  "t_0a6258a5f30f27c8": {
+    "source": "Изображения",
+    "ru": "Изображения",
+    "en": "Images",
+    "section": "chat"
+  },
+  "t_c82f4ec0474e3e21": {
+    "source": "Все изображения",
+    "ru": "Все изображения",
+    "en": "All images",
+    "section": "chat"
+  },
+  "t_e009d7374776098d": {
+    "source": "Где используется",
+    "ru": "Где используется",
+    "en": "Where it is used",
+    "section": "chat"
+  },
+  "t_907efbd4ce48253b": {
+    "source": "Группа",
+    "ru": "Группа",
+    "en": "Group",
+    "section": "chat"
+  },
+  "t_317acd4cacc7bf42": {
+    "source": "Группа для хранения",
+    "ru": "Группа для хранения",
+    "en": "Storage group",
+    "section": "chat"
+  },
+  "t_dc9331ab2d74e5e2": {
+    "source": "Группы изображений",
+    "ru": "Группы изображений",
+    "en": "Image groups",
+    "section": "chat"
+  },
+  "t_9ed5aecdd190af4c": {
+    "source": "Без группы",
+    "ru": "Без группы",
+    "en": "Ungrouped",
+    "section": "chat"
+  },
+  "t_f5db3a12b79c1c66": {
+    "source": "Без названия",
+    "ru": "Без названия",
+    "en": "Untitled",
+    "section": "chat"
+  },
+  "t_8bcac32ba7622436": {
+    "source": "Загрузить изображение",
+    "ru": "Загрузить изображение",
+    "en": "Upload an image",
+    "section": "chat"
+  },
+  "t_d6a4238a73f2d3df": {
+    "source": "Загрузка в библиотеку не публикует изображение автоматически. Свяжите его с нужной карточкой.",
+    "ru": "Загрузка в библиотеку не публикует изображение автоматически. Свяжите его с нужной карточкой.",
+    "en": "Uploading to the library does not publish an image automatically. Attach it to the appropriate card.",
+    "section": "chat"
+  },
+  "t_ff68dd60395dae3c": {
+    "source": "Заменить в этой карточке",
+    "ru": "Заменить в этой карточке",
+    "en": "Replace in this card",
+    "section": "chat"
+  },
+  "t_b491913a91a4b8eb": {
+    "source": "Заменить везде",
+    "ru": "Заменить везде",
+    "en": "Replace everywhere",
+    "section": "chat"
+  },
+  "t_86a58510de819cb0": {
+    "source": "Заменить изображение во всех его карточках?",
+    "ru": "Заменить изображение во всех его карточках?",
+    "en": "Replace this image in every card that uses it?",
+    "section": "chat"
+  },
+  "t_cff10ab841c982be": {
+    "source": "Заменить только здесь",
+    "ru": "Заменить только здесь",
+    "en": "Replace only here",
+    "section": "chat"
+  },
+  "t_b4fd083eeec8ed31": {
+    "source": "Карточки и управление",
+    "ru": "Карточки и управление",
+    "en": "Cards and controls",
+    "section": "chat"
+  },
+  "t_79f530b8a34afffe": {
+    "source": "Локальные оригиналы и их карточки. Отключение в одной карточке не скрывает файл в остальных.",
+    "ru": "Локальные оригиналы и их карточки. Отключение в одной карточке не скрывает файл в остальных.",
+    "en": "Local originals and the cards that use them. Disabling an image in one card does not hide it in the others.",
+    "section": "chat"
+  },
+  "t_dd3f1f4dab00cabc": {
+    "source": "Название или UID",
+    "ru": "Название или UID",
+    "en": "Name or UID",
+    "section": "chat"
+  },
+  "t_818b3d55f0446547": {
+    "source": "Новый оригинал",
+    "ru": "Новый оригинал",
+    "en": "New original",
+    "section": "chat"
+  },
+  "t_8577a4d8abe48755": {
+    "source": "Общее управление",
+    "ru": "Общее управление",
+    "en": "Global controls",
+    "section": "chat"
+  },
+  "t_48e8ab0c1ed554e6": {
+    "source": "Оригинал удаляется с диска. В связанных карточках будет заглушка. Это не удаляет товары или продавцов. Восстановление файла — из резервной копии.",
+    "ru": "Оригинал удаляется с диска. В связанных карточках будет заглушка. Это не удаляет товары или продавцов. Восстановление файла — из резервной копии.",
+    "en": "The original is removed from storage. Linked cards show a placeholder. Products and sellers are not deleted. Restore the file from a backup.",
+    "section": "chat"
+  },
+  "t_88dd7c135a086cbf": {
+    "source": "Отключение сохраняет привязку. Удаление из карточки убирает только эту привязку; следующий сбор может добавить её заново. Общий профиль продавца может наследовать фото витрины. Ручную замену сканер не перезаписывает.",
+    "ru": "Отключение сохраняет привязку. Удаление из карточки убирает только эту привязку; следующий сбор может добавить её заново. Общий профиль продавца может наследовать фото витрины. Ручную замену сканер не перезаписывает.",
+    "en": "Disabling preserves the link. Detaching removes only this link; a later scan may add it again. The seller profile may inherit its storefront image. Manual replacements are not overwritten by the scanner.",
+    "section": "chat"
+  },
+  "t_b9b7a41bb274eeeb": {
+    "source": "Подтверждаю удаление оригинала",
+    "ru": "Подтверждаю удаление оригинала",
+    "en": "I confirm deletion of the original",
+    "section": "chat"
+  },
+  "t_0a16af16a9395dd5": {
+    "source": "Сбросить фильтр карточки",
+    "ru": "Сбросить фильтр карточки",
+    "en": "Clear card filter",
+    "section": "chat"
+  },
+  "t_b72903826b6ed215": {
+    "source": "Сохранить группу",
+    "ru": "Сохранить группу",
+    "en": "Save group",
+    "section": "chat"
+  },
+  "t_d1f5816202a294f0": {
+    "source": "Убрать из этой карточки",
+    "ru": "Убрать из этой карточки",
+    "en": "Remove from this card",
+    "section": "chat"
+  },
+  "t_adf75edb9f36e26e": {
+    "source": "Убрать привязку",
+    "ru": "Убрать привязку",
+    "en": "Detach image",
+    "section": "chat"
+  },
+  "t_550980e3236c5fc5": {
+    "source": "Удалить оригинал",
+    "ru": "Удалить оригинал",
+    "en": "Delete original",
+    "section": "chat"
+  },
+  "t_e64c2d1687e342dc": {
+    "source": "Удалить файл",
+    "ru": "Удалить файл",
+    "en": "Delete file",
+    "section": "chat"
+  },
+  "t_e0662cf181ac07f6": {
+    "source": "Управление изображением",
+    "ru": "Управление изображением",
+    "en": "Manage image",
+    "section": "chat"
+  },
+  "t_11a5dd8e58df48ac": {
+    "source": "Файл до 5 МБ",
+    "ru": "Файл до 5 МБ",
+    "en": "File up to 5 MB",
+    "section": "chat"
+  },
+  "t_d80a8a9c1e91f9c5": {
+    "source": "Файл пока не привязан к карточкам. Выберите его в поле фотографии нужного товара, продавца или площадки.",
+    "ru": "Файл пока не привязан к карточкам. Выберите его в поле фотографии нужного товара, продавца или площадки.",
+    "en": "This file is not linked to any card yet. Select it in the image field of the relevant product, seller or marketplace.",
+    "section": "chat"
+  },
+  "t_88cccb22bbe861e0": {
+    "source": "Эти действия влияют на все карточки, использующие файл. Для одной карточки используйте её блок ниже.",
+    "ru": "Эти действия влияют на все карточки, использующие файл. Для одной карточки используйте её блок ниже.",
+    "en": "These actions affect all cards using this file. To change one card, use its section below.",
+    "section": "chat"
+  },
+  "t_3e29c3a7ca2ae008": {
+    "source": "В этой группе пока нет изображений.",
+    "ru": "В этой группе пока нет изображений.",
+    "en": "There are no images in this group yet.",
+    "section": "chat"
+  },
+  "t_c13d6cb1c77c71a5": {
+    "source": "Все сохранённые",
+    "ru": "Все сохранённые",
+    "en": "All stored images",
+    "section": "chat"
+  },
+  "t_fd17d0da9a9af50d": {
+    "source": "Отключённые",
+    "ru": "Отключённые",
+    "en": "Disabled",
+    "section": "chat"
+  },
+  "t_1fca37342ff467a3": {
+    "source": "Удалённые",
+    "ru": "Удалённые",
+    "en": "Deleted",
+    "section": "chat"
+  },
+  "t_abe1c977b5faebf8": {
+    "source": "Удалено",
+    "ru": "Удалено",
+    "en": "Deleted",
+    "section": "chat"
+  },
+  "t_11b180348e4c29c9": {
+    "source": "Отключить везде",
+    "ru": "Отключить везде",
+    "en": "Disable everywhere",
+    "section": "chat"
+  },
+  "t_bd40271cc13ecf0f": {
+    "source": "Включить везде",
+    "ru": "Включить везде",
+    "en": "Enable everywhere",
+    "section": "chat"
+  },
+  "t_3b5674a809a6350a": {
+    "source": "Включено в карточке",
+    "ru": "Включено в карточке",
+    "en": "Enabled in card",
+    "section": "chat"
+  },
+  "t_cab0089c5c06f1e0": {
+    "source": "Отключено в карточке",
+    "ru": "Отключено в карточке",
+    "en": "Disabled in card",
+    "section": "chat"
+  },
+  "t_104fe8a2aa075597": {
+    "source": "Миниатюра",
+    "ru": "Миниатюра",
+    "en": "Thumbnail",
+    "section": "chat"
+  },
+  "t_8508f3ec4f68d0c3": {
+    "source": "Основное изображение",
+    "ru": "Основное изображение",
+    "en": "Main image",
+    "section": "chat"
+  },
+  "t_88ecf1e8a5208bc7": {
+    "source": "Отключить только здесь",
+    "ru": "Отключить только здесь",
+    "en": "Disable only here",
+    "section": "chat"
+  },
+  "t_a618e3b8cacd34a1": {
+    "source": "Включить здесь",
+    "ru": "Включить здесь",
+    "en": "Enable here",
+    "section": "chat"
+  },
+  "t_9092fafe60652988": {
+    "source": "Управление изображениями карточки",
+    "ru": "Управление изображениями карточки",
+    "en": "Manage this card’s images",
+    "section": "chat"
+  },
+  "t_0b61f41996ea3402": {
+    "source": "Посмотреть все привязанные файлы, заменить изображение, временно отключить или убрать его из карточки.",
+    "ru": "Посмотреть все привязанные файлы, заменить изображение, временно отключить или убрать его из карточки.",
+    "en": "View all linked files, replace an image, temporarily disable it or remove it from the card.",
+    "section": "chat"
+  },
+  "t_0cd957b820e87cbc": {
+    "source": "Открыть изображения этой карточки",
+    "ru": "Открыть изображения этой карточки",
+    "en": "Open this card’s images",
+    "section": "chat"
+  },
+  "t_2ecc72409200bbab": {
+    "source": "Я ваш личный помощник",
+    "ru": "Я ваш личный помощник",
+    "en": "Your personal assistant",
+    "section": "chat"
+  },
+  "t_62ecae60e2b5184d": {
+    "source": "Всегда готова помочь",
+    "ru": "Всегда готова помочь",
+    "en": "Always happy to help",
+    "section": "chat"
+  },
+  "t_e1036962f6fb9d59": {
+    "source": "Кто ищет, тот всегда найдёт",
+    "ru": "Кто ищет, тот всегда найдёт",
+    "en": "Seek, and you shall find",
+    "section": "chat"
+  },
+  "t_c81c53daec8b1b9f": {
+    "source": "Найдём без лишней суеты",
+    "ru": "Найдём без лишней суеты",
+    "en": "Let’s find it without the fuss",
+    "section": "chat"
+  },
+  "t_68a259efe7c05d8a": {
+    "source": "На вашей стороне поиска",
+    "ru": "На вашей стороне поиска",
+    "en": "On your side of the search",
+    "section": "chat"
+  },
+  "t_3f0adbb39dc4183b": {
+    "source": "Меньше шума — больше находок",
+    "ru": "Меньше шума — больше находок",
+    "en": "Less noise, more finds",
+    "section": "chat"
+  },
+  "t_d0490b317a4ff23c": {
+    "source": "Спросите — разберёмся",
+    "ru": "Спросите — разберёмся",
+    "en": "Ask away — we’ll figure it out",
+    "section": "chat"
+  },
+  "t_23b60e3c3809f8a8": {
+    "source": "Ваша проводница по каталогу",
+    "ru": "Ваша проводница по каталогу",
+    "en": "Your guide to the catalogue",
+    "section": "chat"
+  },
+  "t_b82901e8bccc0150": {
+    "source": "С характером, но по делу",
+    "ru": "С характером, но по делу",
+    "en": "A little attitude, always on point",
+    "section": "chat"
+  },
+  "t_ec38cbb03cd76b06": {
+    "source": "Ищем умнее, а не дольше",
+    "ru": "Ищем умнее, а не дольше",
+    "en": "Search smarter, not longer",
+    "section": "chat"
+  },
+  "t_a0f08a8ed715355f": {
+    "source": "Хороший вопрос — уже полдела",
+    "ru": "Хороший вопрос — уже полдела",
+    "en": "A good question is half the work",
+    "section": "chat"
+  },
+  "t_a5e759e22a5cc05f": {
+    "source": "Вы задаёте курс — я ищу",
+    "ru": "Вы задаёте курс — я ищу",
+    "en": "You set the course — I search",
+    "section": "chat"
+  },
+  "t_1a3f79bd14bbed39": {
+    "source": "Здесь начинается ваш поиск",
+    "ru": "Здесь начинается ваш поиск",
+    "en": "Your search starts here",
+    "section": "chat"
+  },
+  "t_77dc9d2007535b8b": {
+    "source": "Давайте ближе к находкам",
+    "ru": "Давайте ближе к находкам",
+    "en": "Let’s get closer to a good find",
+    "section": "chat"
+  },
+  "t_0ded240f052f8de6": {
+    "source": "Люблю конкретику и хорошие находки",
+    "ru": "Люблю конкретику и хорошие находки",
+    "en": "I like specifics and good finds",
+    "section": "chat"
+  },
+  "t_4012865f4ee89308": {
+    "source": "Разложим варианты по полочкам",
+    "ru": "Разложим варианты по полочкам",
+    "en": "Let’s sort through the options",
+    "section": "chat"
+  },
+  "t_49e5a571f4d756e4": {
+    "source": "Поиск любит любопытных",
+    "ru": "Поиск любит любопытных",
+    "en": "Search rewards the curious",
+    "section": "chat"
+  },
+  "t_3b50b91d3976b9c1": {
+    "source": "От вопроса к вариантам",
+    "ru": "От вопроса к вариантам",
+    "en": "From questions to options",
+    "section": "chat"
+  },
+  "t_c4a705eb8ae8b24d": {
+    "source": "Подскажу, где искать дальше",
+    "ru": "Подскажу, где искать дальше",
+    "en": "I’ll help you find the next step",
+    "section": "chat"
+  },
+  "t_9b4dab5377c239db": {
+    "source": "Без магии — по данным каталога",
+    "ru": "Без магии — по данным каталога",
+    "en": "No magic — just catalogue data",
+    "section": "chat"
+  },
+  "t_6099a84817e72146": {
+    "source": "Ваш запрос — мой ориентир",
+    "ru": "Ваш запрос — мой ориентир",
+    "en": "Your request is my guide",
+    "section": "chat"
+  },
+  "t_cafe8fc71acc8040": {
+    "source": "Немного дерзости, много пользы",
+    "ru": "Немного дерзости, много пользы",
+    "en": "A little cheek, plenty of help",
+    "section": "chat"
+  },
+  "t_61f49e16901fe5f6": {
+    "source": "Давайте найдём подходящее",
+    "ru": "Давайте найдём подходящее",
+    "en": "Let’s find a good fit",
+    "section": "chat"
+  },
+  "t_e58577c00ae431ea": {
+    "source": "Сначала факты, потом выводы",
+    "ru": "Сначала факты, потом выводы",
+    "en": "Facts first, conclusions second",
+    "section": "chat"
+  },
+  "t_dba3d5ffb5deecbb": {
+    "source": "Вопросы приветствуются",
+    "ru": "Вопросы приветствуются",
+    "en": "Questions welcome",
+    "section": "chat"
+  },
+  "t_85a4962ffcf4a7b3": {
+    "source": "Разберёмся без лишних слов",
+    "ru": "Разберёмся без лишних слов",
+    "en": "Let’s get straight to it",
+    "section": "chat"
+  },
+  "t_6b30e0dedd60fe66": {
+    "source": "Терпение есть. Варианты проверим",
+    "ru": "Терпение есть. Варианты проверим",
+    "en": "I have patience. Let’s check the options",
+    "section": "chat"
+  },
+  "t_6e2267b9e34c6e2f": {
+    "source": "Нужное начинается с вопроса",
+    "ru": "Нужное начинается с вопроса",
+    "en": "What you need starts with a question",
+    "section": "chat"
+  },
+  "t_09f5ed72a92a93d2": {
+    "source": "Держу фокус на вашем запросе",
+    "ru": "Держу фокус на вашем запросе",
+    "en": "Keeping your request in focus",
+    "section": "chat"
+  },
+  "t_c9a0bd115a7502aa": {
+    "source": "Каталог большой? Пойдём по порядку",
+    "ru": "Каталог большой? Пойдём по порядку",
+    "en": "Plenty to browse? One step at a time",
+    "section": "chat"
+  },
+  "t_e6f72c858e71bef9": {
+    "source": "По делу, без лишних церемоний",
+    "ru": "По делу, без лишних церемоний",
+    "en": "Straight to the point, no ceremony",
+    "section": "chat"
+  },
+  "t_2358488d92da9954": {
+    "source": "Найдём точку старта",
+    "ru": "Найдём точку старта",
+    "en": "Let’s find a starting point",
+    "section": "chat"
+  },
+  "t_7fee20b9e02e1495": {
+    "source": "За хороший поиск — обеими руками",
+    "ru": "За хороший поиск — обеими руками",
+    "en": "Always up for a good search",
+    "section": "chat"
+  },
+  "t_30f961db009fc735": {
+    "source": "Покажу варианты, выбор за вами",
+    "ru": "Покажу варианты, выбор за вами",
+    "en": "I show the options; you choose",
+    "section": "chat"
+  },
+  "t_e492ebb04b5f3561": {
+    "source": "Любопытство здесь к месту",
+    "ru": "Любопытство здесь к месту",
+    "en": "Curiosity belongs here",
+    "section": "chat"
+  },
+  "t_bae8c37c85788f95": {
+    "source": "Коротко, ясно, с характером",
+    "ru": "Коротко, ясно, с характером",
+    "en": "Brief, clear, with personality",
+    "section": "chat"
+  },
+  "t_e5ba05bb95aeb07e": {
+    "source": "Я рядом, пока вы ищете",
+    "ru": "Я рядом, пока вы ищете",
+    "en": "Here while you search",
+    "section": "chat"
+  },
+  "t_42ec906f9fe1a22d": {
+    "source": "Не гадаю — смотрю каталог",
+    "ru": "Не гадаю — смотрю каталог",
+    "en": "No guessing — I use the catalogue",
+    "section": "chat"
+  },
+  "t_e5b195be70366372": {
+    "source": "Всё начинается с «найди»",
+    "ru": "Всё начинается с «найди»",
+    "en": "It all starts with “find”",
+    "section": "chat"
+  },
+  "t_59605de21bad58f9": {
+    "source": "Работаем с тем, что известно",
+    "ru": "Работаем с тем, что известно",
+    "en": "Working with what we know",
+    "section": "chat"
+  },
+  "t_850ab9f5d5050d30": {
+    "source": "Есть вопрос? Уже интересно",
+    "ru": "Есть вопрос? Уже интересно",
+    "en": "A question? Now we’re talking",
+    "section": "chat"
+  },
+  "t_83c6498d9c5df7a3": {
+    "source": "Не теряемся — уточняем",
+    "ru": "Не теряемся — уточняем",
+    "en": "Not stuck — just refining",
+    "section": "chat"
+  },
+  "t_82ee4d1b99d040f6": {
+    "source": "У каждого поиска есть начало",
+    "ru": "У каждого поиска есть начало",
+    "en": "Every search has a beginning",
+    "section": "chat"
+  },
+  "t_fd0ddc68843b363f": {
+    "source": "Настроена на полезный ответ",
+    "ru": "Настроена на полезный ответ",
+    "en": "Aiming for a useful answer",
+    "section": "chat"
+  },
+  "t_38c1446f28eb04d7": {
+    "source": "Ищем спокойно, выбираем сами",
+    "ru": "Ищем спокойно, выбираем сами",
+    "en": "Search calmly, choose freely",
+    "section": "chat"
+  },
+  "t_c644044c17d8e523": {
+    "source": "Вежливо — не значит скучно",
+    "ru": "Вежливо — не значит скучно",
+    "en": "Polite doesn’t mean boring",
+    "section": "chat"
+  },
+  "t_bc5d0c63dcfde3d9": {
+    "source": "Ваш навигатор по находкам",
+    "ru": "Ваш навигатор по находкам",
+    "en": "Your guide to good finds",
+    "section": "chat"
+  },
+  "t_49d433c7c5f3f21a": {
+    "source": "Векса на связи. Поиск по делу",
+    "ru": "Векса на связи. Поиск по делу",
+    "en": "Vexa here. Let’s get searching",
+    "section": "chat"
+  }
+}

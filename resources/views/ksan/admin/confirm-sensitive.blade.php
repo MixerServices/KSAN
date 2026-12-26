@@ -1,0 +1,2 @@
+<label>Ваш текущий пароль<input type="password" name="current_password" autocomplete="current-password" maxlength="72" required></label>
+<?php if(!empty($mfaEnabled)): ?><label>Код 2FA или резервный код<input name="second_factor" autocomplete="one-time-code" maxlength="30" required spellcheck="false"><small>После успешного действия дождитесь следующего кода перед новым действием.</small></label><?php endif; ?>

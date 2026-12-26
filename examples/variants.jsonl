@@ -1,0 +1,33 @@
+{"table": "platforms", "data": {"id": 2001, "code": "primer", "name": "Пример · учебная площадка", "description": "Вымышленная площадка для проверки вариантов", "status": "published"}}
+{"table": "platform_endpoints", "data": {"id": 2001, "platform_id": 2001, "label": "Основной адрес", "url": "https://market.example", "build_seller": 1, "build_offer": 1, "show_platform": 1, "status": "published", "availability_status": "available"}}
+{"table": "platform_endpoints", "data": {"id": 2002, "platform_id": 2001, "label": "Выключенный канал", "url": "https://messages.example/market", "build_seller": 0, "build_offer": 0, "show_platform": 1, "status": "published", "availability_status": "offline"}}
+{"table": "sellers", "data": {"id": 2001, "canonical_name": "Продавец упаковок · учебный", "status": "published", "merge_origin": "manual"}}
+{"table": "seller_cards", "data": {"id": 2001, "seller_id": 2001, "platform_id": 2001, "external_id": "seller-pack", "name": "Продавец упаковок", "description": "Колбаса и продукты в разных упаковках. Данные вымышлены.", "seller_path": "/seller/pack", "categories_text": "продукты", "status": "published"}}
+{"table": "products", "data": {"id": 2001, "external_key": "sausage-demo", "name": "Колбаса Учебная", "description": "Вымышленная модель для проверки веса и цены", "category": "продукты колбаса", "status": "published"}}
+{"table": "product_variants", "data": {"id": 2001, "product_id": 2001, "sku": "300g", "name": "Упаковка 300 г", "weight_grams": 300, "pack_quantity": 1, "unit": "упак", "status": "published"}}
+{"table": "offers", "data": {"id": 2001, "card_id": 2001, "product_id": 2001, "variant_id": 2001, "external_id": "pack-300", "title": "Колбаса Учебная 300 г", "offer_path": "/product/pack-300", "price_minor": 17900, "currency": "RUB", "availability": "in_stock", "stock_quantity": 20, "unit": "упак", "status": "published"}}
+{"table": "product_variants", "data": {"id": 2002, "product_id": 2001, "sku": "500g", "name": "Упаковка 500 г", "weight_grams": 500, "pack_quantity": 1, "unit": "упак", "status": "published"}}
+{"table": "offers", "data": {"id": 2002, "card_id": 2001, "product_id": 2001, "variant_id": 2002, "external_id": "pack-500", "title": "Колбаса Учебная 500 г", "offer_path": "/product/pack-500", "price_minor": 27900, "currency": "RUB", "availability": "in_stock", "stock_quantity": 20, "unit": "упак", "status": "published"}}
+{"table": "product_variants", "data": {"id": 2003, "product_id": 2001, "sku": "1000g", "name": "Упаковка 1000 г", "weight_grams": 1000, "pack_quantity": 1, "unit": "упак", "status": "published"}}
+{"table": "offers", "data": {"id": 2003, "card_id": 2001, "product_id": 2001, "variant_id": 2003, "external_id": "pack-1000", "title": "Колбаса Учебная 1000 г", "offer_path": "/product/pack-1000", "price_minor": 49900, "currency": "RUB", "availability": "in_stock", "stock_quantity": 20, "unit": "упак", "status": "published"}}
+{"table": "countries", "data": {"code": "RU", "name": "Россия"}}
+{"table": "cities", "data": {"id": 2001, "country_code": "RU", "name": "Тобольск"}}
+{"table": "city_aliases", "data": {"id": 2101, "city_id": 2001, "alias": "тобольске"}}
+{"table": "platform_cities", "data": {"id": 2001, "platform_id": 2001, "external_id": "city-2001", "name": "Тобольск", "city_id": 2001, "confirmed": 1}}
+{"table": "cities", "data": {"id": 2002, "country_code": "RU", "name": "Шахты"}}
+{"table": "city_aliases", "data": {"id": 2102, "city_id": 2002, "alias": "шахтах"}}
+{"table": "platform_cities", "data": {"id": 2002, "platform_id": 2001, "external_id": "city-2002", "name": "Шахты", "city_id": 2002, "confirmed": 1}}
+{"table": "districts", "data": {"id": 2001, "city_id": 2001, "name": "Центр"}}
+{"table": "district_aliases", "data": {"id": 2101, "district_id": 2001, "alias": "центре"}}
+{"table": "platform_districts", "data": {"id": 2001, "platform_city_id": 2001, "external_id": "district-2001", "name": "Центр", "district_id": 2001, "confirmed": 1}}
+{"table": "districts", "data": {"id": 2002, "city_id": 2001, "name": "Северный"}}
+{"table": "district_aliases", "data": {"id": 2102, "district_id": 2002, "alias": "северном"}}
+{"table": "platform_districts", "data": {"id": 2002, "platform_city_id": 2001, "external_id": "district-2002", "name": "Северный", "district_id": 2002, "confirmed": 1}}
+{"table": "offer_coverage", "data": {"id": 2001, "offer_id": 2001, "scope": "city", "platform_city_id": 2001, "allowed": 1, "fulfillment": "pickup", "availability": "in_stock"}}
+{"table": "offer_coverage", "data": {"id": 2002, "offer_id": 2002, "scope": "district", "platform_city_id": 2001, "platform_district_id": 2001, "allowed": 1, "fulfillment": "pickup", "availability": "in_stock", "stock_quantity": 12, "price_minor": 27900}}
+{"table": "offer_coverage", "data": {"id": 2003, "offer_id": 2002, "scope": "district", "platform_city_id": 2001, "platform_district_id": 2002, "allowed": 1, "fulfillment": "pickup", "availability": "in_stock", "stock_quantity": 7, "price_minor": 28900}}
+{"table": "offer_coverage", "data": {"id": 2004, "offer_id": 2002, "scope": "city", "platform_city_id": 2002, "allowed": 1, "fulfillment": "delivery", "availability": "in_stock", "price_minor": 25900}}
+{"table": "offer_coverage", "data": {"id": 2005, "offer_id": 2003, "scope": "country", "country_code": "RU", "allowed": 1, "fulfillment": "delivery", "availability": "preorder"}}
+{"table": "photos", "data": {"id": 2001, "offer_id": 2002, "position": 0, "alt": "Схематичная учебная упаковка", "thumb_uid": "demo-product-9.png", "photo_uid": "demo-product-9.png"}}
+{"table": "seller_reviews", "data": {"id": 2001, "card_id": 2001, "author": "Учебный покупатель", "rating": 4, "summary": "Удобный самовывоз", "body": "Вымышленные данные.", "positive": "Проверили заказ", "negative": "Пришлось подождать выдачу", "status": "published"}}
+{"table": "product_reviews", "data": {"id": 2001, "product_id": 2001, "offer_id": 2002, "platform_id": 2001, "author": "Учебный автор", "rating": 5, "summary": "Упаковка для одного заказа", "body": "Тестовый отзыв, не оценка настоящего продукта.", "status": "published"}}

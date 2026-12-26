@@ -1,0 +1,18 @@
+{"table": "countries", "data": {"code": "RU", "name": "Россия"}}
+{"table": "cities", "data": {"id": 1001, "country_code": "RU", "name": "Тобольск", "region": "Тюменская область"}}
+{"table": "city_aliases", "data": {"id": 1002, "city_id": 1001, "alias": "тобольске"}}
+{"table": "districts", "data": {"id": 1001, "city_id": 1001, "name": "Центр"}}
+{"table": "district_aliases", "data": {"id": 1002, "district_id": 1001, "alias": "центре"}}
+{"table": "platforms", "data": {"id": 1001, "code": "market_sample", "name": "Учебная площадка", "description": "Вымышленный каталог", "status": "published"}}
+{"table": "platform_endpoints", "data": {"id": 1001, "platform_id": 1001, "label": "Сайт площадки", "url": "https://market.example", "build_seller": 1, "build_offer": 1, "show_platform": 1, "availability_status": "available", "status": "published"}}
+{"table": "platform_cities", "data": {"id": 1001, "platform_id": 1001, "external_id": "CITY-TB-01", "name": "Тобольск", "city_id": 1001, "confirmed": 1}}
+{"table": "platform_districts", "data": {"id": 1001, "platform_city_id": 1001, "external_id": "AREA-C", "name": "Центр", "district_id": 1001, "confirmed": 1}}
+{"table": "sellers", "data": {"id": 1001, "canonical_name": "Учебный продавец", "status": "published"}}
+{"table": "seller_cards", "data": {"id": 1001, "seller_id": 1001, "platform_id": 1001, "external_id": "STORE-1", "name": "Учебный продавец на площадке", "description": "Каталог пищевых товаров", "categories_text": "продукты", "seller_path": "/seller/1", "status": "published"}}
+{"table": "products", "data": {"id": 1001, "external_key": "sample-sausage", "name": "Колбаса учебная", "category": "продукты", "status": "published"}}
+{"table": "product_variants", "data": {"id": 1001, "product_id": 1001, "sku": "PACK-500", "name": "500 г", "weight_grams": 500, "pack_quantity": 1, "unit": "упак.", "status": "published"}}
+{"table": "offers", "data": {"id": 1001, "card_id": 1001, "product_id": 1001, "variant_id": 1001, "external_id": "OFFER-500", "title": "Колбаса учебная, 500 г", "offer_path": "/product/500", "price_minor": 25900, "currency": "RUB", "availability": "in_stock", "stock_quantity": 20, "unit": "упак.", "status": "published"}}
+{"table": "offer_coverage", "data": {"id": 1001, "offer_id": 1001, "scope": "district", "platform_city_id": 1001, "platform_district_id": 1001, "allowed": 1, "fulfillment": "pickup", "availability": "in_stock", "price_minor": 27900, "stock_quantity": 10}}
+{"table": "search_aliases", "data": {"id": 1001, "phrase": "колбаса", "terms": "колбас"}}
+{"table": "seller_reviews", "data": {"id": 1001, "card_id": 1001, "external_id": "R-S-1", "rating": 4, "body": "Учебный отзыв о работе продавца, не о вкусе продукта.", "status": "published", "created_at": "2026-10-01 10:00:00"}}
+{"table": "product_reviews", "data": {"id": 1001, "product_id": 1001, "offer_id": 1001, "platform_id": 1001, "external_id": "R-P-1", "rating": 5, "body": "Учебный отзыв о товаре.", "status": "published", "created_at": "2026-10-02 10:00:00"}}
