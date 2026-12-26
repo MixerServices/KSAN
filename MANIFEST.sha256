@@ -2,7 +2,7 @@
 ad24aff63b745eafea5f211a08759bb2bb6b81fba37b53a7b0ab0f54f89c5d6e  ./.gitignore
 5f6bfbbc0ab6569fa7d87e63cd9be79d24853378c06744ad5c336eb3aea6c66d  ./.gitignore.ksan.example
 1cf997e10bea9595585a0292850345684656218064307a8fb243b9d79e4b5866  ./KSAN_V37_3_RECOVERY_RU.md
-417033acecfdf9f77645f69c48a697f064b3734bb0636680365d80ebcc90bf72  ./README.md
+db4e3673460fdc3f0b8f685739513b6eaa1379ecc3aaf0e39d3c766244f46c65  ./README.md
 397217d7375f7c874327f09a95a38397c45bc7b1828de1f05c4d56d13c7cf2ab  ./README_KSAN.md
 5f6330f9dc313db0a7ea317b7d188fc2295fc122881cf6e3cc09b2a8a2d377e1  ./app/Ksan/Admin/Access.php
 74b758e44abcfd294b8e28e90f7402574144942982256d72f3130c30c281fcf7  ./app/Ksan/Admin/Accounts.php
@@ -317,6 +317,9 @@ eaeedfe042071539f21f0d71139d148a30834308409631536f2e3bb8c6f3cd92  ./docs/PARSER.
 77f22dc043c2b5736765ff569cf7c85565962f5cdc5ea598f28004aa1f792cc1  ./examples/catalog.jsonl
 7f5b6a6c869113eee19b3fe40f1a91093aba0b120ff8901de0eb01f3a1cbdfee  ./examples/one-seller.jsonl
 72349cae4b8ec0a6228380f08c1e48fc53bb035ec2b6dde7f25e893c7e4c2dea  ./examples/variants.jsonl
+3955643792e311b9250c526687b84882ba8ce4b4c4c5ae70bc8c9c6ad3e1c1b4  ./install.sh
+bc7a53ea9a596a68ad38ce997a295d6c08fa01ffeb5dc95f58440283820a46db  ./installer/VERSION.txt
+1f0234638b8e12732721ef3f1702e01f4570c61a4d8de0ffea09787d75bdfe45  ./installer/ksan-manager.sh
 9d6c6a819f9451ba520e29dfffc5f1d84e8bee08a4a26d439db07fa8478eae82  ./ksan-install.php
 40b0f70fd758ea84690f1bede37e103420b8006622a2a52f8b52cb1e3eae127a  ./ksan-parser-dependencies.php
 ae3b1e76cea330f7ad183e1b705d785e982da1ead82ad56eb7bc4a9737ccfbc7  ./public/ksan/admin.css
@@ -344,8 +347,8 @@ e39098d47ed21255908b0019390275e0375c2f2b1a3c74e2c1699433d0fa296d  ./resources/ks
 69af243e2fb4869edfb1cc9dba679876d968295a00b113d666db2a4a40b1d04c  ./resources/ksan/demo-media/demo-seller-1.png
 25d9d2c4e30018597f27c76cd6cf2ea50c22b763a61014c8c2bfaf6957b4c095  ./resources/ksan/demo-media/demo-seller-2.png
 25d9d2c4e30018597f27c76cd6cf2ea50c22b763a61014c8c2bfaf6957b4c095  ./resources/ksan/demo-media/demo-spectrum.png
-b66fd4b90cc11cf8d8fc3fdbf8534b2dca67bdd92d37a729e236832c1c410a6b  ./resources/ksan/parser/bumerang-products.js
 fffab72d77fad99af62dbb71c5a03ae6f4da74e9e7f8ea831f00163025934388  ./resources/ksan/parser-baseline.json
+b66fd4b90cc11cf8d8fc3fdbf8534b2dca67bdd92d37a729e236832c1c410a6b  ./resources/ksan/parser/bumerang-products.js
 3d39de34b3dfc3b2abe3886b7cce221ada10db004d5b4f1a6febee3adf31d78e  ./resources/ksan/prompts/dialogue.txt
 47b9dd2d6678bf810ae96c75b541da3944450bf000127431d104611deaaf198a  ./resources/ksan/prompts/merge.txt
 67c6b2e5b8b01127e44402664883197812180891c77814381178ac617ab4dc2e  ./resources/ksan/prompts/planner.txt
